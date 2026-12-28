@@ -1,6 +1,6 @@
 # Anforderungen: Trainingsplan-App
 
-Stand: 28.12.2026, nach der ersten Entscheidungsrunde. Phase: Planung. Es wird noch nichts implementiert und noch nicht über die Entwicklung nachgedacht.
+Stand: 28.12.2026, nach Termin 3 (Ausdauer und Beweglichkeit). Phase: Planung. Es wird noch nichts implementiert und noch nicht über die Entwicklung nachgedacht.
 
 Diese Datei ist die einzige gültige Quelle für die Anforderungen. Abschnitt 1 ist der Originalwortlaut des Auftraggebers und wird nicht verändert. Abschnitt 2 ordnet ihn und vergibt IDs (A-01 bis A-10) und ergänzt spätere Entscheidungen des Auftraggebers (ab A-11). Abschnitt 3 sammelt offene Punkte, Abschnitt 4 die entschiedenen.
 
@@ -72,7 +72,7 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-40 | Die App hat keinen Gesundheitshinweis und keine Gesundheitsabfrage. Die Warnhinweise an den Übungen (A-28) bleiben. |
 | A-41 | Die Katalogliste je Sportart erstellen die Fach-Agents mit großem Rechercheaufwand. Der Auftraggeber bestätigt die Listen. |
 | A-42 | Die KI entwirft und pflegt Warnhinweise und Katalog, der Auftraggeber gibt frei. |
-| A-43 | Lockeres Gehen, Traben oder Rollen zwischen Belastungen zählt, wenn überhaupt, als Erholung, nicht als Trainingszeit. |
+| A-43 | Lockeres Gehen, Traben oder Rollen zwischen Belastungen zählt, wenn überhaupt, als Erholung, nicht als Trainingszeit. *Geändert durch A-57: eigens geplantes Gehen zählt.* |
 | A-44 | Die Wochenlast wird getrennt gezeigt: Ausdauer in Stunden, Kraft in Sätzen mit Gewicht. Gesamtstunden nur zur Information. |
 | A-45 | Die Steigerungswarnung vergleicht die letzten 7 Tage mit dem Schnitt mehrerer Wochen. Die Zahl der Wochen ist nicht festgelegt. |
 | A-46 | Beim Planen oder Verschieben zeigt eine Vorschau die Wochenlast vorher und nachher mit Hinweis. Die Warnung (A-31) kommt erst nach tatsächlich Trainiertem. |
@@ -81,6 +81,20 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-49 | Beim Kürzen bleibt der vom Nutzer markierte Hauptteil erhalten. Ohne Markierung bleibt je Sportart ein Hauptblock mit Ziel. |
 | A-50 | Bilder für Ausdauer und Beweglichkeit markieren den Zielmuskel, ergänzt um Belastungsschwerpunkt oder Gelenk. |
 | A-51 | Ein Ziel „nach Gefühl“ wird über eine feste Skala angegeben. |
+| A-52 | Der Designer bildet jede Trainingsart so ab, wie sie trainiert wird: verschachtelte Intervalle, Haltedauer, Seite, Halten oder Bewegen, Tempo. Jede Trainingsart zeigt nur ihre Felder; Gewicht nur, wo es eines gibt. Erweitert A-08 und A-17. |
+| A-53 | Die Wochenübersicht zeigt je Sportart eine Zeile: Kraft in Sätzen mit Gewicht, Lauf und Rad in Stunden und Kilometern, Schwimmen in Stunden und Metern, Mobility/Dehnen und Yoga/Yin in Minuten. Erweitert A-44. |
+| A-54 | Ausdauer und Beweglichkeit bekommen eigene Grafiken: Intensitätsprofil je Einheit, Zonenverteilung je Woche und eine Gelenkansicht zusätzlich zur Muskelansicht. Erweitert A-39. |
+| A-55 | Der Nutzer kann je Sportart freiwillig eigene Bezugswerte (etwa Watt- oder Tempobereiche) mit Messdatum hinterlegen. Ohne Wert gilt das Ziel nach Gefühl. Die App schätzt keine Werte. |
+| A-56 | Eine Erholung hat eine Art (Stehen, Gehen, Traben, Rollen) und freiwillig ein Ziel. Erweitert A-09 und A-20. |
+| A-57 | Eigens geplante Gehabschnitte (Geh-Lauf-Training) zählen als Trainingszeit, sonstige Erholung nicht. Ändert A-43. |
+| A-58 | Die Steigerungswarnung gilt je Sportart. Die Vorschau zeigt alle Sportarten nebeneinander. Präzisiert A-31, A-45 und A-46. |
+| A-59 | Beim Kürzen von Mobility- oder Yoga-Einheiten bleiben beide Seiten und der ruhige Ausklang erhalten; zuerst fallen Zusätze weg, dann Wiederholungen. Ergänzt A-49. |
+| A-60 | Schwimmen ist eine weitere Sportart. Erweitert A-34. |
+| A-61 | Yoga und Yin sind eine eigene Einheitsart. Erweitert A-34. |
+| A-62 | Koppeltraining (Rad direkt in den Lauf) lässt sich als zusammengehörige Einheit planen. |
+| A-63 | Wettkampftermine mit Vorbereitungsphasen sind planbar. |
+| A-64 | Verpflegung lässt sich in langen Einheiten planen. |
+| A-65 | Trainingslager und Reisetage stehen im Kalender. |
 
 ### Rahmenbedingungen
 
@@ -111,6 +125,25 @@ Entscheidungen des Auftraggebers vom 28.12.2026.
 | O-08 | Eigene Übungen? | A-19 |
 | O-09 | Zählen Pausen in die Gesamtdauer? | A-21 |
 | O-10 | Ruheeinträge abhaken oder in Streaks werten? | A-22 |
+
+### Termin 3
+
+Entscheidung vom 28.12.2026. Die Fragen stehen in `meetings/termin-3/ergebnis.md`.
+
+| Frage | Inhalt | Entscheidung |
+|---|---|---|
+| F-13 | Planbarkeit je Trainingsart? | A-52 |
+| F-14 | Inhalt der Wochenübersicht? | A-53 |
+| F-15 | Eigene Grafiken? | A-54 |
+| F-16 | Eigene Bezugswerte? | A-55 |
+| F-17 | Inhalt einer Erholung? | A-56 |
+| F-18 | Zählt geplantes Gehen? | A-57 |
+| F-19 | Wovor warnen? | A-58 |
+| F-20 | Weitere Sportarten? | A-60, A-61; Pilates nicht gewählt |
+| F-21 | Welche Extras? | A-62 bis A-65 |
+| F-22 | Kürzen von Mobility/Yoga? | A-59 |
+| – | Kataloge für Schwimmen und Yoga/Yin? | Ja, jetzt, nach dem Verfahren aus A-41 |
+| – | Wochenwerte für Schwimmen und Yoga? | in A-53 enthalten |
 
 ### Kickoff-Vorschläge
 
