@@ -1,13 +1,13 @@
-# Übungskatalog: Entwurf zur Bestätigung
+# Übungskatalog (bestätigt)
 
-Recherche der Fach-Agents mit Websuche (A-41), danach um Dubletten bereinigt. **Bestätigt ist, was in der Tabelle so markiert ist.** Quellen und Einträge sind nicht einzeln geprüft.
+Recherche der Fach-Agents mit Websuche (A-41), danach um Dubletten bereinigt. **Alle neun Listen sind vom Auftraggeber bestätigt.** Quellen und Einträge sind nicht einzeln geprüft.
 
 | Liste | Einträge | vorher | Bestätigt |
 |---|---:|---:|---|
-| [Kraft Oberkörper](kraft-oberkoerper.md) | 407 | 407 | offen |
-| [Kraft Unterkörper](kraft-unterkoerper.md) | 315 | 323 | offen |
-| [Langhantel und Gewichtheben](kraft-langhantel.md) | 152 | 370 | offen |
-| [Kettlebell, Rumpf, Körpergewicht, Athletik](kraft-kettlebell-athletik.md) | 303 | 502 | offen |
+| [Kraft Oberkörper](kraft-oberkoerper.md) | 407 | 407 | ja, 28.12.2026 |
+| [Kraft Unterkörper](kraft-unterkoerper.md) | 315 | 323 | ja, 28.12.2026 |
+| [Langhantel und Gewichtheben](kraft-langhantel.md) | 152 | 370 | ja, 28.12.2026 |
+| [Kettlebell, Rumpf, Körpergewicht, Athletik](kraft-kettlebell-athletik.md) | 303 | 502 | ja, 28.12.2026 |
 | [Laufeinheiten und Lauf-ABC](laufen.md) | 205 | 226 | ja, 28.12.2026 |
 | [Rennrad-Einheiten](rennrad-einheiten.md) | 189 | 193 | ja, 28.12.2026 |
 | [Rennrad-Technik und Spezialeinheiten](rennrad-technik.md) | 94 | 187 | ja, 28.12.2026 |

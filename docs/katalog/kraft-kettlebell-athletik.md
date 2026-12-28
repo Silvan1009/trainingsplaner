@@ -1,6 +1,8 @@
 # Katalog: kraft-kettlebell-athletik
 
-> Entwurf von `kraft-coach` (Sonnet mit Websuche). Noch nicht vom Auftraggeber bestätigt (A-41), Quellen nicht einzeln geprüft.
+> **Vom Auftraggeber bestätigt am 28.12.2026** (A-41). Entschieden: Gewichtheben, Kettlebell, Sprünge/Medizinball, Ringe/Schlinge, Turn-Kunststücke, Strongman, Spezialstangen/Ketten und Schlitten bleiben. Nichts gestrichen.
+> Die Notizen am Ende stammen aus der Recherche und beschreiben den Stand vor der Bestätigung.
+> Entwurf von `kraft-coach` (Sonnet mit Websuche). Quellen nicht einzeln geprüft.
 
 # Übungskatalog Kraft und Athletik (A-41)
 

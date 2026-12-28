@@ -1,6 +1,8 @@
 # Katalog: kraft-unterkoerper
 
-> Entwurf von `bodybuilder` (Sonnet mit Websuche). Noch nicht vom Auftraggeber bestätigt (A-41), Quellen nicht einzeln geprüft.
+> **Vom Auftraggeber bestätigt am 28.12.2026** (A-41). Entschieden: Gewichtheben, Kettlebell, Sprünge/Medizinball, Ringe/Schlinge, Turn-Kunststücke, Strongman, Spezialstangen/Ketten und Schlitten bleiben. Nichts gestrichen.
+> Die Notizen am Ende stammen aus der Recherche und beschreiben den Stand vor der Bestätigung.
+> Entwurf von `bodybuilder` (Sonnet mit Websuche). Quellen nicht einzeln geprüft.
 
 # Übungskatalog Krafttraining Unterkörper (Entwurf zu A-04, A-05, A-35, A-41)
 
@@ -492,7 +494,7 @@ Nur Einträge, die in der bisherigen Liste fehlen. Zur Freigabe durch den Auftra
 | Pogo-Sprünge | Pogo Hops | Waden; SG, reaktiv | KG, Scheibe | – |
 | Seilspringen | Jump Rope | Waden; SG | Springseil | Pogo-Sprünge |
 
-## 7. Zuordnung offen: Gewichtheben und Kettlebell-Zugbewegungen
+## 7. Gewichtheben und Kettlebell-Zugbewegungen
 
 Ganzkörperübungen. Vor der Aufnahme mit den Katalogen Oberkörper, Rücken und Kettlebell abgleichen.
 
@@ -513,7 +515,7 @@ Ganzkörperübungen. Vor der Aufnahme mit den Katalogen Oberkörper, Rücken und
 | KB-Reißen | Kettlebell Snatch | Gesäß, Schulter | KB | KB-Swing |
 | Sumo-Hochzug | Sumo Deadlift High Pull | Gesäß, Adduktoren, Trapez | KB, LH | Sumo-Kreuzheben |
 
-## 8. Zuordnung offen: Tragen und Strongman
+## 8. Tragen und Strongman
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
@@ -523,7 +525,7 @@ Ganzkörperübungen. Vor der Aufnahme mit den Katalogen Oberkörper, Rücken und
 | Reifenwenden | Tire Flip | Gesäß, Quadrizeps, Rücken | Traktorreifen | – |
 | Steinheben | Atlas Stone Lift | Gesäß, Rücken | Atlas-Stein | – |
 
-## 9. Zuordnung offen: Hüftbeuger
+## 9. Hüftbeuger
 
 Nicht in der vorgegebenen Muskelliste, gehört aber zum Unterkörper.
 
