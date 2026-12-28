@@ -7,7 +7,6 @@
 
 Entwurf von `radprofi` zu A-41, als Beitrag zu A-05 und A-35. Die Liste muss noch vom Auftraggeber bestätigt werden (A-41, A-42). Reine Zonen-Einheiten sind nicht enthalten.
 
-**†** bedeutet: aus Fachwissen ergänzt, in meinen Suchergebnissen nicht ausdrücklich belegt.
 
 ## 1. Fahrtechnik: Balance und Radbeherrschung
 
@@ -55,7 +54,7 @@ Entwurf von `radprofi` zu A-41, als Beitrag zu A-05 und A-35. Die Liste muss noc
 | Im Feld nach vorn fahren | Moving Up in the Peloton | Positionierung, Timing | Rennrad, Gruppe | – |
 | Flaschen holen und verteilen | Bottle Run / Domestique Duty | Einhändig fahren, Zwischensprint | Rennrad, Flaschen, Begleitfahrzeug | – |
 
-## 4. Gelände-Technik (Cross und Gravel)
+## 4. Gelände-Technik (Gravel)
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
@@ -208,7 +207,6 @@ Ich habe die Zusammenfassungen der Suchergebnisse ausgewertet, nicht die vollst�
 ## Unsicher / Lücken
 
 **Beleglage**
-- Die mit † markierten Einträge oder Zweitnamen stammen aus Fachwissen und sollten bei der Freigabe gezielt geprüft werden.
 - Schwach oder gar nicht belegt waren Flaschenholen, Vorrücken im Feld, Schleudergriff-Übungen, Derny-Training, Abfahrts-Drills und Wendepunkt-Training.
 - Bei 30/15 und 30/30 nennen die Quellen unterschiedliche Leistungsvorgaben. Der Katalog legt deshalb keine fest.
 - Die Quellen streiten auch über den Nutzen von K3/SFR und über das Ideal des „runden Tritts“. Die Einträge sagen nur, dass die Einheiten gebräuchlich sind.
@@ -232,7 +230,7 @@ Ich habe die Zusammenfassungen der Suchergebnisse ausgewertet, nicht die vollst�
 
 # Ergänzungen zum Übungskatalog Rennrad
 
-Beitrag zu A-05, A-35 und A-41, noch zu bestätigen (A-41, A-42). **†** bedeutet: ganz oder beim Namen bzw. Detail aus Fachwissen ergänzt, in den Suchergebnissen nicht ausdrücklich belegt.
+Beitrag zu A-05, A-35 und A-41, noch zu bestätigen (A-41, A-42).
 
 ## 1. Fahrtechnik: Balance und Radbeherrschung
 
@@ -264,7 +262,7 @@ Beitrag zu A-05, A-35 und A-41, noch zu bestätigen (A-41, A-42). **†** bedeut
 | Sprint vom Ende der Reihe nach vorn | „Russians“ | Wiederholter Antritt, Anschluss | Bahnrad oder Rennrad, Gruppe | Einerreihe fahren |
 | Sprint aus verschiedenen Positionen | Positional Sprint Simulation | Timing von vorn, aus der Mitte, von hinten | Rennrad, Gruppe | Sprint-Duell |
 
-## 4. Gelände-Technik (Cross und Gravel)
+## 4. Gelände-Technik (Gravel)
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
