@@ -1,6 +1,7 @@
 # Katalog: rennrad-einheiten
 
-> Entwurf von `rad-coach` (Sonnet mit Websuche). Noch nicht vom Auftraggeber bestätigt (A-41), Quellen nicht einzeln geprüft.
+> **Vom Auftraggeber bestätigt am 28.12.2026** (A-41). Entschieden: unbelegte Einträge bleiben, feste Intervallformate bleiben einzeln, Rolle/virtuell, Gruppe/Rennen, Gravel und Koppeltraining bleiben, nur Selbsttests. Gestrichen: Bahn und Schrittmacher, Cross, Labortests.
+> Entwurf von `rad-coach` (Sonnet mit Websuche). Quellen nicht einzeln geprüft. Die Notizen am Ende stammen aus der Recherche und beschreiben den Stand vor der Bestätigung.
 
 # Katalog Rennrad-Trainingseinheiten (A-05, A-35, A-41)
 
@@ -232,8 +233,7 @@
 | Rampentest | Ramp Test | Maximale aerobe Leistung, FTP-Schätzung | R | – | jede Minute +20 W bis Abbruch; etwa 75 % der letzten Stufe |
 | Langer Rampentest | Kolie Moore Protocol | Schwelle | R, S | 20-Minuten-FTP-Test | Rampe und Halten um FTP, etwa 40 min |
 | 60-Minuten-Test | Hour Power Test | Schwelle direkt | S, R | 20-Minuten-FTP-Test | 60 min maximal gleichmäßig |
-| Laktat-Stufentest | Lactate Step Test | Schwellen, Zonen | R | – | Stufen von 3–5 min, z. B. ab 100 W je +30 W |
-| Conconi-Test | Conconi Test | Herzfrequenzknick | R | Laktat-Stufentest | Stufen von etwa 2 min, +20 W |
+| Conconi-Test | Conconi Test | Herzfrequenzknick | R | – | Stufen von etwa 2 min, +20 W |
 | 3-Minuten-All-out-Test | 3MT | Critical Power, W′ | R | – | 3 min ab Beginn maximal |
 | Critical-Power-Test | CP Test | CP aus mehreren Dauern | S, R | – | z. B. 3 min und 12 min maximal |
 | Leistungsprofil-Test | Power Profile Test | 5 s, 1 min, 5 min, 20 min | S, R | – | Maximalversuche mit voller Pause |
@@ -405,9 +405,6 @@
 | Kombinierter Rampentest | Half Monty | Rampe, danach 20 min pulsbegrenzt; aerobe Leistung und Schwellenpuls | R | Rampentest |
 | 4-Minuten-Test | 4 min Mean Maximal Power | Maximale aerobe Leistung; Quad, Glut | S, R | Leistungsprofil-Test |
 | Wiederholter Sprinttest | Repeated Sprint Test | Sprint-Wiederholbarkeit; z. B. 6 × 3 s | R | Leistungsprofil-Test |
-| Wingate-Test | Wingate Anaerobic Test | Anaerobe Leistung; 30 s maximal gegen festen Widerstand | R | – |
-| Spiroergometrie | VO2max Lab Test / CPET | Sauerstoffaufnahme und Schwellen; Stufen- oder Rampenprotokoll mit Atemgasmessung | R | Laktat-Stufentest |
-| MLSS-Test | Maximal Lactate Steady State | Höchste stabile Laktatleistung; mehrere etwa 30-minütige Dauerstufen an getrennten Tagen | R | Laktat-Stufentest |
 | Submaximaler Pulstest | Submaximal Cycle Test (z. B. LSCT) | Form und Ermüdung ohne Ausbelastung; feste Stufen nach Puls | R | – |
 | Aerodynamik-Feldtest | Aero Field Test | Sitzposition; wiederholte gleiche Runden mit Leistungsmesser | S | – |
 

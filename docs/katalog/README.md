@@ -9,11 +9,11 @@ Recherche der Fach-Agents mit Websuche (A-41), danach um Dubletten bereinigt. **
 | [Langhantel und Gewichtheben](kraft-langhantel.md) | 152 | 370 | offen |
 | [Kettlebell, Rumpf, Körpergewicht, Athletik](kraft-kettlebell-athletik.md) | 303 | 502 | offen |
 | [Laufeinheiten und Lauf-ABC](laufen.md) | 205 | 226 | ja, 28.12.2026 |
-| [Rennrad-Einheiten](rennrad-einheiten.md) | 193 | 193 | offen |
-| [Rennrad-Technik und Spezialeinheiten](rennrad-technik.md) | 113 | 187 | offen |
+| [Rennrad-Einheiten](rennrad-einheiten.md) | 189 | 193 | ja, 28.12.2026 |
+| [Rennrad-Technik und Spezialeinheiten](rennrad-technik.md) | 94 | 187 | ja, 28.12.2026 |
 | [Mobility](mobility.md) | 248 | 390 | offen |
 | [Dehnen](dehnen.md) | 338 | 338 | offen |
 
-Zusammen 2274 Einträge (vorher 2936). Was entfernt wurde, steht in [bereinigung.md](bereinigung.md).
+Zusammen 2251 Einträge (vorher 2936). Was entfernt wurde, steht in [bereinigung.md](bereinigung.md).
 
 Ein Eintrag steht nur in einer Liste. Eine Übung kann deshalb in der Nachbarliste fehlen, zum Beispiel eine Langhantelübung unter Oberkörper statt unter Langhantel. Jede Liste endet mit Quellen und offenen Lücken.

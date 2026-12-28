@@ -1,6 +1,7 @@
 # Katalog: rennrad-technik
 
-> Entwurf von `radprofi` (Sonnet mit Websuche). Noch nicht vom Auftraggeber bestätigt (A-41), Quellen nicht einzeln geprüft.
+> **Vom Auftraggeber bestätigt am 28.12.2026** (A-41). Entschieden: unbelegte Einträge bleiben, feste Intervallformate bleiben einzeln, Rolle/virtuell, Gruppe/Rennen, Gravel und Koppeltraining bleiben, nur Selbsttests. Gestrichen: Bahn und Schrittmacher, Cross, Labortests.
+> Entwurf von `radprofi` (Sonnet mit Websuche). Quellen nicht einzeln geprüft. Die Notizen am Ende stammen aus der Recherche und beschreiben den Stand vor der Bestätigung.
 
 # Übungskatalog Rennrad: Technik, Trittfrequenz, Kraftausdauer, Sprint, Rennen
 
@@ -18,9 +19,9 @@ Entwurf von `radprofi` zu A-41, als Beitrag zu A-05 und A-35. Die Liste muss noc
 | Stehversuch freihändig | No-Handed Track Stand | Gleichgewicht, Hüfte | Rennrad | Stehversuch |
 | Enge 180-Grad-Wende | U-Turn Drill | Enge Radien, Blickführung | Rennrad, Pylonen | Achterfahren |
 | Quadratfahren | Cornering Square | Kurvenwechsel | Rennrad, Pylonen | Slalom |
-| Handzeichen und Schulterblick † | Signalling and Shoulder Check | Spur halten, Nacken/Brustwirbelsäule | Rennrad | Einhändig fahren |
-| Freihändig fahren † | No-Handed Riding | Gleichgewicht, Hüfte | Rennrad | Einhändig fahren |
-| Flasche ziehen und zurückstecken † | Bottle Handling | Einhändige Kontrolle, Blick nach vorn | Rennrad, Trinkflasche | Einhändig fahren |
+| Handzeichen und Schulterblick | Signalling and Shoulder Check | Spur halten, Nacken/Brustwirbelsäule | Rennrad | Einhändig fahren |
+| Freihändig fahren | No-Handed Riding | Gleichgewicht, Hüfte | Rennrad | Einhändig fahren |
+| Flasche ziehen und zurückstecken | Bottle Handling | Einhändige Kontrolle, Blick nach vorn | Rennrad, Trinkflasche | Einhändig fahren |
 | Vorderrad anheben | Front Wheel Lift | Gewichtsverlagerung, Arme | Rennrad | – |
 | Hinterrad anheben | Rear Wheel Lift | Gewichtsverlagerung, Sprunggelenk | Rennrad | – |
 | Seitlicher Hop | Sideways Hop | Gesamtkoordination | Rennrad, Linie | Hüpfer |
@@ -29,11 +30,11 @@ Entwurf von `radprofi` zu A-41, als Beitrag zu A-05 und A-35. Die Liste muss noc
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Zielbremsung † | Target Braking | Bremsdosierung | Rennrad, Markierung | – |
+| Zielbremsung | Target Braking | Bremsdosierung | Rennrad, Markierung | – |
 | Kurvenanbremsen | Braking Before the Corner | Timing, Dosierung | Rennrad | Zielbremsung |
 | Kurvendruck | Outside-Leg Weighting | Äußeres Bein, Hüfte | Rennrad | Kurventechnik |
-| Gegenlenken † | Countersteering | Lenkimpuls, Arme | Rennrad | Kurventechnik |
-| Haarnadelkurve † | Hairpin / Switchback Descending | Linienwahl, Bremspunkt | Rennrad | Kurventechnik |
+| Gegenlenken | Countersteering | Lenkimpuls, Arme | Rennrad | Kurventechnik |
+| Haarnadelkurve | Hairpin / Switchback Descending | Linienwahl, Bremspunkt | Rennrad | Kurventechnik |
 | Aus der Kurve beschleunigen | Corner Exit Acceleration | Gluteus, Quadrizeps | Rennrad | Kurventechnik |
 | Abfahrtsposition Unterlenker | Descending in the Drops | Gewichtsverteilung, Nacken | Rennrad | – |
 | Linienwahl in der Abfahrt | Descending Line Choice | Antizipation, Blickführung | Rennrad | Abfahrtsposition Unterlenker |
@@ -46,26 +47,22 @@ Entwurf von `radprofi` zu A-41, als Beitrag zu A-05 und A-35. Die Liste muss noc
 | Hinterradfahren | Drafting / Holding a Wheel | Abstand, Blick durch die Gruppe | Rennrad, Partner | – |
 | Nebeneinanderfahren | Riding Side by Side | Spur halten | Rennrad, Partner | – |
 | Pyramiden-Kreisel | Pyramid Pulls | Führungsdauer steigend und fallend | Rennrad, Gruppe | Einerreihe fahren |
-| Fahren auf der Windkante † | Riding in the Gutter | Position halten im Seitenwind | Rennrad, Gruppe | Windkantenfahren |
+| Fahren auf der Windkante | Riding in the Gutter | Position halten im Seitenwind | Rennrad, Gruppe | Windkantenfahren |
 | Zweite Staffel bilden | Second Echelon | Taktik, Übersicht | Rennrad, Gruppe | Windkantenfahren |
-| Lenkerkontakt † | Handlebar Contact Drill | Rumpf, lockere Arme | Rennrad, Partner, Rasen | Körperkontakt-Übung |
-| Radberührung vorn/hinten † | Wheel Touch Drill | Reaktion, Gleichgewicht | Rennrad, Partner, Rasen | Körperkontakt-Übung |
+| Lenkerkontakt | Handlebar Contact Drill | Rumpf, lockere Arme | Rennrad, Partner, Rasen | Körperkontakt-Übung |
+| Radberührung vorn/hinten | Wheel Touch Drill | Reaktion, Gleichgewicht | Rennrad, Partner, Rasen | Körperkontakt-Übung |
 | Hinterrad verteidigen | Wheel Defending | Positionskampf | Rennrad, Partner | Hinterradfahren |
-| Im Feld nach vorn fahren † | Moving Up in the Peloton | Positionierung, Timing | Rennrad, Gruppe | – |
-| Flaschen holen und verteilen † | Bottle Run / Domestique Duty | Einhändig fahren, Zwischensprint | Rennrad, Flaschen, Begleitfahrzeug | – |
+| Im Feld nach vorn fahren | Moving Up in the Peloton | Positionierung, Timing | Rennrad, Gruppe | – |
+| Flaschen holen und verteilen | Bottle Run / Domestique Duty | Einhändig fahren, Zwischensprint | Rennrad, Flaschen, Begleitfahrzeug | – |
 
 ## 4. Gelände-Technik (Cross und Gravel)
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Absteigen in Fahrt | Dismount | Koordination, Hüfte | Crossrad | – |
-| Aufsteigen in Fahrt † | Remount | Koordination, Adduktoren | Crossrad | – |
-| Rad schultern | Shouldering | Schulter, Rumpf | Crossrad | Absteigen in Fahrt |
-| Hindernisse überlaufen | Barriers | Sprunggelenk, Waden | Crossrad, Kartons oder Schaumquader | Absteigen in Fahrt |
 | Sandpassage | Sand Riding | Gewichtsverlagerung, Kraft im Tritt | Cross- oder Gravelrad | – |
 | Loser Schotter | Loose Gravel Riding | Lockere Arme, Linienwahl | Gravelrad | – |
-| Schräghang † | Off-Camber Riding | Gewichtsverteilung, Hüfte | Crossrad | – |
-| Steiler Geländeanstieg † | Steep Off-Road Climb | Traktion, Gewichtsverteilung | Cross- oder Gravelrad | – |
+| Schräghang | Off-Camber Riding | Gewichtsverteilung, Hüfte | Crossrad | – |
+| Steiler Geländeanstieg | Steep Off-Road Climb | Traktion, Gewichtsverteilung | Cross- oder Gravelrad | – |
 
 ## 5. Rollentechnik (freie Rolle)
 
@@ -74,15 +71,15 @@ Entwurf von `radprofi` zu A-41, als Beitrag zu A-05 und A-35. Die Liste muss noc
 | Rolle einhändig | One-Handed Rollers | Rumpf, Gleichgewicht | Freie Rolle | Balancefahren freie Rolle |
 | Rolle freihändig | No-Hands Rollers | Rumpf, Hüfte | Freie Rolle | Balancefahren freie Rolle |
 | Rolle einbeinig | One-Leg Rollers | Hüftbeuger, Gleichgewicht | Freie Rolle | Balancefahren freie Rolle |
-| Rolle im Wiegetritt † | Standing on Rollers | Gleichgewicht, Rumpf | Freie Rolle | Balancefahren freie Rolle |
-| Rolle mit Flaschenziehen † | Bottle Drill on Rollers | Einhändige Kontrolle | Freie Rolle, Trinkflasche | Rolle einhändig |
+| Rolle im Wiegetritt | Standing on Rollers | Gleichgewicht, Rumpf | Freie Rolle | Balancefahren freie Rolle |
+| Rolle mit Flaschenziehen | Bottle Drill on Rollers | Einhändige Kontrolle | Freie Rolle, Trinkflasche | Rolle einhändig |
 
 ## 6. Trittfrequenz und Tretökonomie
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Frequenzleiter | Cadence Ladder / Progression | Stufenweise Frequenzsteigerung | Rennrad oder Rollentrainer | Frequenzpyramide |
-| Bergab-Kurbeln † | Downhill Spinning / Overspeed | Beinschnelligkeit | Rennrad | Hochfrequenzintervalle |
+| Bergab-Kurbeln | Downhill Spinning / Overspeed | Beinschnelligkeit | Rennrad | Hochfrequenzintervalle |
 | Einbein-Fokus (beide eingeklickt) | Single-Leg Focus | Bewusste Ansteuerung je Bein | Rennrad oder Rollentrainer | Einbeiniges Treten |
 | Kolbentritt | Pistons | Druckphase, Quadrizeps, Gluteus | Rollentrainer | – |
 
@@ -92,21 +89,21 @@ Entwurf von `radprofi` zu A-41, als Beitrag zu A-05 und A-35. Die Liste muss noc
 |---|---|---|---|---|
 | K3 am Berg | Low-Cadence Climbing / Muscular Endurance | Gluteus, Quadrizeps, Knie | Rennrad, gleichmäßiger Anstieg | – |
 | K3 auf der Rolle | Big Gear Intervals | Gluteus, Quadrizeps | Rollentrainer | K3 am Berg |
-| K3 im Flachen gegen den Wind † | Flat Big-Gear Intervals | Beinstrecker | Rennrad | K3 am Berg |
+| K3 im Flachen gegen den Wind | Flat Big-Gear Intervals | Beinstrecker | Rennrad | K3 am Berg |
 | Niedrigfrequenz-VO2max | Low-Cadence VO2max Intervals | Herz-Kreislauf, Beinstrecker | Rennrad oder Rollentrainer | K3-Intervalle |
 | Niedrigfrequenz-Attacken am Berg | Low-Cadence Hill Attacks | Gluteus, Rumpf | Rennrad | K3-Intervalle |
-| Frequenzwechsel am Berg † | High-Low Cadence Climbing | Wechsel Kraft/Frequenz | Rennrad | K3 am Berg |
+| Frequenzwechsel am Berg | High-Low Cadence Climbing | Wechsel Kraft/Frequenz | Rennrad | K3 am Berg |
 | Kraftantritte | Stomps / Muscle Tension Sprints | Gluteus, Quadrizeps | Rennrad oder Rollentrainer | – |
 
 ## 8. Sprint und Antritt
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Sprint im Unterlenker † | Sprint in the Drops | Arme, Rumpf, Aerodynamik | Rennrad | Antritte |
+| Sprint im Unterlenker | Sprint in the Drops | Arme, Rumpf, Aerodynamik | Rennrad | Antritte |
 | Sprint über die Kuppe | Over-the-Top Sprint | Durchziehen beim Geländewechsel | Rennrad | Bergsprints |
-| Sprint aus dem Windschatten † | Slingshot Sprint | Timing | Rennrad, Partner | Fliegende Sprints |
-| Sprint-Duell † | Head-to-Head Sprint | Timing, Reaktion | Rennrad, Partner | Antritte |
-| Kurbelwurf am Zielstrich † | Bike Throw | Arme, Hüfte, Timing | Rennrad | – |
+| Sprint aus dem Windschatten | Slingshot Sprint | Timing | Rennrad, Partner | Fliegende Sprints |
+| Sprint-Duell | Head-to-Head Sprint | Timing, Reaktion | Rennrad, Partner | Antritte |
+| Kurbelwurf am Zielstrich | Bike Throw | Arme, Hüfte, Timing | Rennrad | – |
 
 ## 9. Bergfahren
 
@@ -115,7 +112,7 @@ Entwurf von `radprofi` zu A-41, als Beitrag zu A-05 und A-35. Die Liste muss noc
 | Sitzend klettern | Seated Climbing | Gluteus, ruhiger Oberkörper | Rennrad | – |
 | Sitz-Steh-Wechsel | Sit-Stand Intervals | Wechsel der Muskelbeanspruchung, Hüfte | Rennrad oder Rollentrainer | Wiegetritt-Übung |
 | Aufstehen ohne Zurückfallen | Standing Transition Drill | Übergang in der Gruppe, Gangwahl | Rennrad | Wiegetritt-Übung |
-| Bergzeitfahren † | Hill Climb Time Trial | Pacing am Berg | Rennrad, Anstieg | Bergwiederholungen |
+| Bergzeitfahren | Hill Climb Time Trial | Pacing am Berg | Rennrad, Anstieg | Bergwiederholungen |
 
 ## 10. Intervallformate jenseits reiner Zonen
 
@@ -129,7 +126,7 @@ Entwurf von `radprofi` zu A-41, als Beitrag zu A-05 und A-35. Die Liste muss noc
 |---|---|---|---|---|
 | Attacke und Halten | Attack and Hold | Antritt, dann Schwelle | Rennrad | – |
 | Spät attackieren | Late Attack | Timing im Finale | Rennrad | Attacke und Halten |
-| Ausreißer-Simulation † | Breakaway Simulation | Schwellenausdauer, Rotation | Rennrad, Gruppe | – |
+| Ausreißer-Simulation | Breakaway Simulation | Schwellenausdauer, Rotation | Rennrad, Gruppe | – |
 | Sprintzug | Lead-out Train | Führungsdauer, Formation | Rennrad, Team | – |
 | Kriteriumssimulation | Criterium Simulation | Kurvenantritte, Positionierung | Rennrad, Rundkurs | – |
 
@@ -137,33 +134,20 @@ Entwurf von `radprofi` zu A-41, als Beitrag zu A-05 und A-35. Die Liste muss noc
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Kopfhaltungs-Drill | Head Position Drill (Turtling †) | Nacken, Schulter | Zeitfahrrad | Aeropositions-Training |
+| Kopfhaltungs-Drill | Head Position Drill (Turtling) | Nacken, Schulter | Zeitfahrrad | Aeropositions-Training |
 | Mini-Zeitfahren | Short TT Efforts (2/6/15 min) | Tempohärte, Laktattoleranz | Zeitfahrrad oder Rennrad | Einzelzeitfahr-Intervalle |
 | Pacing-Fahrt | Pacing Practice | Belastungsgefühl, gleichmäßige Leistung | Zeitfahrrad, Leistungsmesser | Einzelzeitfahr-Intervalle |
-| Wendepunkt-Training † | TT Turnaround Drill | Bremsen, Wenden, Antritt | Zeitfahrrad, Pylone | Enge 180-Grad-Wende |
-| Startrampen-Start † | TT Start Practice | Antritt, Drehmoment | Zeitfahrrad | Stehende Starts |
+| Wendepunkt-Training | TT Turnaround Drill | Bremsen, Wenden, Antritt | Zeitfahrrad, Pylone | Enge 180-Grad-Wende |
+| Startrampen-Start | TT Start Practice | Antritt, Drehmoment | Zeitfahrrad | Stehende Starts |
 | Trinken in Aeroposition | Drinking in Aero | Kontrolle in Position | Zeitfahrrad, Trinksystem | Aeropositions-Training |
-
-## 13. Bahn und Schrittmacher
-
-| Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
-|---|---|---|---|---|
-| Bahnstart aus der Startmaschine | Gate Start † | Maximales Drehmoment | Bahnrad, Startmaschine | Stehende Starts |
-| Fliegende 200 m | Flying 200 | Höchstgeschwindigkeit | Bahnrad | Fliegende Sprints |
-| Fliegende Runden | Flying Laps | Schnelligkeitsausdauer | Bahnrad | Fliegende Sprints |
-| Wettkampfstrecken 500–2000 m | Race-Distance Efforts | Anaerobe Ausdauer | Bahnrad | – |
-| Madison-Ablösung | Hand Sling / Schleudergriff | Arme, Schulter, Timing | Bahnrad, Partner | – |
-| Derny-Training | Derny Pacing | Renntempo, Windschatten | Bahnrad, Derny | Tempomacher-Training |
-| Motorpacing nach langer Fahrt | Post-Ride Motorpacing | Finale simulieren | Rennrad, Motorrad | Tempomacher-Training |
-| Sprint aus dem Motorwindschatten † | Motorpaced Sprint | Übersprint bei hohem Tempo | Rennrad, Motorrad | Tempomacher-Training |
 
 ## 14. Rund ums Rennen und Profi-Alltag
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Aktivierung am Rennmorgen † | Race-Morning Activation | Kreislauf, Beine | Rennrad oder Rollentrainer | Vorbelastung |
-| Doppeleinheit † | Double Day | Belastungsverteilung | Rennrad, Rollentrainer | – |
-| Höheneinheit † | Altitude Training Ride | Höhenanpassung | Rennrad | – |
+| Aktivierung am Rennmorgen | Race-Morning Activation | Kreislauf, Beine | Rennrad oder Rollentrainer | Vorbelastung |
+| Doppeleinheit | Double Day | Belastungsverteilung | Rennrad, Rollentrainer | – |
+| Höheneinheit | Altitude Training Ride | Höhenanpassung | Rennrad | – |
 
 ## Quellen
 
@@ -254,18 +238,18 @@ Beitrag zu A-05, A-35 und A-41, noch zu bestätigen (A-41, A-42). **†** bedeut
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Anfahren am Berg | Hill Start † | Krafteinsatz, Einklicken unter Last | Rennrad, Anstieg | Klickpedal-Übung |
+| Anfahren am Berg | Hill Start | Krafteinsatz, Einklicken unter Last | Rennrad, Anstieg | Klickpedal-Übung |
 | Auf der Linie fahren | Ride the White Line | Spur halten, ruhiger Oberkörper | Rennrad, Bodenlinie | – |
 | Kreisfahren innen und außen | Cul de Sac Drill | Enge Radien, Blickführung | Rennrad, Pylonen oder halbe Tennisbälle | Achterfahren |
 | Essen aus der Trikottasche | Grab a Snack | Einhändige Kontrolle | Rennrad, Riegel | Einhändig fahren |
-| Weste oder Jacke an- und ausziehen | Jacket On/Off † | Gleichgewicht, Hüfte | Rennrad, Weste | Freihändig fahren |
+| Weste oder Jacke an- und ausziehen | Jacket On/Off | Gleichgewicht, Hüfte | Rennrad, Weste | Freihändig fahren |
 
 ## 2. Fahrtechnik: Bremsen, Kurven, Witterung
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Antritt mit Bremsung am Tor | Sprint-to-Stop | Bremspunkt, Gewichtsverlagerung | Rennrad, Pylonen | Zielbremsung |
-| Blockierpunkt erspüren | Skid Control † | Bremsdosierung, Finger und Unterarme | Rennrad | Zielbremsung |
+| Blockierpunkt erspüren | Skid Control | Bremsdosierung, Finger und Unterarme | Rennrad | Zielbremsung |
 | Fahren bei Nässe | Wet-Weather Riding | Bremsweg, Linienwahl | Rennrad | Kurventechnik |
 | Fahren im Seitenwind (solo) | Crosswind Riding | Lockerer Griff, Rumpf | Rennrad | – |
 
@@ -284,27 +268,15 @@ Beitrag zu A-05, A-35 und A-41, noch zu bestätigen (A-41, A-42). **†** bedeut
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Cross-Start | Cyclocross Start Drill | Einklicken im Antritt, Gluteus | Crossrad | Stehende Starts |
-| Laufpassage bergauf | Run-up | Waden, Gluteus, Schulter | Crossrad, Hang oder Treppe | Rad schultern |
-| Rad am Oberrohr anheben | Suitcase Carry | Arm, Rumpf | Crossrad | Absteigen in Fahrt |
-| Schlammpassage | Mud Riding | Traktion, Linienwahl | Cross- oder Gravelrad | – |
-| Eckige Kurve im Schlamm | Squaring Off the Corner | Linienwahl, Blickführung | Crossrad | Kurventechnik |
-| Spurrillen fahren | Rut Riding † | Blickführung, lockere Arme | Cross- oder Gravelrad | – |
+| Spurrillen fahren | Rut Riding | Blickführung, lockere Arme | Cross- oder Gravelrad | – |
 
 ## 5. Sprint und Intervallformate
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Sprint mit Gangwechsel | Drop Intervals | Antritt, Übergang zur Höchstgeschwindigkeit | Rennrad | Antritte |
-| Intervalle mit zweitem Antritt | Second-Kick PowerIntervals † | VO2max, erneuter Antritt im Intervall | Rennrad oder Rollentrainer | – |
+| Intervalle mit zweitem Antritt | Second-Kick PowerIntervals | VO2max, erneuter Antritt im Intervall | Rennrad oder Rollentrainer | – |
 | Steigende Intervalle | Escalating Intervals | Schnelligkeitsausdauer | Rennrad oder Rollentrainer | Pyramidenintervalle |
-
-## 6. Bahn
-
-| Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
-|---|---|---|---|---|
-| Ablösen in der Mannschaftsverfolgung | Team Pursuit Change † | Führungswechsel über die Steilkurve | Bahnrad, Team | Mannschaftszeitfahren |
-| Höhenwechsel in der Steilkurve | Banking Drill † | Linienwahl, Lenkverhalten | Bahnrad | – |
 
 ## Quellen
 
