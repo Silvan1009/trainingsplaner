@@ -444,6 +444,193 @@ Als Nutzer möchte ich die Verteilung der Intensität sehen, damit ich meine Aus
 Anforderungen: A-54 · Bildschirme: S06, S15 · Priorität: Soll
 Schätzung: M · Bereit: offen (Lücke)
 
+## Aus Review 1
+Die Stories stammen aus dem simulierten [Review des Klickdummys](../meetings/review-prototyp-1/ergebnis.md), sind Vorschläge und keine Anforderungen, und die Priorität ist mein Vorschlag.
+
+### US-32 Auswertung vervollständigen
+Als Nutzer möchte ich den Verlauf je Sportart und Übung sehen, damit ich meinen Fortschritt auch außerhalb des Laufens erkenne.
+- Die Sportart ist im Verlauf wählbar und in Verlauf und Zonenverteilung angeschrieben.
+- Für Kraft zeigt ein Verlauf je Übung Gewicht, Wiederholungen und Sätze über mehrere Wochen.
+- Balken und Achsen tragen Werte und Einheiten, Zeitraum und Zonen sind benannt.
+
+Anforderungen: A-12, A-39, A-54 · Bildschirme: S15 · Priorität: Soll
+Ergänzt: US-28a, US-28b · Kritik: Nr. 1
+Schätzung: M · Bereit: offen (Zeitraum und Zuordnung zu Zonen ungeklärt)
+
+### US-33 Beispiele für alle Trainingsarten
+Als Nutzer möchte ich je Trainingsart ein vollständiges Beispiel sehen, damit ich beurteilen kann, ob der Designer sie abbildet.
+- Rad, Schwimmen und Koppeltraining haben in S06 je ein durchklickbares Beispiel, Rad mit Wattziel, Schwimmen mit Metern.
+- Das Koppelbeispiel zeigt Rad- und Laufteil direkt nacheinander in einer Zeitleiste.
+- Mobility und Yin haben in S07 je ein Beispiel mit Bildern, Reihenfolge und Haltedauer.
+- Ein Geh-Lauf-Beispiel zeigt das geplante Gehen als Trainingszeit.
+
+Anforderungen: A-17, A-52, A-57, A-60, A-61, A-62 · Bildschirme: S06, S07 · Priorität: Muss
+Ergänzt: US-10, US-12, US-13, US-29 · Kritik: Nr. 2
+Schätzung: L · Bereit: ja
+
+### US-34 Durch Ausdauer und Beweglichkeit führen
+Als Nutzer möchte ich auch bei Ausdauer und Beweglichkeit Schritt für Schritt geführt werden, damit ich beim Training nicht rechnen oder nachsehen muss.
+- Zeitgesteuerte Schritte zeigen am Handy und an der Uhr groß die Restzeit, distanzgesteuerte die Distanz.
+- Zielwert beziehungsweise Seite und der nächste Schritt sind sichtbar.
+- Je ein Lauf- und ein Mobility-Beispiel sind auf beiden Geräten durchklickbar.
+
+Anforderungen: A-15, A-17, A-52, A-56, A-79 · Bildschirme: S12, S13 · Priorität: Muss
+Ergänzt: US-21, US-22 · Kritik: Nr. 3
+Schätzung: M · Bereit: ja
+
+### US-35 Links und rechts unterscheiden
+Als Nutzer möchte ich einseitige Übungen je Seite planen und erfassen, damit keine Seite untergeht.
+- Werte sind im Designer für links und rechts getrennt angebbar.
+- Die Zeitleiste beschriftet die Segmente mit „L“ und „R“, nicht nur farblich.
+- Training und Uhr nennen die aktuelle Seite groß als Wort.
+- Ist-Werte lassen sich je Seite erfassen.
+
+Anforderungen: A-12, A-52 · Bildschirme: S05, S07, S12, S13 · Priorität: Muss
+Ergänzt: US-12, US-21 · Kritik: Nr. 4
+Schätzung: M · Bereit: ja
+
+### US-36 Bilder in Einheit und Designer
+Als Nutzer möchte ich jede Übung mit Bild sehen, damit ich sie auch ohne Namen erkenne.
+- In S05, S07 und S18 steht an jeder Übung ein Bild oder ein gekennzeichneter Platzhalter, auch im Superset und Zirkel.
+- S18 zeigt die Einheit als Zeitleiste und nicht nur als Textliste.
+- Antippen des Bildes öffnet das Übungsdetail, Zurück verliert nichts.
+
+Anforderungen: A-06, A-10, A-39, A-72 · Bildschirme: S05, S07, S09, S18 · Priorität: Muss
+Ergänzt: US-07, US-12, US-30 · Kritik: Nr. 5
+Schätzung: M · Bereit: ja
+
+### US-37 Im Training tauschen und kürzen
+Als Nutzer möchte ich während der Einheit tauschen oder kürzen, damit ich bei besetztem Gerät oder Zeitnot nicht abbrechen muss.
+- S12 bietet „Tauschen“ mit den Varianten samt Bild an.
+- S12 bietet „Kürzen“ an; der Hauptteil und markierte Blöcke bleiben erhalten.
+- Bereits erfasste Werte bleiben nach Tausch oder Kürzung unverändert.
+
+Anforderungen: A-24, A-26, A-49, A-68, A-70 · Bildschirme: S11, S12 · Priorität: Muss
+Ergänzt: US-15a, US-18, US-21 · Kritik: Nr. 6
+Schätzung: M · Bereit: offen (Bedienweg beim Kürzen; Sätze und Gewicht beim Tausch)
+
+### US-38 „Worauf achten?“ beim Üben
+Als Nutzer möchte ich häufigsten Fehler und Warnsatz im Training aufrufen, damit ich beim Üben weiß, was schiefgehen kann.
+- S12 hat an jedem Übungsschritt „Worauf achten?“.
+- Die Einblendung zeigt Fehlerbild, markiert und beschriftet, sowie den Warnsatz oder dessen Platzhalter.
+- Schließen führt zum selben Schritt, Eingaben bleiben erhalten.
+
+Anforderungen: A-18, A-28, A-72 · Bildschirme: S09, S12 · Priorität: Muss
+Ergänzt: US-17, US-21 · Kritik: Nr. 7
+Schätzung: S · Bereit: ja
+
+### US-39 Begriffe überall antippbar
+Als Nutzer möchte ich jeden Fachbegriff dort erklärt bekommen, wo er steht, damit ich nicht raten muss.
+- In S05, S06, S12 und S18 ist jeder Glossarbegriff als antippbar erkennbar, am Handy und am PC.
+- Das Glossar enthält auch Warm-up, Cool-down, Pace, Zone und RPE, soweit die Begriffe angezeigt werden.
+- Schließen verliert keine Eingaben.
+
+Anforderungen: A-29 · Bildschirme: S05, S06, S12, S18 · Priorität: Soll
+Ergänzt: US-20 · Kritik: Nr. 8
+Schätzung: S · Bereit: ja
+
+### US-40 Verschieben sichtbar machen
+Als Nutzer möchte ich erkennen, wie ich einen Termin verschiebe und was das bewirkt, damit ich bewusst umplane.
+- An der Einheit gibt es einen beschrifteten Knopf „Verschieben“.
+- Der Klickpfad zeigt Ziehen am PC und am Handy.
+- Vor dem Übernehmen ist die Wochenlast vorher und nachher sichtbar.
+- Bei Serienterminen wird die Reichweite abgefragt.
+
+Anforderungen: A-16, A-30, A-46, A-74, A-77 · Bildschirme: S01, S02, S03, S18 · Priorität: Muss
+Ergänzt: US-03a, US-26 · Kritik: Nr. 9
+Schätzung: M · Bereit: ja
+
+### US-41 Intervalle verständlich gliedern
+Als Nutzer möchte ich sehen, was zu einer Wiederholung gehört, damit ich Intervalle richtig plane.
+- Eine aufklappbare Gruppe zeigt Anzahl, Belastung und zugehörige Erholung, am Handy und am PC.
+- Es ist erkennbar, ob nach der letzten Wiederholung eine Erholung folgt.
+- Einzelne Wiederholungen lassen sich abweichend ändern.
+- Verschachtelte Gruppen zeigen die Serienpause getrennt.
+
+Anforderungen: A-17, A-20, A-52, A-56 · Bildschirme: S06 · Priorität: Muss
+Ergänzt: US-10 · Kritik: Nr. 10
+Schätzung: M · Bereit: ja
+
+### US-42 Superset und Zirkel aufgliedern
+Als Nutzer möchte ich in Superset und Zirkel jede Übung mit Werten und Pausen sehen, damit Plan und Protokoll vollständig sind.
+- Superset und Zirkel stehen sichtbar innerhalb eines benannten Blocks.
+- Je Übung sind Wiederholungen und Gewicht planbar, je Runde als Ist erfassbar.
+- Pausen zwischen Übungen und Runden sind als Flächen sichtbar.
+- Sätze stehen auch am Handy einzeln und sind einzeln änderbar.
+
+Anforderungen: A-08, A-12, A-13, A-15, A-20, A-25 · Bildschirme: S05, S12, S14 · Priorität: Muss
+Ergänzt: US-07, US-08, US-24 · Kritik: Einzelstimme Bodybuilder, Kraft-Coach, Powerlifterin
+Schätzung: L · Bereit: ja
+
+### US-43 Unvollständige Dauer richtig zeigen
+Als Nutzer möchte ich erkennen, wann eine Summe unvollständig ist, damit ich ihr nicht fälschlich vertraue.
+- Enthält ein Abschnitt nur eine Distanz, sind Gesamtdauer und Trainingszeit als „unvollständig“ gekennzeichnet.
+- Die angezeigten Summen lassen sich aus den Abschnitten im Beispiel nachrechnen.
+- Die Kennzeichnung erscheint auf jedem Bildschirm, der diese Dauern zeigt.
+
+Anforderungen: A-21, A-75 · Bildschirme: S06, S18 · Priorität: Muss
+Ergänzt: US-09 · Kritik: Einzelstimme Marathonläuferin, Rad-Coach
+Schätzung: S · Bereit: ja
+
+### US-44 Lesbare Karten am Handy
+Als Nutzer möchte ich die Karten am Handy ohne Zoomen lesen, damit ich meinen Plan auf einen Blick erfasse.
+- Dauer, Plan- und Ist-Werte sind nicht kleiner als die kleinste Schrift in S12.
+- Passt der Inhalt nicht, zeigt die Karte weniger und das Detail den Rest.
+- Der Auftraggeber nimmt die Lesbarkeit auf seinem Handy ab.
+
+Anforderungen: A-15 · Bildschirme: S02, S14, S18 · Priorität: Soll
+Ergänzt: US-01, US-24, US-30 · Kritik: Einzelstimme IG-Metall-Vater
+Schätzung: S · Bereit: ja
+
+### US-45 Ziel der Einheit zeigen
+Als Nutzer möchte ich das Ziel der Einheit bei Plan und Ergebnis sehen, damit ich beides daran messen kann.
+- Ein ausgefülltes Ziel steht in S02, S06, S12 und S18 beim Titel.
+- Die Kalenderkarten am PC zeigen es, gekürzt ist der ganze Satz aufrufbar.
+- S14 zeigt es neben dem Vergleich.
+
+Anforderungen: A-32 · Bildschirme: S01, S02, S06, S12, S14, S18 · Priorität: Muss
+Ergänzt: US-02, US-24, US-30 · Kritik: Einzelstimme Rad-Coach
+Schätzung: S · Bereit: ja
+
+### US-46 Monatsansicht
+Als Nutzer möchte ich meinen Monat überblicken, damit ich über die Woche hinaus planen kann.
+- Die Monatsansicht ist am PC und am Handy durchklickbar.
+- Jeder Tag zeigt seine Einheiten mit Sportart, nicht nur über Farbe.
+- Mehrere Einheiten eines Tages sind in ihrer Reihenfolge erkennbar.
+- Antippen eines Tages öffnet die Tagesansicht.
+
+Anforderungen: A-02, A-03, A-16 · Bildschirme: S01, S02 · Priorität: Muss
+Ergänzt: US-01 · Kritik: Einzelstimme Ironman-Weltmeister
+Schätzung: M · Bereit: ja
+
+### US-47 Körperfigur im Katalog
+Als Nutzer möchte ich Übungen über eine Körperfigur finden, damit ich keinen Namen kennen muss.
+- Bei gewähltem Filter „Muskel/Figur“ ist die Figur in S08 sichtbar.
+- Antippen einer Körperstelle filtert die Treffer und benennt die Auswahl.
+- Die Auswahl lässt sich aufheben.
+
+Anforderungen: A-27 · Bildschirme: S08 · Priorität: Muss
+Ergänzt: US-16 · Kritik: Gym-Anfängerin, Mobility-Trainer
+Schätzung: S · Bereit: ja
+
+### Nicht übernommen oder zu entscheiden
+
+| Was | Wer | Warum |
+|---|---|---|
+| RPE am Handy beim Planen, Trainieren und Vergleichen | Powerlifterin, Kraft-Coach | RPE ist nur ein Vorschlag (V-17), laut Review am PC aber schon im Plan. Auftraggeber entscheiden. |
+| Übung im Training überspringen, Gewicht für alle Restsätze senken | Bandscheiben-Patient, Hausfrau | Keine A-ID nennt das ausdrücklich. Auftraggeber entscheiden. |
+| Varianten als leichter, ähnlich oder schwerer kennzeichnen | Bandscheiben-Patient, Physiotherapeut | A-26 verlangt nur Tauschen und Ausschließen. Auftraggeber entscheiden. |
+| Abschnitte automatisch weiterschalten oder per „Fertig“ | Radprofi, Marathonläuferin | Gegensätzliche Wünsche, nicht festgelegt. Auftraggeber entscheiden. |
+| Mehr Angaben im Training oder größer und weniger je Seite | IG-Metall-Vater, andere | Zielkonflikt, betrifft US-34 und US-44. Auftraggeber entscheiden. |
+| EMOM, AMRAP, Dropsatz, Rest-Pause, Myo-Reps, markierter Aufwärmsatz | Kraft-Coach, Bodybuilder | Nicht ausdrücklich gefordert, A-08 ist offen formuliert. Auftraggeber entscheiden. |
+| Abgangszeit und weitere Schwimmfelder, Haltedauer in Atemzügen, Anspannungsphasen | Ironman-Weltmeister, Yoga-Lehrerin, Mobility-Trainer | Reichweite von A-52 unklar. Auftraggeber entscheiden. |
+| Deutsche Begriffe vorneweg | IG-Metall-Vater | Keine A-ID; A-29 verlangt nur die Erklärung. |
+| Pilates als Sportart | Pilates-Mutti | Bei F-20 nicht gewählt. |
+| Filter „leise“ und Bewegungsmuster | Hausfrau, Kraft-Coach | A-27 nennt diese Filter nicht. |
+| Wiederholung nach Schichtfolge, Hinweis bei Nähe zum Schlaf, Zeile „belastet“ | IG-Metall-Vater, Longevity-Freak, Physiotherapeut | Keine A-ID. |
+| Notizfeld je Einheit, Zeile „Du brauchst“ | Rad-Coach, Hausfrau | Keine A-ID. |
+| Tagesraster mit Beginn und Ende als Höhe | Longevity-Freak | Keine neue Story wegen der Obergrenze; US-01 und das Zeitraster in S02 am Mockup prüfen (A-02). |
+
 ## Nicht im Prototyp
 
 | ID | Grund |
