@@ -9,6 +9,7 @@ Hier entsteht die Planung einer App, mit der sich ein Nutzer seinen Trainingspla
 | Pfad | Inhalt |
 |---|---|
 | `docs/anforderungen.md` | Einzige gültige Quelle für Anforderungen und offene Punkte. Vor jeder Arbeit lesen. |
+| `docs/meetings/` | Protokolle der Meetings, zum Beispiel `kickoff/`. Meinungen und Vorschläge, keine Anforderungen. |
 | `agents/` | Zentrale Ablage aller Agent-Profile. Nur hier bearbeiten. |
 | `.claude/agents` | Symlink auf `agents/`, damit Claude Code die Profile als Sub-Agents findet. |
 | `CLAUDE.md` | Lädt diese Datei und die Anforderungen in Claude Code. |
