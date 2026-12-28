@@ -1,4 +1,4 @@
-> Agenda für Termin 4, Entwurf von `scrum-master`, überarbeitet von `engineering-teamleiter` (simuliert). Der Termin hat noch nicht stattgefunden.
+> Agenda für Termin 4, Entwurf von `scrum-master`, überarbeitet von `engineering-teamleiter` (simuliert). Ergebnis: [ergebnis.md](ergebnis.md).
 
 # Termin 4: Wissensabgleich Anforderungen und Software (Agenda)
 
