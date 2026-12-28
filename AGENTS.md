@@ -90,5 +90,11 @@ Kurze Zwischenfragen dürfen ohne dieses Format beantwortet werden.
 | `ui-ux-entwickler` | Markus Feld | Bildschirmaufbau, Mockups, Kalenderbedienung, Vergleich mit Fitness-Apps |
 | `senior-tester` | Renate Kuhlmann | Testfälle, Grenzwerte, Prüfbarkeit |
 | `junior-tester` | Leon Petrović | Unbefangene Bedienung, falsche Eingaben, Missverständnisse |
+| `mobile-entwickler` | Kenji Weber | Training mit Handy und Uhr: ohne Netz, Akku, Unterbrechungen |
+| `security-experte` | Dr. Farah Nasser | Persönliche Daten, Zugriff, Löschen, Export, Geräteverlust |
+| `illustrator` | Paula Brix | Stil und Regeln der Übungsbilder |
+| `barrierefreiheit-experte` | Jonathan Reimers | Lesbarkeit, Farben, große Ziele, Hinweise ohne Ton |
+| `betriebs-ingenieur` | Kerstin Vogel | Sicherungen, Updates, Wiederherstellung, Pflegeaufwand |
+| `daten-ingenieur` | Aljoscha Krüger | Katalogqualität, Dubletten, Zuordnungen, Auswertungen |
 
 Alle Figuren sind erfunden.
