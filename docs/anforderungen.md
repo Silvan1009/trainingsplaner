@@ -49,6 +49,9 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-17 | Ausdauereinheiten bestehen aus Einlaufen, Intervallen und Auslaufen. Jeder Abschnitt hat Dauer oder Distanz und ein Ziel: Pace, Zone, Watt oder Gefühl. |
 | A-18 | Übungsbilder sind einheitliche Illustrationen mit 2 bis 3 Bewegungsphasen, markiertem Zielmuskel und dem häufigsten Fehler. |
 | A-19 | Der Nutzer kann eigene Übungen anlegen. Sie sind optional als Variante markierbar, mit Verweis auf die Basisübung. |
+| A-20 | Pausen sind planbar zwischen Sätzen und Intervallen, zwischen Übungen und Runden (Superset, Zirkel) und zwischen Blöcken. Pausen zwischen Einheiten eines Tages wurden nicht gewählt. |
+| A-21 | Eine Einheit zeigt zwei Werte: die Gesamtdauer und die reine Trainingszeit. |
+| A-22 | Ruheeinträge (Ruhetag, Schlaf, Sauna) werden nicht abgehakt und nicht in Serien-Zählern (Streaks) gewertet. |
 
 ### Rahmenbedingungen
 
@@ -61,15 +64,7 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 
 ## 3. Offene Punkte
 
-Nicht entschieden. Antworten kommen vom Auftraggeber, nicht aus Annahmen der Agents.
-
-| ID | Frage | Betrifft |
-|---|---|---|
-| O-06 | An welchen Stellen gibt es Pausen: zwischen Sätzen, Übungen, Blöcken, Einheiten? (Die Darstellung ist mit A-13 entschieden.) | A-09 |
-| O-09 | Zählen Pausen immer in die angezeigte Gesamtdauer? (Empfehlung aus dem Kickoff: ja.) | A-09, A-13 |
-| O-10 | Werden Ruheeinträge abgehakt oder in Serien-Zählern (Streaks) gewertet? (Empfehlung aus dem Kickoff: nein.) | A-14 |
-
-Neue offene Punkte bekommen die nächste freie O-ID.
+Zurzeit keine. Neue offene Punkte bekommen die nächste freie O-ID (ab O-11).
 
 ## 4. Entschiedene Punkte
 
@@ -82,5 +77,8 @@ Entscheidungen des Auftraggebers vom 28.12.2026.
 | O-03 | Nur planen oder auch protokollieren? | A-12 |
 | O-04 | Welche Outlook-Funktionen? | A-16 |
 | O-05 | Gliederung von Ausdauertraining? | A-17 |
+| O-06 | An welchen Stellen gibt es Pausen? | A-20 |
 | O-07 | Stil und Phasen der Übungsbilder? | A-18 |
 | O-08 | Eigene Übungen? | A-19 |
+| O-09 | Zählen Pausen in die Gesamtdauer? | A-21 |
+| O-10 | Ruheeinträge abhaken oder in Streaks werten? | A-22 |
