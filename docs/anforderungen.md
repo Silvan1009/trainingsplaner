@@ -62,14 +62,25 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-30 | Wochenstunden und Wochenbelastung sind sichtbar. Beim Verschieben ist die Folge für die Woche erkennbar. |
 | A-31 | Bei zu schneller Steigerung warnt die App. Es bleibt bei der Warnung, sie blockiert nichts. |
 | A-32 | Jede Einheit hat ein Feld für ihr Ziel in einem Satz. |
-| A-33 | Das Gewicht eines Satzes lässt sich in Kilo oder in Prozent des 1RM (Einer-Maximum) vorgeben. Ändert sich das 1RM, passen sich die Kiloangaben an. |
+| A-33 | *Gestrichen am 28.12.2026:* Der Auftraggeber hat 1RM wieder aus dem Konzept entfernt. ID wird nicht neu vergeben. |
 | A-34 | Trainiert werden Krafttraining, Laufen, Rennrad sowie Mobility und Dehnen. Die Häufigkeit ist nicht angegeben. |
 | A-35 | Der Katalog deckt zuerst die Sportarten aus A-34 gründlich ab. Die übrigen Bereiche aus A-04 und A-05 folgen später. |
-| A-36 | Das 1RM schätzt die App aus Gewicht und Wiederholungen eines Satzes. Der Nutzer kennt seine Werte nicht. |
+| A-36 | *Gestrichen am 28.12.2026* zusammen mit A-33 (1RM). Die App schätzt kein 1RM. |
 | A-37 | Die App hat keine Serien-Zähler (Streaks), auch nicht für Trainings. |
 | A-38 | Wochenlast und Steigerungswarnung zählen die letzten 7 Tage, nicht die Kalenderwoche. |
 | A-39 | „Sehr grafisch“ (A-10) heißt: Zeitleiste und Blöcke statt Listen, Körperansicht der belasteten Muskeln, Verlaufsdiagramme und Übungen immer mit Bild. |
 | A-40 | Die App hat keinen Gesundheitshinweis und keine Gesundheitsabfrage. Die Warnhinweise an den Übungen (A-28) bleiben. |
+| A-41 | Die Katalogliste je Sportart erstellen die Fach-Agents mit großem Rechercheaufwand. Der Auftraggeber bestätigt die Listen. |
+| A-42 | Die KI entwirft und pflegt Warnhinweise und Katalog, der Auftraggeber gibt frei. |
+| A-43 | Lockeres Gehen, Traben oder Rollen zwischen Belastungen zählt, wenn überhaupt, als Erholung, nicht als Trainingszeit. |
+| A-44 | Die Wochenlast wird getrennt gezeigt: Ausdauer in Stunden, Kraft in Sätzen mit Gewicht. Gesamtstunden nur zur Information. |
+| A-45 | Die Steigerungswarnung vergleicht die letzten 7 Tage mit dem Schnitt mehrerer Wochen. Die Zahl der Wochen ist nicht festgelegt. |
+| A-46 | Beim Planen oder Verschieben zeigt eine Vorschau die Wochenlast vorher und nachher mit Hinweis. Die Warnung (A-31) kommt erst nach tatsächlich Trainiertem. |
+| A-47 | Eine unterbrochene Einheit lässt sich bis zur nächsten geplanten Einheit derselben Art fortsetzen. |
+| A-48 | Fehlt eine Dauer, verlangt die App die Eingabe. |
+| A-49 | Beim Kürzen bleibt der vom Nutzer markierte Hauptteil erhalten. Ohne Markierung bleibt je Sportart ein Hauptblock mit Ziel. |
+| A-50 | Bilder für Ausdauer und Beweglichkeit markieren den Zielmuskel, ergänzt um Belastungsschwerpunkt oder Gelenk. |
+| A-51 | Ein Ziel „nach Gefühl“ wird über eine feste Skala angegeben. |
 
 ### Rahmenbedingungen
 
@@ -108,6 +119,6 @@ Entscheidung vom 28.12.2026. Die V-IDs stehen in `meetings/kickoff/ergebnis.md`.
 | Vorschlag | Ergebnis |
 |---|---|
 | V-03, V-10, V-24, V-09, V-26, V-06, V-08, V-11, V-16, V-28 | Übernommen als A-23 bis A-32 (in dieser Reihenfolge) |
-| V-17 | Teilweise übernommen: 1RM als A-33. RPE bleibt Vorschlag. |
+| V-17 | Verworfen, soweit es 1RM betrifft (A-33 gestrichen). RPE bleibt Vorschlag. |
 | V-29, V-31, V-35, V-39 | Gefragt, nicht übernommen. Bleiben Vorschläge. |
 | alle übrigen | Nicht gesondert gefragt. Teile davon können in A-11 bis A-22 aufgegangen sein. |
