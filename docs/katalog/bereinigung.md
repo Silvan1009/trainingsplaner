@@ -1,6 +1,6 @@
 # Bereinigung der Kataloglisten
 
-642 doppelte Zeilen entfernt. Verglichen wurde innerhalb von Kraft, Laufen, Rennrad sowie Dehnen und Mobility. „Gleiche Bedeutung“ hat ein Modell beurteilt; bitte stichprobenweise prüfen.
+659 doppelte Zeilen entfernt. Verglichen wurde innerhalb von Kraft, Laufen, Rennrad sowie Dehnen und Mobility. „Gleiche Bedeutung“ hat ein Modell beurteilt; bitte stichprobenweise prüfen.
 
 | Entfernt | aus | Behalten | in | Grund |
 |---|---|---|---|---|
@@ -646,3 +646,20 @@
 | Medianusgleiten | mobility | Medianusnerv-Gleiten | dehnen | gleiche Bedeutung |
 | Ulnarisgleiten | mobility | Ulnarisnerv-Gleiten | dehnen | gleiche Bedeutung |
 | Radialisgleiten | mobility | Radialisnerv-Gleiten | dehnen | gleiche Bedeutung |
+| Dreibeiniger Hund | yoga | Dreibeiniger Hund | mobility | gleicher Name |
+| Schulterheben und -senken | yoga | Schulterheben und -senken | mobility | gleicher Name |
+| Yoga Nidra | yoga | Yoga-Nidra-Einheit | yoga | gleiche Bedeutung |
+| Wiege | yoga | Rollen auf dem Rücken | mobility | gleiche Bedeutung |
+| Stehende Vierer-Hocke | yoga | Vierer-Dehnung im Stand | dehnen | gleiche Bedeutung |
+| Liege-Stütz-Balance seitlich im Liegen | yoga | Seitlage mit gestrecktem Bein | dehnen | gleiche Bedeutung |
+| Diagonale Streckung | yoga | Bird Dog | mobility | gleiche Bedeutung |
+| Diamantsitz | yoga | Fersensitz auf dem Fußrücken | dehnen | gleiche Bedeutung |
+| Löwe | yoga | Löwenatmung | dehnen | gleiche Bedeutung |
+| Gestützter Frosch einseitig | yoga | Halber Frosch | dehnen | gleiche Bedeutung |
+| Nadelöhr in Rückenlage | yoga | Liegende Vierer-Dehnung | dehnen | gleiche Bedeutung |
+| Katze-Kuh im Sitzen | yoga | Sitzende Katze-Kuh | mobility | gleiche Bedeutung |
+| Taube auf dem Stuhl | yoga | Vierer-Dehnung im Sitzen | dehnen | gleiche Bedeutung |
+| Sufi-Kreise | yoga | Sitzkreisen | dehnen | gleiche Bedeutung |
+| Fünf Tibeter | yoga | Die Fünf Tibeter | mobility | gleiche Bedeutung |
+| Liegendes Beinkreisen | yoga | Beinkreise in Rückenlage | mobility | gleiche Bedeutung |
+| Gebrochener Flügel | yoga | Broken Wing | mobility | gleiche Bedeutung |
