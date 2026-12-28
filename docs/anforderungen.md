@@ -62,6 +62,7 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-30 | Wochenstunden und Wochenbelastung sind sichtbar. Beim Verschieben ist die Folge für die Woche erkennbar. |
 | A-31 | Bei zu schneller Steigerung warnt die App. Es bleibt bei der Warnung, sie blockiert nichts. |
 | A-32 | Jede Einheit hat ein Feld für ihr Ziel in einem Satz. |
+| A-33 | Das Gewicht eines Satzes lässt sich in Kilo oder in Prozent des 1RM (Einer-Maximum) vorgeben. Ändert sich das 1RM, passen sich die Kiloangaben an. |
 
 ### Rahmenbedingungen
 
@@ -100,5 +101,6 @@ Entscheidung vom 28.12.2026. Die V-IDs stehen in `meetings/kickoff/ergebnis.md`.
 | Vorschlag | Ergebnis |
 |---|---|
 | V-03, V-10, V-24, V-09, V-26, V-06, V-08, V-11, V-16, V-28 | Übernommen als A-23 bis A-32 (in dieser Reihenfolge) |
-| V-17, V-29, V-31, V-35, V-39 | Gefragt, nicht übernommen. Bleiben Vorschläge. |
+| V-17 | Teilweise übernommen: 1RM als A-33. RPE bleibt Vorschlag. |
+| V-29, V-31, V-35, V-39 | Gefragt, nicht übernommen. Bleiben Vorschläge. |
 | alle übrigen | Nicht gesondert gefragt. Teile davon können in A-11 bis A-22 aufgegangen sein. |
