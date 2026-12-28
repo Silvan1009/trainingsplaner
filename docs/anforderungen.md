@@ -1,8 +1,8 @@
 # Anforderungen: Trainingsplan-App
 
-Stand: 28.12.2026. Phase: Planung. Es wird noch nichts implementiert und noch nicht über die Entwicklung nachgedacht.
+Stand: 28.12.2026, nach der ersten Entscheidungsrunde. Phase: Planung. Es wird noch nichts implementiert und noch nicht über die Entwicklung nachgedacht.
 
-Diese Datei ist die einzige gültige Quelle für die Anforderungen. Abschnitt 1 ist der Originalwortlaut des Auftraggebers und wird nicht verändert. Abschnitt 2 ordnet ihn und vergibt IDs, ohne etwas hinzuzufügen. Abschnitt 3 sammelt offene Punkte, über die noch niemand entschieden hat.
+Diese Datei ist die einzige gültige Quelle für die Anforderungen. Abschnitt 1 ist der Originalwortlaut des Auftraggebers und wird nicht verändert. Abschnitt 2 ordnet ihn und vergibt IDs (A-01 bis A-10) und ergänzt spätere Entscheidungen des Auftraggebers (ab A-11). Abschnitt 3 sammelt offene Punkte, Abschnitt 4 die entschiedenen.
 
 ## 1. Originalwortlaut
 
@@ -40,6 +40,15 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-08 | Gliederungsebenen des Designers: Tag, Einheit, Block, Set/Superset, Übung, Wiederholungen, Gewicht/Intensität. Die Aufzählung ist offen („...“). |
 | A-09 | Pausenzeiten sind planbar. |
 | A-10 | Alles ist sehr grafisch dargestellt und umgesetzt. |
+| A-11 | Nur der Auftraggeber nutzt die App. |
+| A-12 | Die App plant und protokolliert: Ist-Werte absolvierter Trainings werden erfasst und mit dem Plan verglichen. |
+| A-13 | Pausen erscheinen in der Zeitleiste einer Einheit immer als Fläche. Die Zahl (Dauer) ist optional einblendbar. |
+| A-14 | Ruhe und Erholung sind eigene Kalendereinträge. Auch Schlaf und Sauna sind mit Uhrzeit planbar. Erweitert A-02. |
+| A-15 | Geplant wird am Handy und am PC, trainiert mit Handy und Uhr. |
+| A-16 | Der Kalender bietet Tages-, Wochen- und Monatsansicht, Ziehen und Ablegen, Serientermine und Erinnerungen. |
+| A-17 | Ausdauereinheiten bestehen aus Einlaufen, Intervallen und Auslaufen. Jeder Abschnitt hat Dauer oder Distanz und ein Ziel: Pace, Zone, Watt oder Gefühl. |
+| A-18 | Übungsbilder sind einheitliche Illustrationen mit 2 bis 3 Bewegungsphasen, markiertem Zielmuskel und dem häufigsten Fehler. |
+| A-19 | Der Nutzer kann eigene Übungen anlegen. Sie sind optional als Variante markierbar, mit Verweis auf die Basisübung. |
 
 ### Rahmenbedingungen
 
@@ -56,11 +65,22 @@ Nicht entschieden. Antworten kommen vom Auftraggeber, nicht aus Annahmen der Age
 
 | ID | Frage | Betrifft |
 |---|---|---|
-| O-01 | Nutzt nur der Auftraggeber die App oder auch andere Personen? | A-01 |
-| O-02 | Auf welchen Geräten wird geplant, auf welchen trainiert? | A-01, A-10 |
-| O-03 | Geht es nur um Planung, oder werden absolvierte Trainings auch protokolliert und ausgewertet? | A-01 |
-| O-04 | Welche Outlook-Funktionen sind gemeint: Tages-, Wochen- und Monatsansicht, Drag-and-drop, Serientermine, Erinnerungen? | A-02 |
-| O-05 | Wie wird Ausdauertraining gegliedert (Distanz, Dauer, Zonen, Intervalle), das nicht aus Sätzen und Wiederholungen besteht? | A-05, A-08 |
-| O-06 | An welchen Stellen gibt es Pausen: zwischen Sätzen, Übungen, Blöcken, Einheiten? | A-09 |
-| O-07 | Welchen Stil haben die Übungsbilder, und wie viele Phasen einer Bewegung zeigen sie? | A-06 |
-| O-08 | Kann der Nutzer eigene Übungen ergänzen? | A-04 |
+| O-06 | An welchen Stellen gibt es Pausen: zwischen Sätzen, Übungen, Blöcken, Einheiten? (Die Darstellung ist mit A-13 entschieden.) | A-09 |
+| O-09 | Zählen Pausen immer in die angezeigte Gesamtdauer? (Empfehlung aus dem Kickoff: ja.) | A-09, A-13 |
+| O-10 | Werden Ruheeinträge abgehakt oder in Serien-Zählern (Streaks) gewertet? (Empfehlung aus dem Kickoff: nein.) | A-14 |
+
+Neue offene Punkte bekommen die nächste freie O-ID.
+
+## 4. Entschiedene Punkte
+
+Entscheidungen des Auftraggebers vom 28.12.2026.
+
+| ID | Frage war | Entscheidung |
+|---|---|---|
+| O-01 | Nutzt nur der Auftraggeber die App? | A-11 |
+| O-02 | Geräte zum Planen und Trainieren? | A-15 |
+| O-03 | Nur planen oder auch protokollieren? | A-12 |
+| O-04 | Welche Outlook-Funktionen? | A-16 |
+| O-05 | Gliederung von Ausdauertraining? | A-17 |
+| O-07 | Stil und Phasen der Übungsbilder? | A-18 |
+| O-08 | Eigene Übungen? | A-19 |
