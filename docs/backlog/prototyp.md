@@ -7,7 +7,7 @@
 Grundlage: `docs/anforderungen.md` (bis A-71, O-11).
 
 - **Annahme:** „Prototyp“ meint einen klickbaren Figma-Prototyp (Frage 1). „Bereit“ gilt unter dieser Annahme.
-- **Figma:** Die Mockups sind hier noch nicht angelegt. Die Bildschirmtabelle ist die Vorlage dafür.
+- **Figma:** Mockups sind angelegt (Abschnitt „Mockups“). Stories ab US-32 sind dort noch nicht eingearbeitet; erstes Paket: [Änderungsliste Designer](aenderungen-designer.md).
 - **Schätzung:** S/M/L für Mockups und Klickpfad, ein Vorschlag für das Team und noch nicht abgestimmt.
 - **Priorität:** mein Vorschlag für den Prototypen. Sie ändert nichts an den Anforderungen.
 - **Kennzeichnung:** „(Vorschlag)“ ist nicht vom Auftraggeber entschieden. „Lücke“ ist noch zu klären.
