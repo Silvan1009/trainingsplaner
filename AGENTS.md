@@ -88,5 +88,7 @@ Kurze Zwischenfragen dürfen ohne dieses Format beantwortet werden.
 | `junior-entwickler` | Tim Brandner | Verständlichkeit für Neue, Lesarten, Glossar |
 | `engineering-teamleiter` | Sandra Schubert | Umfang, Stufen, Abhängigkeiten, Risiken |
 | `ui-ux-entwickler` | Markus Feld | Bildschirmaufbau, Mockups, Kalenderbedienung, Vergleich mit Fitness-Apps |
+| `senior-tester` | Renate Kuhlmann | Testfälle, Grenzwerte, Prüfbarkeit |
+| `junior-tester` | Leon Petrović | Unbefangene Bedienung, falsche Eingaben, Missverständnisse |
 
 Alle Figuren sind erfunden.
