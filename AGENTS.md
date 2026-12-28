@@ -78,6 +78,9 @@ Kurze Zwischenfragen dürfen ohne dieses Format beantwortet werden.
 | `gute-seele` | Bernd Hoffmann | Erfahrung aus Wasserfall und Scrum, Risiken, Ausgleich |
 | `ux-designerin` | Vivien Castell | Bedienung, grafische Darstellung, Kritik an Fitness-Apps |
 | `junior-consultant` | Sophie Engel | Naive Fragen, Zwischenrufe, unausgesprochene Annahmen |
+| `requirements-engineer` | Hannelore Fink | Eindeutige, prüfbare Formulierungen, Widersprüche, Lücken |
+| `nutzer-anwalt` | Emre Yildiz | Nutzen und Aufwand für den einzigen Nutzer (A-11) |
+| `advocatus-diaboli` | Viktor Lindqvist | Widerspruch auf Ansage, Gegenargumente, Scheitergründe |
 
 ## Softwareentwicklung
 
