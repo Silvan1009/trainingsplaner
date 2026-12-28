@@ -101,6 +101,14 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-69 | Die Steigerungswarnung vergleicht die letzten 7 Tage mit dem Schnitt von 4 Wochen. Präzisiert A-45. |
 | A-70 | Beim Kürzen bleibt der Block vom Typ Hauptteil erhalten; der Nutzer kann auch andere Blöcke markieren. Präzisiert A-25 und A-49. |
 | A-71 | Eine Koppeleinheit zählt anteilig je Sportart: Radteil beim Rad, Laufteil beim Lauf. Präzisiert A-53 und A-62. |
+| A-72 | Der Prototyp ist klickbar in Figma, die Planungsphase bleibt. Ungeklärtes (Warnsätze, Gefühlsskala, Verpflegungsangaben, Phasennamen, fehlende Bilder) erscheint darin als Platzhalter. |
+| A-73 | Die Warnung zur Wochenlast vergleicht die letzten 7 Tage mit den 4 Wochen davor. Bei zu wenig Daten wird nicht gewarnt, sondern „zu wenig Daten“ angezeigt. Präzisiert A-31 und A-69. |
+| A-74 | Die Vorschau der Wochenlast zeigt die 7 Tage bis zum Zieltag (Trainiertes plus Geplantes) und erscheint auch beim Kürzen. Präzisiert A-38 und A-46. |
+| A-75 | Bei Kraft gibt der Nutzer einmal eine änderbare Zeit je Satz als Vorgabe für die Dauer an. Ein Abschnitt nur mit Distanz zeigt die Dauer als unvollständig; das gilt für Lauf, Rad und Schwimmen. Präzisiert A-21, A-48 und A-66. |
+| A-76 | Sätze ohne Gewicht zählen in der Wochenlast mit und werden als „davon ohne Gewicht“ ausgewiesen. Präzisiert A-53. |
+| A-77 | Beim Ändern oder Löschen eines Serientermins wählt der Nutzer „nur dieser“, „dieser und folgende“ oder „alle“. Präzisiert A-16. |
+| A-78 | Eine unterbrochene Einheit bleibt fortsetzbar bis zum nächsten Termin derselben Sportart; ohne Folgetermin bleibt sie offen, bis der Nutzer sie beendet. Präzisiert A-47. |
+| A-79 | An der Uhr kann der Nutzer anzeigen, abhaken, unterbrechen und fortsetzen; Werte ändert er dort nicht. Präzisiert A-15. |
 
 ### Rahmenbedingungen
 
@@ -118,6 +126,7 @@ Neue offene Punkte bekommen die nächste freie O-ID (ab O-12).
 | ID | Offener Punkt |
 |---|---|
 | O-11 | Warnsätze je Übung (A-28) sind noch nicht entworfen. Vor dem Start der Entwicklung entwirft die KI sie, der Auftraggeber gibt sie listenweise frei (A-42). |
+| O-12 | Die Schwelle, ab der vor zu schneller Steigerung gewarnt wird (A-31, A-73), ist offen. Bis dahin gilt ein gekennzeichneter Beispielwert. |
 
 ## 4. Entschiedene Punkte
 
@@ -168,6 +177,21 @@ Entscheidung vom 28.12.2026. Die Fragen stehen in `meetings/termin-4/ergebnis.md
 | 5 | Was ist der Hauptteil beim Kürzen? | A-70 |
 | 6 | Wie zählt eine Koppeleinheit? | A-71 |
 | 7 | Wann Warnsätze entwerfen und freigeben? | Später, vor der Entwicklung (O-11) |
+
+### Refinement 1
+
+Entscheidung vom 28.12.2026. Die Fragen stehen in `meetings/refinement-1/protokoll.md` und `backlog/prototyp.md`.
+
+| Frage | Inhalt | Entscheidung |
+|---|---|---|
+| 1 | Was ist der Prototyp? | A-72 |
+| 2 | Wann wird gewarnt? | A-73 |
+| 3 | Welche 7 Tage zeigt die Vorschau? | A-74 |
+| 4 | Dauer ohne Zeitangabe? | A-75 |
+| 5 | Sätze ohne Gewicht? | A-76 |
+| 6 | Serie ändern oder löschen? | A-77 |
+| 7 | Wie lange fortsetzbar? | A-78 |
+| 8 | Was kann die Uhr? | A-79 |
 
 ### Kickoff-Vorschläge
 

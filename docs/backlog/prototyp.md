@@ -56,7 +56,7 @@ Die Glossar-Erklärung ist eine Einblendung und kein eigener Bildschirm.
 
 Figma-Datei: [Trainingsplaner – Prototyp Mockups](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE)
 
-Klickbare Entwürfe mit Beispielwerten. Figuren und Warnsätze sind Platzhalter. Die offenen Fragen unten sind mit der jeweiligen Empfehlung dargestellt, aber nicht entschieden.
+Klickbare Entwürfe mit Beispielwerten. Figuren und Warnsätze sind Platzhalter. Sie folgen den Entscheidungen A-72 bis A-79.
 
 | Nr. | Name | PC | Handy |
 |---|---|---|---|
@@ -77,7 +77,7 @@ Klickbare Entwürfe mit Beispielwerten. Figuren und Warnsätze sind Platzhalter.
 | S16 | Wettkampf | [4:531](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-531) | [1:396](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=1-396) |
 | S17 | Einstellungen | [4:577](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-577) | [3:318](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-318) |
 | S18 | Einheit ansehen | [4:301](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-301) | [1:236](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=1-236) |
-| S13 | Trainingsansicht Uhr | – | Uhr: [3:105](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-105), [3:117](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-117), [3:124](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-124) |
+| S13 | Trainingsansicht Uhr | – | Uhr: [5:2](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=5-2), [3:105](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-105), [3:117](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-117), [3:124](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-124) |
 
 ## Stories
 
@@ -91,7 +91,7 @@ Als Nutzer möchte ich eine gefüllte Beispielwoche durchklicken, damit ich alle
 - Jede Übung hat überall denselben Namen, dasselbe Bild und dieselben Werte.
 
 Anforderungen: A-03, A-05, A-20, A-69 · Bildschirme: alle · Priorität: Muss
-Schätzung: M · Bereit: offen (Fragen 1, 2)
+Schätzung: M · Bereit: ja
 
 ### US-31 Bildregeln
 Als Nutzer möchte ich einheitliche Übungsbilder, damit ich sie ohne Umlernen lese.
@@ -157,7 +157,7 @@ Als Nutzer möchte ich Termine wiederholen und erinnert werden, damit ich nichts
 - Lücke: Auf welchem Gerät erscheint sie, und was steht auf dem Sperrbildschirm?
 
 Anforderungen: A-12, A-16 · Bildschirme: S03 · Priorität: Soll
-Schätzung: M · Bereit: offen (Frage 6)
+Schätzung: M · Bereit: ja
 
 ### US-04 Ruhe und Erholung
 Als Nutzer möchte ich Ruhetag, Schlaf und Sauna eintragen, damit Erholung Platz im Plan hat.
@@ -185,7 +185,7 @@ Als Nutzer möchte ich einen Wettkampf mit Phasen planen, damit ich auf den Term
 - Lücke: Sind die Phasen fest oder frei benennbar, und darf ein Wettkampf ohne Phase sein?
 
 Anforderungen: A-63 · Bildschirme: S01, S16 · Priorität: Soll
-Schätzung: M · Bereit: offen (Frage 1)
+Schätzung: M · Bereit: ja
 
 ### Epic 2: Workout-Designer
 
@@ -220,7 +220,7 @@ Als Nutzer möchte ich Gesamtdauer und reine Trainingszeit sehen, damit ich wei�
 - Bei reiner Distanz sind die Werte als „unvollständig“ gekennzeichnet (Vorschlag).
 
 Anforderungen: A-21, A-43, A-57, A-66 · Bildschirme: S05, S06, S07, S18 · Priorität: Muss
-Schätzung: M · Bereit: offen (Frage 4)
+Schätzung: M · Bereit: ja
 
 ### US-10 Ausdauereinheit bauen
 Als Nutzer möchte ich Einlaufen, Intervalle und Auslaufen planen, damit Lauf, Rad und Schwimmen vollständig sind.
@@ -231,7 +231,7 @@ Als Nutzer möchte ich Einlaufen, Intervalle und Auslaufen planen, damit Lauf, R
 - Lücke: Sind Einlaufen und Auslaufen dasselbe wie Warm-up und Cool-down (A-17, A-25)?
 
 Anforderungen: A-17, A-48, A-52, A-66 · Bildschirme: S06 · Priorität: Muss
-Schätzung: L · Bereit: offen (Frage 4, Schwimmen)
+Schätzung: L · Bereit: ja
 
 ### US-11 Ziele und Bezugswerte
 Als Nutzer möchte ich je Abschnitt ein Ziel setzen, damit ich die Intensität treffe.
@@ -242,7 +242,7 @@ Als Nutzer möchte ich je Abschnitt ein Ziel setzen, damit ich die Intensität t
 - Lücke: Was zeigt „Zone 2“ ohne Bezugswert, und ist Pace dann wählbar?
 
 Anforderungen: A-17, A-51, A-55 · Bildschirme: S06, S17 · Priorität: Soll
-Schätzung: M · Bereit: offen (Frage 1)
+Schätzung: M · Bereit: ja
 
 ### US-12 Mobility- und Yoga-Einheit bauen
 Als Nutzer möchte ich Haltungen und Bewegungen mit Seite und Tempo planen, damit die Einheit nicht wie Krafttraining aussieht.
@@ -269,7 +269,7 @@ Als Nutzer möchte ich Verpflegung vormerken, damit ich sie in langen Einheiten 
 - Seine Angaben sind bis zur Klärung Platzhalter.
 
 Anforderungen: A-64 · Bildschirme: S06, S12, S13 · Priorität: Kann
-Schätzung: S · Bereit: offen (Frage 1)
+Schätzung: S · Bereit: ja
 
 ### US-15a Kurzfassung
 Als Nutzer möchte ich eine Einheit kürzen, damit ich auch an engen Tagen trainiere.
@@ -302,7 +302,7 @@ Als Nutzer möchte ich in meinen Worten suchen, damit ich keine Fachnamen kennen
 - Lücke: Was bedeutet „Dauer“ bei einer Übung?
 
 Anforderungen: A-27, A-39 · Bildschirme: S08 · Priorität: Muss
-Schätzung: M · Bereit: offen (Bedeutung von „Dauer“, Frage 1)
+Schätzung: M · Bereit: offen (Bedeutung von „Dauer“)
 
 ### US-17 Übung verstehen
 Als Nutzer möchte ich Bild und Warnhinweis sehen, damit ich die Übung richtig ausführe.
@@ -312,7 +312,7 @@ Als Nutzer möchte ich Bild und Warnhinweis sehen, damit ich die Übung richtig 
 - Ausgearbeitet werden die Muster, der Rest sind gekennzeichnete Platzhalter.
 
 Anforderungen: A-06, A-18, A-28, A-50 · Bildschirme: S09 · Priorität: Muss
-Schätzung: L · Bereit: offen (Frage 1)
+Schätzung: L · Bereit: ja
 
 ### US-18 Tauschen und ausschließen
 Als Nutzer möchte ich Varianten tauschen und Übungen ausschließen, damit der Plan zu mir passt.
@@ -333,7 +333,7 @@ Als Nutzer möchte ich eigene Übungen anlegen, damit nichts Fehlendes mich aufh
 - Lücke: Woher kommt das Bild, und lässt sich die Übung löschen?
 
 Anforderungen: A-19, A-39, A-52 · Bildschirme: S08, S10 · Priorität: Soll
-Schätzung: S · Bereit: offen (Frage 1)
+Schätzung: S · Bereit: ja
 
 ### US-20 Begriffe nachschlagen
 Als Nutzer möchte ich Begriffe antippen, damit ich sie ohne Umweg verstehe.
@@ -368,7 +368,7 @@ Als Nutzer möchte ich den Schritt am Handgelenk sehen, damit das Handy liegen b
 - Lücke: Genügt auf der Uhr eine Bildphase (A-18)?
 
 Anforderungen: A-13, A-15, A-39 · Bildschirme: S13 · Priorität: Muss
-Schätzung: M · Bereit: offen (Frage 8)
+Schätzung: M · Bereit: ja
 
 ### US-23 Unterbrechen und fortsetzen
 Als Nutzer möchte ich an derselben Stelle weitermachen, damit eine Störung nichts kostet.
@@ -380,7 +380,7 @@ Als Nutzer möchte ich an derselben Stelle weitermachen, damit eine Störung nic
 - Lücke: Läuft die Pausenzeit weiter?
 
 Anforderungen: A-23, A-47, A-68 · Bildschirme: S02, S12 · Priorität: Muss
-Schätzung: M · Bereit: offen (Frage 7)
+Schätzung: M · Bereit: ja
 
 ### US-24 Nachtragen und vergleichen
 Als Nutzer möchte ich nachträglich erfassen und vergleichen, damit ich sehe, was wirklich passiert ist.
@@ -403,7 +403,7 @@ Als Nutzer möchte ich meine Last je Sportart sehen, damit ich nichts Unvergleic
 - Ohne Training steht je Sportart 0.
 
 Anforderungen: A-30, A-38, A-44, A-53 · Bildschirme: S04 · Priorität: Muss
-Schätzung: M · Bereit: offen (Frage 5)
+Schätzung: M · Bereit: ja
 
 ### US-26 Folgen einer Änderung sehen
 Als Nutzer möchte ich beim Planen und Verschieben die Folge sehen, damit ich bewusst umplane.
@@ -414,7 +414,7 @@ Als Nutzer möchte ich beim Planen und Verschieben die Folge sehen, damit ich be
 - Unvollständige Werte (reine Distanz) sind gekennzeichnet.
 
 Anforderungen: A-30, A-46, A-58 · Bildschirme: S01, S02, S04 · Priorität: Muss
-Schätzung: M · Bereit: offen (Frage 3)
+Schätzung: M · Bereit: ja
 
 ### US-27 Vor zu schneller Steigerung warnen
 Als Nutzer möchte ich nach tatsächlich Trainiertem gewarnt werden, damit ich gegensteuern kann.
@@ -424,7 +424,7 @@ Als Nutzer möchte ich nach tatsächlich Trainiertem gewarnt werden, damit ich g
 - Lücke: Vergleicht Ausdauer Stunden oder Kilometer?
 
 Anforderungen: A-31, A-45, A-58, A-69 · Bildschirme: S04 · Priorität: Muss
-Schätzung: S · Bereit: offen (Frage 2)
+Schätzung: S · Bereit: ja
 
 ### US-28a Verlauf und Körper
 Als Nutzer möchte ich Verlauf und Belastung als Bild sehen, damit ich Muster erkenne.
@@ -456,48 +456,9 @@ Schätzung: M · Bereit: offen (Lücke)
 
 A-33 und A-36 sind gestrichen.
 
-## Offene Fragen an den Auftraggeber
+## Entschiedene Fragen
 
-**1. Was ist der Prototyp, und dürfen Platzhalter hinein?**
-- A: Klickbar in Figma, die Planungsphase bleibt; Ungeklärtes (Warnsätze, Gefühlsskala, Verpflegungsangaben, Phasennamen, fehlende Bilder) erscheint als Platzhalter.
-- B: Lauffähige App. Dann startet die Entwicklung (R-01, R-04), und die Warnsätze müssen vorher freigegeben sein (O-11).
-- **Empfehlung:** A.
-
-**2. Wann wird gewarnt (A-31, A-69)?**
-- A: Vergleich mit den 4 Wochen vor den letzten 7 Tagen; bei weniger Daten keine Warnung, nur „zu wenig Daten“; Schwelle vorerst ein gekennzeichneter Beispielwert.
-- B: Sie legen Schwelle, Vergleichszeitraum und Verhalten bei wenig Daten jetzt selbst fest.
-- **Empfehlung:** A.
-
-**3. Welche 7 Tage zeigt die Vorschau, und erscheint sie auch beim Kürzen (A-38, A-46)?**
-- A: Die 7 Tage bis zum Zieltag, Trainiertes plus Geplantes; auch beim Kürzen.
-- B: Die 7 Tage ab heute; nur beim Planen und Verschieben.
-- **Empfehlung:** A.
-
-**4. Woher kommt die Dauer ohne Zeitangabe (A-21, A-48, A-66)?**
-- A: Bei Kraft gibt der Nutzer eine Zeit je Satz einmal als änderbare Vorgabe an. Reine Distanz zeigt „unvollständig“. Schwimmen folgt Lauf und Rad.
-- B: Jeder Satz und jeder Schwimmabschnitt braucht eine eigene Dauer.
-- **Empfehlung:** A, weil es viel weniger Tippen ist.
-
-**5. Wie zählen Sätze ohne Gewicht, etwa Klimmzüge (A-53)?**
-- A: Sie zählen mit und werden als „davon ohne Gewicht“ ausgewiesen.
-- B: Nur Sätze mit Gewicht zählen.
-- **Empfehlung:** A.
-
-**6. Was gilt beim Ändern oder Löschen einer Serie (A-16)?**
-- A: „Nur dieser“ oder „alle“.
-- B: Zusätzlich „dieser und folgende“.
-- **Empfehlung:** B.
-
-**7. Wie lange bleibt Unterbrochenes fortsetzbar (A-47)?**
-- A: „Gleiche Art“ heißt gleiche Sportart; ohne Folgetermin bleibt die Einheit offen, bis Sie sie beenden.
-- B: „Gleiche Art“ heißt gleiche Vorlage oder Serie; ohne Folgetermin gilt eine feste Frist, die Sie nennen.
-- **Empfehlung:** A.
-
-**8. Was kann die Uhr (A-15)?**
-- A: Nur anzeigen.
-- B: Anzeigen, abhaken, unterbrechen und fortsetzen.
-- C: Wie B, zusätzlich Werte ändern.
-- **Empfehlung:** B.
+Alle acht Fragen hat der Auftraggeber am 28.12.2026 nach Empfehlung entschieden: A-72 bis A-79 in `../anforderungen.md`. Offen bleibt die Warnschwelle (O-12). Fragenummern in den Stories verweisen auf diese Liste: Frage 1 = A-72 … Frage 8 = A-79.
 
 ## Reihenfolge (Vorschlag)
 
