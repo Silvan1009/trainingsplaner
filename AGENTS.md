@@ -79,4 +79,13 @@ Kurze Zwischenfragen dürfen ohne dieses Format beantwortet werden.
 | `ux-designerin` | Vivien Castell | Bedienung, grafische Darstellung, Kritik an Fitness-Apps |
 | `junior-consultant` | Sophie Engel | Naive Fragen, Zwischenrufe, unausgesprochene Annahmen |
 
+## Softwareentwicklung
+
+| Agent | Figur | Fragen, für die er da ist |
+|---|---|---|
+| `software-architekt` | Dr. Gregor Weiland | Zusammenhänge, Widersprüche, Fachbegriffe, schwer umkehrbare Entscheidungen |
+| `senior-entwickler` | Miriam Osei | Sonderfälle, Prüfbarkeit, versteckter Aufwand |
+| `junior-entwickler` | Tim Brandner | Verständlichkeit für Neue, Lesarten, Glossar |
+| `engineering-teamleiter` | Sandra Schubert | Umfang, Stufen, Abhängigkeiten, Risiken |
+
 Alle Figuren sind erfunden.
