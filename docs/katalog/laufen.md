@@ -1,12 +1,12 @@
 # Katalog: laufen
 
-> Entwurf von `marathonlaeuferin` (Sonnet mit Websuche). Noch nicht vom Auftraggeber bestätigt (A-41), Quellen nicht einzeln geprüft.
+> **Vom Auftraggeber bestätigt am 28.12.2026** (A-41). Entschieden: unbelegte Einträge bleiben, Distanzwiederholungen sind ein Eintrag, Trail/Berg und Gehen/Geh-Lauf bleiben, alle Tests bleiben. Gestrichen: Aqua und Spezialgeräte, Leichtathletik-Disziplinen.
+> Entwurf von `marathonlaeuferin` (Sonnet mit Websuche). Quellen nicht einzeln geprüft. Die Notizen am Ende stammen aus der Recherche und beschreiben den Stand vor der Bestätigung.
 
 # Übungskatalog Laufen: Laufeinheiten und Lauf-ABC (Entwurf zur Freigabe, A-41/A-42)
 
 **Stand:** 28.12.2026. Bezug: A-05, A-35.
 
-**Kennzeichnung:** Ein **†** hinter dem Namen heißt: Der Eintrag stammt aus Fachwissen und wurde in den Suchergebnissen nicht belegt. Die Angaben zu Zielmuskel und Schwerpunkt sind durchgehend eine fachliche Einordnung.
 
 ---
 
@@ -18,12 +18,12 @@
 |---|---|---|---|---|
 | Lockerer Dauerlauf | Easy Run, Base Run, GA1-Lauf | Grundlagenausdauer; Waden, Oberschenkel, Gesäß | Laufschuhe | – |
 | Regenerationslauf | Recovery Run | Erholung, aktive Durchblutung | Laufschuhe | Lockerer Dauerlauf |
-| Mittlerer Dauerlauf † | Steady Run | Aerobe Ausdauer (GA1/GA2) | Laufschuhe | Lockerer Dauerlauf |
-| Zügiger Dauerlauf † | Moderate Run, GA2-Lauf | Aerobe Kapazität | Laufschuhe | Lockerer Dauerlauf |
-| Mittellanger Dauerlauf † | Medium-Long Run | Aerobe Ausdauer | Laufschuhe | Lockerer Dauerlauf |
-| Lauf nach Gefühl † | Run by Feel | Körperwahrnehmung, Grundlagenausdauer | Laufschuhe | Lockerer Dauerlauf |
+| Mittlerer Dauerlauf | Steady Run | Aerobe Ausdauer (GA1/GA2) | Laufschuhe | Lockerer Dauerlauf |
+| Zügiger Dauerlauf | Moderate Run, GA2-Lauf | Aerobe Kapazität | Laufschuhe | Lockerer Dauerlauf |
+| Mittellanger Dauerlauf | Medium-Long Run | Aerobe Ausdauer | Laufschuhe | Lockerer Dauerlauf |
+| Lauf nach Gefühl | Run by Feel | Körperwahrnehmung, Grundlagenausdauer | Laufschuhe | Lockerer Dauerlauf |
 | Lockerer Lauf mit Steigerungen | Easy Run with Strides | Grundlagenausdauer, Schrittfrequenz | Laufschuhe | Lockerer Dauerlauf |
-| Doppellauf † | Double Run, Two-a-Day | Umfang, Erholung zwischen zwei Läufen | Laufschuhe | Lockerer Dauerlauf |
+| Doppellauf | Double Run, Two-a-Day | Umfang, Erholung zwischen zwei Läufen | Laufschuhe | Lockerer Dauerlauf |
 | Shakeout-Lauf | Shakeout Run | Lockerung vor dem Wettkampf | Laufschuhe | Regenerationslauf |
 | Progressionslauf | Progression Run, Crescendolauf | Tempogefühl, aerobe bis Schwellenausdauer | Laufschuhe | – |
 
@@ -34,14 +34,14 @@
 | Langer Dauerlauf | Long Run | Fettstoffwechsel, Ausdauer; gesamte Beinmuskulatur | Laufschuhe | – |
 | Long Run mit Endbeschleunigung | Fast Finish Long Run | Tempohärte bei Ermüdung | Laufschuhe | Langer Dauerlauf |
 | Progressiver Long Run | Progressive Long Run | Ausdauer, Tempogefühl | Laufschuhe | Langer Dauerlauf |
-| Long Run mit Marathontempo-Blöcken † | Marathon Pace Long Run | Wettkampfspezifische Ausdauer | Laufschuhe | Langer Dauerlauf |
-| Long Run mit Tempowechseln † | Alternating Long Run | Laktatverwertung, Rhythmuswechsel | Laufschuhe | Langer Dauerlauf |
-| Überlanger Lauf † | Over-Distance Run | Ermüdungsresistenz | Laufschuhe, Verpflegung | Langer Dauerlauf |
-| Long Run mit Verpflegungstraining † | Fueling Practice Run, Gut Training | Verträglichkeit, Wettkampfroutine | Trinkflasche, Gels | Langer Dauerlauf |
+| Long Run mit Marathontempo-Blöcken | Marathon Pace Long Run | Wettkampfspezifische Ausdauer | Laufschuhe | Langer Dauerlauf |
+| Long Run mit Tempowechseln | Alternating Long Run | Laktatverwertung, Rhythmuswechsel | Laufschuhe | Langer Dauerlauf |
+| Überlanger Lauf | Over-Distance Run | Ermüdungsresistenz | Laufschuhe, Verpflegung | Langer Dauerlauf |
+| Long Run mit Verpflegungstraining | Fueling Practice Run, Gut Training | Verträglichkeit, Wettkampfroutine | Trinkflasche, Gels | Langer Dauerlauf |
 | Long Run mit wenig Kohlenhydraten | Depletion Run | Fettstoffwechsel | Laufschuhe | Langer Dauerlauf |
-| Nüchternlauf † | Fasted Run | Fettstoffwechsel | Laufschuhe | Lockerer Dauerlauf |
+| Nüchternlauf | Fasted Run | Fettstoffwechsel | Laufschuhe | Lockerer Dauerlauf |
 | Back-to-back Long Runs | Back-to-back | Laufen mit vorermüdeten Beinen (Ultra) | Laufschuhe | Langer Dauerlauf |
-| Zeit auf den Beinen † | Time on Feet | Belastungsverträglichkeit von Sehnen und Muskeln | Laufschuhe, Rucksack | Langer Dauerlauf |
+| Zeit auf den Beinen | Time on Feet | Belastungsverträglichkeit von Sehnen und Muskeln | Laufschuhe, Rucksack | Langer Dauerlauf |
 
 ### 1.3 Tempo, Schwelle und Wettkampftempo
 
@@ -52,71 +52,66 @@
 | Doppelte Schwelle | Double Threshold | Schwellenumfang an einem Tag | Laufschuhe, Uhr | Schwellenintervalle |
 | Tempowechsellauf | Alternations | Laktatverwertung | Laufschuhe | Tempodauerlauf |
 | Gebrochener Tempolauf | Broken Tempo | Schwellenumfang | Laufschuhe | Tempodauerlauf |
-| Marathontempolauf † | Marathon Pace Run | Wettkampfspezifische Ausdauer | Laufschuhe, Uhr | Tempodauerlauf |
-| Halbmarathontempolauf † | Half Marathon Pace Run | Schwellennahe Ausdauer | Laufschuhe, Uhr | Tempodauerlauf |
-| Wettkampftempo-Intervalle † | Race Pace Intervals (5 km, 10 km) | Tempogefühl, Ökonomie | Laufschuhe, Uhr | Intervalllauf |
+| Marathontempolauf | Marathon Pace Run | Wettkampfspezifische Ausdauer | Laufschuhe, Uhr | Tempodauerlauf |
+| Halbmarathontempolauf | Half Marathon Pace Run | Schwellennahe Ausdauer | Laufschuhe, Uhr | Tempodauerlauf |
+| Wettkampftempo-Intervalle | Race Pace Intervals (5 km, 10 km) | Tempogefühl, Ökonomie | Laufschuhe, Uhr | Intervalllauf |
 | Special Block (Canova) | Special Block | Marathonspezifik, zwei harte Einheiten am Tag | Laufschuhe | Marathontempolauf |
-| Testwettkampf † | Tune-up Race | Formüberprüfung | Laufschuhe | – |
+| Testwettkampf | Tune-up Race | Formüberprüfung | Laufschuhe | – |
 
 ### 1.4 Fahrtspiel
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Fahrtspiel | Fartlek | Tempowechsel, aerob-anaerob | Laufschuhe | – |
-| Strukturiertes Fahrtspiel † | Structured Fartlek, z. B. 1 min/1 min | VO2max, Schwelle | Uhr | Fahrtspiel |
-| Pyramiden-Fahrtspiel † | Ladder Fartlek, z. B. 1-2-3-2-1 min | Tempogefühl | Uhr | Fahrtspiel |
-| Mona-Fahrtspiel † | Mona Fartlek | VO2max, Schwelle | Uhr | Strukturiertes Fahrtspiel |
+| Strukturiertes Fahrtspiel | Structured Fartlek, z. B. 1 min/1 min | VO2max, Schwelle | Uhr | Fahrtspiel |
+| Pyramiden-Fahrtspiel | Ladder Fartlek, z. B. 1-2-3-2-1 min | Tempogefühl | Uhr | Fahrtspiel |
+| Mona-Fahrtspiel | Mona Fartlek | VO2max, Schwelle | Uhr | Strukturiertes Fahrtspiel |
 
 ### 1.5 Intervalle (beliebiger Untergrund)
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Intervalllauf | Interval Training | VO2max; Herz-Kreislauf, Beinmuskulatur | Uhr | – |
-| Kurze Intervalle † | Short Intervals (bis ca. 1 min) | Ökonomie, anaerobe Kapazität | Uhr | Intervalllauf |
-| Lange Intervalle † | Long Intervals (ca. 3–8 min) | VO2max, Schwelle | Uhr | Intervalllauf |
+| Kurze Intervalle | Short Intervals (bis ca. 1 min) | Ökonomie, anaerobe Kapazität | Uhr | Intervalllauf |
+| Lange Intervalle | Long Intervals (ca. 3–8 min) | VO2max, Schwelle | Uhr | Intervalllauf |
 | Wiederholungsläufe | Repetitions (R-Training) | Schnelligkeit, Laufökonomie | Uhr | Intervalllauf |
 | 30/30-Intervalle | 30-30s | VO2max | Uhr | Intervalllauf |
 | Billat-Intervalle | Billat Workout, z. B. 5 × 3 min | VO2max | Uhr | Lange Intervalle |
 | 4×4-Intervalle | Norwegian 4x4 | VO2max, Herz-Kreislauf | Uhr | Lange Intervalle |
 | 30-20-10-Intervalle | 10-20-30 Training | VO2max, Schnelligkeit | Uhr | Intervalllauf |
-| Sprintintervalle † | Sprint Interval Training | Anaerobe Kapazität | Uhr | Intervalllauf |
-| Tabata-Laufintervalle † | Tabata, 20/10 | Anaerobe und aerobe Kapazität | Uhr | Intervalllauf |
+| Sprintintervalle | Sprint Interval Training | Anaerobe Kapazität | Uhr | Intervalllauf |
+| Tabata-Laufintervalle | Tabata, 20/10 | Anaerobe und aerobe Kapazität | Uhr | Intervalllauf |
 
 ### 1.6 Bahneinheiten
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Bahnintervalle | Track Intervals | VO2max, Tempogefühl | 400-m-Bahn | Intervalllauf |
-| 200-m-Wiederholungen | 200s | Schnelligkeit, Ökonomie | Bahn | Bahnintervalle |
-| 400-m-Wiederholungen | 400s | VO2max, Tempohärte | Bahn | Bahnintervalle |
-| 800-m-Wiederholungen | 800s | VO2max | Bahn | Bahnintervalle |
-| 1000-m-Wiederholungen | 1k Repeats | VO2max, Schwelle | Bahn | Bahnintervalle |
-| Meilenwiederholungen | Mile Repeats | Schwelle, VO2max | Bahn oder Straße | Bahnintervalle |
-| 2000-m-Wiederholungen † | 2k Repeats | Schwelle | Bahn | Bahnintervalle |
-| Yasso 800s | Yasso 800s | Marathonvorbereitung, VO2max | Bahn | 800-m-Wiederholungen |
+| Distanzwiederholungen | Track Repeats (200 m bis 2000 m, Meile) | Tempo und Ausdauer je nach Strecke | Laufschuhe | Intervalllauf |
+| Yasso 800s | Yasso 800s | Marathonvorbereitung, VO2max | Bahn | Distanzwiederholungen |
 | Pyramidenlauf | Pyramid | Tempowechsel, VO2max | Bahn | Bahnintervalle |
 | Leiterintervalle | Ladder | Tempogefühl bei wechselnder Distanz | Bahn | Bahnintervalle |
 | Absteigende Intervalle | Cutdowns | Tempohärte, Steigerung | Bahn | Bahnintervalle |
-| Float-Intervalle † | Float 400s, In-and-Out 200s | Schwelle mit zügiger Trabpause | Bahn | Bahnintervalle |
-| Deek's Quarters † | Deek's Quarters | 400er mit schneller kurzer Pause | Bahn | Float-Intervalle |
+| Float-Intervalle | Float 400s, In-and-Out 200s | Schwelle mit zügiger Trabpause | Bahn | Bahnintervalle |
+| Deek's Quarters | Deek's Quarters | 400er mit schneller kurzer Pause | Bahn | Float-Intervalle |
 | Michigan-Workout | Michigan | Tempowechsel unter Ermüdung | Bahn und Straße | Bahnintervalle |
-| Kenianische Diagonalen † | Diagonals | Schnelligkeit, lockeres Tempolaufen | Rasenplatz | Steigerungsläufe |
+| Kenianische Diagonalen | Diagonals | Schnelligkeit, lockeres Tempolaufen | Rasenplatz | Steigerungsläufe |
 
 ### 1.7 Sprints, Steigerungen und Widerstandsläufe
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Steigerungsläufe | Strides, Accelerations | Schrittfrequenz, Lauftechnik | Laufschuhe | – |
-| Barfuß-Steigerungen † | Barefoot Strides | Fußmuskulatur, Sprunggelenk | Rasen | Steigerungsläufe |
+| Barfuß-Steigerungen | Barefoot Strides | Fußmuskulatur, Sprunggelenk | Rasen | Steigerungsläufe |
 | Kurzsprints | Sprints (30–60 m) | Schnellkraft; Gesäß, Beinrückseite, Waden | Bahn | – |
 | Fliegende Sprints | Flying Sprints | Maximalgeschwindigkeit | Bahn, Hütchen | Kurzsprints |
 | Ins-and-Outs | Ins and Outs | Wechsel zwischen Sprint und Rollenlassen | Bahn, Hütchen | Fliegende Sprints |
-| Startübungen † | Block Starts, Standing Starts | Antritt; Gesäß, Quadrizeps | Startblock oder keines | Kurzsprints |
-| Sprintausdauerläufe † | Speed Endurance | Anaerobe Kapazität | Bahn | Kurzsprints |
+| Startübungen | Block Starts, Standing Starts | Antritt; Gesäß, Quadrizeps | Startblock oder keines | Kurzsprints |
+| Sprintausdauerläufe | Speed Endurance | Anaerobe Kapazität | Bahn | Kurzsprints |
 | Tempoläufe (Sprinttraining) | Tempo Runs, Extensive Tempo | Laufspezifische Ausdauer | Bahn oder Rasen | – |
 | Widerstandsläufe | Resisted Sprints | Antriebskraft; Gesäß, Beinrückseite | Zugwiderstand | Kurzsprints |
-| Schlittenzugsprint † | Sled Sprint | Antriebskraft, Beschleunigung | Zugschlitten | Widerstandsläufe |
-| Fallschirmsprint † | Parachute Sprint | Antriebskraft | Sprintfallschirm | Widerstandsläufe |
+| Schlittenzugsprint | Sled Sprint | Antriebskraft, Beschleunigung | Zugschlitten | Widerstandsläufe |
+| Fallschirmsprint | Parachute Sprint | Antriebskraft | Sprintfallschirm | Widerstandsläufe |
 | Bergabsprints | Overspeed Downhill | Supramaximale Schrittfrequenz | Leichtes Gefälle | Kurzsprints |
 | Zugunterstützte Sprints | Assisted Sprints | Supramaximale Geschwindigkeit | Zugvorrichtung | Kurzsprints |
 
@@ -128,57 +123,52 @@
 | Kurze Bergintervalle | Short Hill Repeats | Kraftausdauer, VO2max | Steigung | – |
 | Lange Bergintervalle | Long Hill Repeats | Schwelle, Kraftausdauer | Langer Anstieg | Kurze Bergintervalle |
 | Bergdauerlauf | Sustained Hill Climb | Aerobe Kraftausdauer | Langer Anstieg | – |
-| Bergtempolauf † | Uphill Tempo | Schwelle | Anstieg | Bergdauerlauf |
-| Hügellauf † | Hilly Run, Rolling Hills | Ausdauer, Kraft | Profilierte Strecke | Lockerer Dauerlauf |
+| Bergtempolauf | Uphill Tempo | Schwelle | Anstieg | Bergdauerlauf |
+| Hügellauf | Hilly Run, Rolling Hills | Ausdauer, Kraft | Profilierte Strecke | Lockerer Dauerlauf |
 | Lydiard-Bergzirkel | Lydiard Hill Circuit | Kraft, Technik, Schnelligkeit | Anstieg | Kurze Bergintervalle |
-| Bergsprünge † | Hill Bounding | Sprungkraft; Gesäß, Waden | Steigung | Sprunglauf |
+| Bergsprünge | Hill Bounding | Sprungkraft; Gesäß, Waden | Steigung | Sprunglauf |
 | Bergabintervalle | Downhill Repeats | Exzentrische Kraft Quadrizeps, Technik | Gefälle | – |
 | Treppenläufe | Stair Running, Stair Repeats | Gesäß, Quadrizeps, Waden | Treppe, Stadionstufen | Kurze Bergintervalle |
-| Treppensprünge † | Stair Bounds | Sprungkraft | Treppe | Treppenläufe |
+| Treppensprünge | Stair Bounds | Sprungkraft | Treppe | Treppenläufe |
 
 ### 1.9 Trail
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Traildauerlauf † | Easy Trail Run | Ausdauer, Fußstabilität, Sprunggelenk | Trailschuhe | Lockerer Dauerlauf |
-| Langer Traillauf † | Long Trail Run | Ausdauer, Geländeanpassung | Trailschuhe, Trinkweste | Langer Dauerlauf |
+| Traildauerlauf | Easy Trail Run | Ausdauer, Fußstabilität, Sprunggelenk | Trailschuhe | Lockerer Dauerlauf |
+| Langer Traillauf | Long Trail Run | Ausdauer, Geländeanpassung | Trailschuhe, Trinkweste | Langer Dauerlauf |
 | Trailintervalle | Trail Intervals | VO2max im Gelände | Trailschuhe | Intervalllauf |
 | Anstieg-Abstieg-Runden | Hill Loops | Wechsel zwischen Kraft bergauf und Technik bergab | Trailschuhe | Trailintervalle |
 | Downhill-Techniktraining | Downhill Technique | Koordination, Kniegelenk, Quadrizeps | Trailschuhe | Bergabintervalle |
-| Technik im verblockten Gelände † | Technical Terrain Drills | Trittsicherheit, Sprunggelenk | Trailschuhe | Traildauerlauf |
+| Technik im verblockten Gelände | Technical Terrain Drills | Trittsicherheit, Sprunggelenk | Trailschuhe | Traildauerlauf |
 | Zügiges Berggehen | Power Hiking | Gesäß, Waden, Quadrizeps | Trailschuhe | – |
 | Lauf-Hike-Intervalle | Run/Hike Intervals | Aerobe Kraftausdauer bergauf | Trailschuhe | Zügiges Berggehen |
 | Stocktraining | Pole Hiking/Running | Beine, Schultern, Trizeps | Trailstöcke | Zügiges Berggehen |
-| Höhenmetereinheit † | Vert Workout | Kraftausdauer, Höhenmeter | Berg oder Laufband | Bergdauerlauf |
+| Höhenmetereinheit | Vert Workout | Kraftausdauer, Höhenmeter | Berg oder Laufband | Bergdauerlauf |
 | Wettkampfsimulation Berg/Trail | Race Simulation | Spezifische Ausdauer, Verpflegung | Wettkampfausrüstung | Langer Traillauf |
-| Nachtlauf † | Night Run | Trittsicherheit bei Dunkelheit | Stirnlampe | Traildauerlauf |
-| Fastpacking † | Fastpacking | Mehrtagesausdauer mit Gepäck | Laufrucksack | Zeit auf den Beinen |
+| Nachtlauf | Night Run | Trittsicherheit bei Dunkelheit | Stirnlampe | Traildauerlauf |
+| Fastpacking | Fastpacking | Mehrtagesausdauer mit Gepäck | Laufrucksack | Zeit auf den Beinen |
 
 ### 1.10 Laufband
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Laufband-Dauerlauf † | Treadmill Run | Grundlagenausdauer | Laufband | Lockerer Dauerlauf |
-| Laufband-Intervalle † | Treadmill Intervals | VO2max | Laufband | Intervalllauf |
-| Laufband-Tempolauf † | Treadmill Tempo | Schwelle | Laufband | Tempodauerlauf |
-| Laufband-Progression † | Treadmill Progression | Tempogefühl | Laufband | Progressionslauf |
-| Laufband-Pyramide † | Treadmill Pyramid (Tempo oder Steigung) | Ausdauer, Kraft | Laufband | Laufband-Intervalle |
+| Laufband-Dauerlauf | Treadmill Run | Grundlagenausdauer | Laufband | Lockerer Dauerlauf |
+| Laufband-Intervalle | Treadmill Intervals | VO2max | Laufband | Intervalllauf |
+| Laufband-Tempolauf | Treadmill Tempo | Schwelle | Laufband | Tempodauerlauf |
+| Laufband-Progression | Treadmill Progression | Tempogefühl | Laufband | Progressionslauf |
+| Laufband-Pyramide | Treadmill Pyramid (Tempo oder Steigung) | Ausdauer, Kraft | Laufband | Laufband-Intervalle |
 | Steigungsintervalle | Incline Intervals | Gesäß, Waden, Herz-Kreislauf | Laufband | Kurze Bergintervalle |
 | Steigungsgehen 12-3-30 | 12-3-30 | Gesäß, Beinrückseite, Waden | Laufband | Gehen |
-| Curved-Treadmill-Intervalle | Manual/Curved Treadmill | Antrieb aus der hinteren Kette | Gebogenes Laufband ohne Motor | Laufband-Intervalle |
-| Antischwerkraft-Lauf | Anti-Gravity Treadmill | Ausdauer bei reduziertem Körpergewicht | AlterG | Lockerer Dauerlauf |
-| Unterwasserlaufband | Underwater Treadmill | Ausdauer, gelenkschonend | Unterwasserlaufband | Lockerer Dauerlauf |
 
 ### 1.11 Besondere Untergründe, Wasser, Zusatzgewicht
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Aquajogging-Dauerlauf | Deep Water Running | Ausdauer ohne Stoßbelastung; Hüftbeuger, Gesäß | Aquagürtel, tiefes Becken | Lockerer Dauerlauf |
-| Aquajogging-Intervalle | Pool Intervals | Herz-Kreislauf | Aquagürtel | Intervalllauf |
-| Sandlauf † | Sand Running | Fuß, Waden, Sprunggelenk | Strand oder Sandplatz | Lockerer Dauerlauf |
-| Schneelauf † | Snow Running | Hüftbeuger, Fußstabilität | Schuhe mit Profil oder Spikes | Lockerer Dauerlauf |
-| Barfußlauf † | Barefoot Running | Fußmuskulatur, Achillessehne | Barfuß, Rasen | Lockerer Dauerlauf |
-| Crosslauf † | Cross Country | Kraftausdauer auf weichem Boden | Spikes oder Trailschuhe | – |
+| Sandlauf | Sand Running | Fuß, Waden, Sprunggelenk | Strand oder Sandplatz | Lockerer Dauerlauf |
+| Schneelauf | Snow Running | Hüftbeuger, Fußstabilität | Schuhe mit Profil oder Spikes | Lockerer Dauerlauf |
+| Barfußlauf | Barefoot Running | Fußmuskulatur, Achillessehne | Barfuß, Rasen | Lockerer Dauerlauf |
+| Crosslauf | Cross Country | Kraftausdauer auf weichem Boden | Spikes oder Trailschuhe | – |
 | Lauf mit Gewichtsweste | Weighted Vest Run | Kraftausdauer, gesamte Beine | Gewichtsweste | Lockerer Dauerlauf |
 
 ### 1.12 Gehen und Geh-Lauf
@@ -187,11 +177,11 @@
 |---|---|---|---|---|
 | Geh-Lauf-Intervalle | Run-Walk, Couch-to-5k-Prinzip | Einstieg Ausdauer, Gewöhnung der Gelenke | Laufschuhe | – |
 | Galloway-Methode | Jeffing, Run-Walk-Run | Lange Distanzen mit geplanten Gehpausen | Intervalluhr | Geh-Lauf-Intervalle |
-| Wogging † (siehe Lücken) | Walk-Jog | Sanfter Einstieg | Laufschuhe | Geh-Lauf-Intervalle |
+| Wogging (siehe Lücken) | Walk-Jog | Sanfter Einstieg | Laufschuhe | Geh-Lauf-Intervalle |
 | Gehen | Walking | Grundlagenausdauer, Waden, Hüfte | Schuhe | – |
 | Zügiges Gehen | Brisk/Power Walking | Ausdauer, Gesäß | Schuhe | Gehen |
 | Nordic Walking | Nordic Walking | Beine, Schultern, Rumpf | Nordic-Walking-Stöcke | Gehen |
-| Gehen mit Last | Rucking, Weighted Walk † | Gesäß, Rumpf | Rucksack oder Weste | Gehen |
+| Gehen mit Last | Rucking, Weighted Walk | Gesäß, Rumpf | Rucksack oder Weste | Gehen |
 
 ### 1.13 Ein- und Auslaufen, Tests
 
@@ -209,14 +199,12 @@
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Koppellauf † | Brick Run | Umstellung vom Rad aufs Laufen | Laufschuhe | – |
-| Pendellauf zur Arbeit † | Run Commute | Umfang im Alltag | Laufrucksack | Lockerer Dauerlauf |
-| Gruppenlauf † | Group Run, Lauftreff | Ausdauer, Motivation | Laufschuhe | Lockerer Dauerlauf |
+| Koppellauf | Brick Run | Umstellung vom Rad aufs Laufen | Laufschuhe | – |
+| Pendellauf zur Arbeit | Run Commute | Umfang im Alltag | Laufrucksack | Lockerer Dauerlauf |
+| Gruppenlauf | Group Run, Lauftreff | Ausdauer, Motivation | Laufschuhe | Lockerer Dauerlauf |
 | Lauf mit Hund | Canicross | Ausdauer, Rumpfstabilität | Zuggurt, Hundegeschirr | – |
-| Lauf mit Kinderwagen † | Stroller Running | Ausdauer, Rumpf | Laufkinderwagen | Lockerer Dauerlauf |
+| Lauf mit Kinderwagen | Stroller Running | Ausdauer, Rumpf | Laufkinderwagen | Lockerer Dauerlauf |
 | Müllsammellauf | Plogging | Ausdauer, Beuge-Bewegungen | Beutel, Handschuhe | Lockerer Dauerlauf |
-| Orientierungslauf † | Orienteering | Ausdauer, Navigation, Fußgelenk | Kompass, Karte | – |
-| Hindernislauf | Obstacle Course Running | Ausdauer, Ganzkörperkraft | Hindernisse | – |
 | Stundenrunden-Lauf | Backyard Ultra (6,7 km je Stunde) | Ultraausdauer | Laufschuhe, Verpflegung | – |
 
 ---
@@ -236,7 +224,7 @@
 | Unterfersen | Unterfersen | Kurbelbewegung, Beinrückseite, Hüfte | – | Anfersen |
 | Hopserlauf | Skipping for Height, Skips | Abdruck, Waden, Körperspannung | – | – |
 | Sprunglauf | Bounding | Sprungkraft; Gesäß, Waden | – | – |
-| Zuglauf † (Ausführung offen) | Zuglauf | Ziehende Bodenarbeit; Beinrückseite, Gesäß | – | – |
+| Zuglauf (Ausführung offen) | Zuglauf | Ziehende Bodenarbeit; Beinrückseite, Gesäß | – | – |
 | Sidesteps/Seitgalopp | Side Shuffle | Abduktoren, Adduktoren | – | – |
 | Überkreuzlauf | Carioca, Grapevine, Karaoke | Hüftrotation, Koordination | – | – |
 | Rückwärtslaufen | Backward Running | Quadrizeps, Waden, Koordination | – | – |
@@ -247,15 +235,15 @@
 |---|---|---|---|---|
 | A-Marsch | A-March | Haltung, Hüftbeuger | – | – |
 | A-Skip | A-Skip | Gesäß, Beinrückseite, Rhythmus | – | A-Marsch |
-| B-Marsch † | B-March | Greifender Fußaufsatz | – | A-Marsch |
+| B-Marsch | B-March | Greifender Fußaufsatz | – | A-Marsch |
 | B-Skip | B-Skip | Beinrückseite, Kniestreckung | – | A-Skip |
 | C-Skip | C-Skip | Hüftöffnung | – | A-Skip |
-| A-Lauf † | A-Run | Frequenz mit Kniehub | – | A-Skip |
+| A-Lauf | A-Run | Frequenz mit Kniehub | – | A-Skip |
 | Dribbling über Knöchelhöhe | Ankle Dribbles | Sprunggelenk, Frequenz | – | Fußgelenkarbeit |
 | Dribbling über Wadenhöhe | Calf Dribbles | Schrittzyklus | – | Dribbling über Knöchelhöhe |
 | Dribbling über Kniehöhe | Knee Dribbles | Schrittzyklus, Hüftbeuger | – | Dribbling über Knöchelhöhe |
-| Schnelle Beine einseitig † | Fast Leg | Frequenz, Hüftbeuger | – | A-Skip |
-| Gestreckte-Beine-Lauf † | Straight Leg Run, Scherenlauf | Beinrückseite, Gesäß | – | – |
+| Schnelle Beine einseitig | Fast Leg | Frequenz, Hüftbeuger | – | A-Skip |
+| Gestreckte-Beine-Lauf | Straight Leg Run, Scherenlauf | Beinrückseite, Gesäß | – | – |
 | Scheren mit gestrecktem Bein | Straight Leg Scissors | Beinrückseite, Hüfte | – | Gestreckte-Beine-Lauf |
 | Gestreckte Sprungläufe | Straight Leg Bounds | Hüftstreckung, Schrittlänge | – | Sprunglauf |
 
@@ -294,10 +282,10 @@
 |---|---|---|---|---|
 | Koordinationsleiter-Läufe | Ladder Drills | Frequenz, Fußarbeit | Koordinationsleiter | Skippings |
 | Hütchenlauf | Cone Drills | Richtungswechsel, Koordination | Hütchen | – |
-| Frequenzläufe über Minihürden † | Wicket Runs | Schrittlänge und Frequenz | Minihürden | Steigerungsläufe |
-| Skippings in Steigerungslauf † | Drill-to-Run | Übertrag der Technik | – | Skippings |
-| Kniehebelauf in Steigerungslauf † | Drill-to-Run | Übertrag der Technik | – | Kniehebelauf |
-| Anfersen in Steigerungslauf † | Drill-to-Run | Übertrag der Technik | – | Anfersen |
+| Frequenzläufe über Minihürden | Wicket Runs | Schrittlänge und Frequenz | Minihürden | Steigerungsläufe |
+| Skippings in Steigerungslauf | Drill-to-Run | Übertrag der Technik | – | Skippings |
+| Kniehebelauf in Steigerungslauf | Drill-to-Run | Übertrag der Technik | – | Kniehebelauf |
+| Anfersen in Steigerungslauf | Drill-to-Run | Übertrag der Technik | – | Anfersen |
 
 ---
 
@@ -400,7 +388,6 @@ Die URLs stammen aus den Suchergebnissen. Ausgewertet wurden nur die Zusammenfas
 
 **Stand:** 28.12.2026. Bezug: A-05, A-35.
 
-**Kennzeichnung:** Ein **†** hinter dem Namen heißt: Der Eintrag stammt aus Fachwissen und wurde in den Suchergebnissen nicht belegt. Die Angaben zu Zielmuskel und Schwerpunkt sind eine fachliche Einordnung.
 
 ## Laufeinheiten
 
@@ -408,38 +395,34 @@ Die URLs stammen aus den Suchergebnissen. Ausgewertet wurden nur die Zusammenfas
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Kadenzlauf † | Cadence Run, Metronomlauf | Schrittfrequenz, Lauftechnik | Uhr oder Metronom | Lockerer Dauerlauf |
-| Nasenatmungslauf † | Nasal Breathing Run | Atemrhythmus, niedrige Intensität | Laufschuhe | Lockerer Dauerlauf |
-| MAF-Lauf † | MAF Training, Maffetone-Methode | Grundlagenausdauer mit Pulsobergrenze | Pulsuhr | Lockerer Dauerlauf |
-| Hitzeanpassungslauf † | Heat Acclimation Run | Anpassung an Wärme, Herz-Kreislauf | Laufschuhe, Trinkflasche | Lockerer Dauerlauf |
-| Höhentrainingslauf † | Altitude Training Run | Ausdauer bei geringerem Sauerstoffangebot | Laufschuhe | Lockerer Dauerlauf |
+| Kadenzlauf | Cadence Run, Metronomlauf | Schrittfrequenz, Lauftechnik | Uhr oder Metronom | Lockerer Dauerlauf |
+| Nasenatmungslauf | Nasal Breathing Run | Atemrhythmus, niedrige Intensität | Laufschuhe | Lockerer Dauerlauf |
+| MAF-Lauf | MAF Training, Maffetone-Methode | Grundlagenausdauer mit Pulsobergrenze | Pulsuhr | Lockerer Dauerlauf |
+| Hitzeanpassungslauf | Heat Acclimation Run | Anpassung an Wärme, Herz-Kreislauf | Laufschuhe, Trinkflasche | Lockerer Dauerlauf |
+| Höhentrainingslauf | Altitude Training Run | Ausdauer bei geringerem Sauerstoffangebot | Laufschuhe | Lockerer Dauerlauf |
 
 ### Intervalle, Zirkel und Wettkampf
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Critical-Velocity-Intervalle | CV Intervals | Schwellennahe Ausdauer, VO2max | Uhr | Lange Intervalle |
-| Pendelläufe † | Shuttle Runs | Antritt, Abbremsen; Knie, Sprunggelenk | Hütchen | Intervalllauf |
+| Pendelläufe | Shuttle Runs | Antritt, Abbremsen; Knie, Sprunggelenk | Hütchen | Intervalllauf |
 | Oregon-Zirkel | Oregon Circuit | Laufabschnitte im Wechsel mit Kraftübungen, ganzer Körper | Bahn oder Rundkurs | – |
-| Staffellauf | Relay | Schnelligkeit, Wechsel im Team | Staffelstab, Bahn | – |
-| Stabwechsel-Training | Baton Exchange Drill | Koordination, Timing | Staffelstab | Staffellauf |
-| Wettkampf † | Race (5 km bis Ultra) | Wettkampfspezifische Ausdauer | Wettkampfausrüstung | – |
+| Wettkampf | Race (5 km bis Ultra) | Wettkampfspezifische Ausdauer | Wettkampfausrüstung | – |
 
 ### Bahn-Hindernislauf
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Hindernisintervalle auf der Bahn | Steeplechase Intervals | Rhythmus und Ausdauer über Hindernisse; Hüfte, Gesäß | Hürden oder Hindernisbalken | Bahnintervalle |
-| Wassergrabentraining | Water Jump Drill | Absprung und Landung; Sprunggelenk, Knie | Wassergraben, Hindernisbalken | Hindernisintervalle auf der Bahn |
 
 ### Treppe, Berg und Schnee
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Treppenhauslauf | Tower Running, Stair Climbing | Ausdauer bergauf; Gesäß, Quadrizeps, Waden | Hochhaustreppe | Treppenläufe |
-| Treppensteiger-Einheit † | Stair Climber, Stepmill | Gesäß, Quadrizeps, Herz-Kreislauf | Treppensteigergerät | Treppenläufe |
-| Bergaufgehen mit Zusatzgewicht † | Weighted Uphill Hike | Muskelausdauer; Gesäß, Quadrizeps, Waden | Rucksack mit Gewicht | Zügiges Berggehen |
-| Schneeschuhlauf † | Snowshoe Running | Hüftbeuger, Gesäß, Ausdauer | Laufschneeschuhe | – |
+| Treppensteiger-Einheit | Stair Climber, Stepmill | Gesäß, Quadrizeps, Herz-Kreislauf | Treppensteigergerät | Treppenläufe |
+| Bergaufgehen mit Zusatzgewicht | Weighted Uphill Hike | Muskelausdauer; Gesäß, Quadrizeps, Waden | Rucksack mit Gewicht | Zügiges Berggehen |
+| Schneeschuhlauf | Snowshoe Running | Hüftbeuger, Gesäß, Ausdauer | Laufschneeschuhe | – |
 
 ### Laufband und Gehen
 
@@ -470,8 +453,8 @@ Die URLs stammen aus den Suchergebnissen. Ausgewertet wurden nur die Zusammenfas
 | Fersengang | Heel Walks | Schienbeinmuskulatur, Sprunggelenk | – | – |
 | Ausfallschrittgehen | Walking Lunges | Gesäß, Quadrizeps, Hüfte | – | – |
 | Hopserlauf rückwärts | Backward Skips | Koordination, Waden | – | Hopserlauf |
-| Hopserlauf mit Armkreisen † | Skips with Arm Circles | Koordination, Schultern | – | Hopserlauf |
-| Galopp vorwärts † | Gallop | Abdruck, Waden, Rhythmus | – | – |
+| Hopserlauf mit Armkreisen | Skips with Arm Circles | Koordination, Schultern | – | Hopserlauf |
+| Galopp vorwärts | Gallop | Abdruck, Waden, Rhythmus | – | – |
 
 ### Technik im Stand
 
@@ -483,10 +466,6 @@ Die URLs stammen aus den Suchergebnissen. Ausgewertet wurden nur die Zusammenfas
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Übergehen von Hürden | Hurdle Walkovers | Hüftbeweglichkeit, Koordination | Hürden | – |
-| Schwungbein-Übung | Lead Leg Drill | Hüftbeuger, Kniestreckung | Hürden | Übergehen von Hürden |
-| Nachziehbein-Übung | Trail Leg Drill | Hüftabspreizung und -rotation | Hürden | Übergehen von Hürden |
-| Hürden-Hopserlauf | Hurdle Skips | Rhythmus, Abdruck, Hüfte | Flache Hürden | Hopserlauf |
 
 ## Quellen
 
