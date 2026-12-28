@@ -52,6 +52,33 @@ Die Glossar-Erklärung ist eine Einblendung und kein eigener Bildschirm.
 
 **Gestaltungshinweis (Vorschlag):** Nichts nur über Farbe zeigen, immer mit Wort, Symbol oder Muster.
 
+## Mockups
+
+Figma-Datei: [Trainingsplaner – Prototyp Mockups](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE)
+
+Klickbare Entwürfe mit Beispielwerten. Figuren und Warnsätze sind Platzhalter. Die offenen Fragen unten sind mit der jeweiligen Empfehlung dargestellt, aber nicht entschieden.
+
+| Nr. | Name | PC | Handy |
+|---|---|---|---|
+| S01 | Kalender | [1:2](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=1-2) | – |
+| S02 | Kalender mobil | – | [1:139](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=1-139) |
+| S03 | Termin anlegen | [4:242](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-242) | [1:190](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=1-190) |
+| S04 | Wochenlast | [1:293](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=1-293) | [1:350](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=1-350) |
+| S05 | Designer Kraft | [2:2](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=2-2) | [2:134](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=2-134) |
+| S06 | Designer Ausdauer | [2:194](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=2-194) | [4:2](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-2) |
+| S07 | Designer Mobility/Yoga | [4:810](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-810) | [2:263](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=2-263) |
+| S08 | Katalog und Suche | [4:368](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-368) | [2:326](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=2-326) |
+| S09 | Übungsdetail | [4:432](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-432) | [2:393](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=2-393) |
+| S10 | Eigene Übung | [4:492](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-492) | [2:455](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=2-455) |
+| S11 | Vorlagen und Kurzfassung | [2:494](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=2-494) | [4:68](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-68) |
+| S12 | Trainingsansicht (+ Pause) | – | [3:2](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-2), [3:91](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-91) |
+| S14 | Nachtragen und Plan/Ist | [3:136](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-136) | [4:128](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-128) |
+| S15 | Auswertung | [3:231](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-231) | [4:187](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-187) |
+| S16 | Wettkampf | [4:531](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-531) | [1:396](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=1-396) |
+| S17 | Einstellungen | [4:577](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-577) | [3:318](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-318) |
+| S18 | Einheit ansehen | [4:301](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=4-301) | [1:236](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=1-236) |
+| S13 | Trainingsansicht Uhr | – | Uhr: [3:105](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-105), [3:117](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-117), [3:124](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=3-124) |
+
 ## Stories
 
 ### Epic 0: Grundlagen
