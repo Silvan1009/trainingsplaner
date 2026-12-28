@@ -2,6 +2,12 @@
 
 > Simuliertes Meeting. Alle Figuren sind erfunden, die Beiträge stammen von Haiku-Agents. Das sind Meinungen und Vorschläge, keine Anforderungen und keine Entscheidungen.
 
+## Korrekturen nach Prüfung
+
+Nachträglich von Claude geprüft (nur Stichproben). Diese Hinweise gehen dem Text darunter vor.
+
+- **Felix Adler widerspricht sich nicht.** In der Diskussion wollte er Pausen nur auf Wunsch zeigen. In seiner späteren Zusammenstellung gibt er das für die Gesamtdauer auf. Konflikt 2, Risiko 11 und Nächster Schritt 4 sind damit überholt. Offen bleibt nur, was standardmäßig sichtbar ist (O-06).
+
 ## Kurzfassung
 
 Das Kickoff hat klare Grundlinien ergeben, aber noch keine Entscheidungen. Nichts ist implementiert (R-01), und die Anforderungen in `docs/anforderungen.md` bleiben unverändert. Gemeinsamer Nenner: Ein Kalender, in dem Trainings als Termine stehen (A-02, A-03). Eine Einheit zeigt oben die Gesamtdauer inklusive Pausen und darunter eine Zeitleiste (A-09, A-10). Unterbrechen startet nicht neu (A-07). Warnzeichen stehen als ein Satz an der Übung (A-04). Begriffe sind vor der Oberfläche definiert (A-08).
