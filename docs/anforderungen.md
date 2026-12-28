@@ -1,6 +1,6 @@
 # Anforderungen: Trainingsplan-App
 
-Stand: 28.12.2026, nach Termin 3 (Ausdauer und Beweglichkeit). Phase: Planung. Es wird noch nichts implementiert und noch nicht über die Entwicklung nachgedacht.
+Stand: 28.12.2026, nach Termin 4 (Anforderungen und Software). Phase: Planung. Es wird noch nichts implementiert und noch nicht über die Entwicklung nachgedacht.
 
 Diese Datei ist die einzige gültige Quelle für die Anforderungen. Abschnitt 1 ist der Originalwortlaut des Auftraggebers und wird nicht verändert. Abschnitt 2 ordnet ihn und vergibt IDs (A-01 bis A-10) und ergänzt spätere Entscheidungen des Auftraggebers (ab A-11). Abschnitt 3 sammelt offene Punkte, Abschnitt 4 die entschiedenen.
 
@@ -74,10 +74,10 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-42 | Die KI entwirft und pflegt Warnhinweise und Katalog, der Auftraggeber gibt frei. |
 | A-43 | Lockeres Gehen, Traben oder Rollen zwischen Belastungen zählt, wenn überhaupt, als Erholung, nicht als Trainingszeit. *Geändert durch A-57: eigens geplantes Gehen zählt.* |
 | A-44 | Die Wochenlast wird getrennt gezeigt: Ausdauer in Stunden, Kraft in Sätzen mit Gewicht. Gesamtstunden nur zur Information. |
-| A-45 | Die Steigerungswarnung vergleicht die letzten 7 Tage mit dem Schnitt mehrerer Wochen. Die Zahl der Wochen ist nicht festgelegt. |
+| A-45 | Die Steigerungswarnung vergleicht die letzten 7 Tage mit dem Schnitt mehrerer Wochen. Die Zahl der Wochen ist nicht festgelegt. *Zahl der Wochen festgelegt durch A-69.* |
 | A-46 | Beim Planen oder Verschieben zeigt eine Vorschau die Wochenlast vorher und nachher mit Hinweis. Die Warnung (A-31) kommt erst nach tatsächlich Trainiertem. |
 | A-47 | Eine unterbrochene Einheit lässt sich bis zur nächsten geplanten Einheit derselben Art fortsetzen. |
-| A-48 | Fehlt eine Dauer, verlangt die App die Eingabe. |
+| A-48 | Fehlt eine Dauer, verlangt die App die Eingabe. *Geändert durch A-66: Distanz genügt.* |
 | A-49 | Beim Kürzen bleibt der vom Nutzer markierte Hauptteil erhalten. Ohne Markierung bleibt je Sportart ein Hauptblock mit Ziel. |
 | A-50 | Bilder für Ausdauer und Beweglichkeit markieren den Zielmuskel, ergänzt um Belastungsschwerpunkt oder Gelenk. |
 | A-51 | Ein Ziel „nach Gefühl“ wird über eine feste Skala angegeben. |
@@ -95,6 +95,12 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-63 | Wettkampftermine mit Vorbereitungsphasen sind planbar. |
 | A-64 | Verpflegung lässt sich in langen Einheiten planen. |
 | A-65 | Trainingslager und Reisetage stehen im Kalender. |
+| A-66 | Bei Lauf und Rad genügt je Abschnitt Dauer oder Distanz. Bei reiner Distanz zählt die Zeit erst nach dem Training. Ändert A-48. |
+| A-67 | Ist-Werte lassen sich während der Einheit oder nachträglich eintragen. Präzisiert A-12. |
+| A-68 | Bei einer abgebrochenen Einheit zählt jeder absolvierte Teil an dem Tag, an dem er trainiert wurde. Präzisiert A-23 und A-38. |
+| A-69 | Die Steigerungswarnung vergleicht die letzten 7 Tage mit dem Schnitt von 4 Wochen. Präzisiert A-45. |
+| A-70 | Beim Kürzen bleibt der Block vom Typ Hauptteil erhalten; der Nutzer kann auch andere Blöcke markieren. Präzisiert A-25 und A-49. |
+| A-71 | Eine Koppeleinheit zählt anteilig je Sportart: Radteil beim Rad, Laufteil beim Lauf. Präzisiert A-53 und A-62. |
 
 ### Rahmenbedingungen
 
@@ -107,7 +113,11 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 
 ## 3. Offene Punkte
 
-Zurzeit keine. Neue offene Punkte bekommen die nächste freie O-ID (ab O-11).
+Neue offene Punkte bekommen die nächste freie O-ID (ab O-12).
+
+| ID | Offener Punkt |
+|---|---|
+| O-11 | Warnsätze je Übung (A-28) sind noch nicht entworfen. Vor dem Start der Entwicklung entwirft die KI sie, der Auftraggeber gibt sie listenweise frei (A-42). |
 
 ## 4. Entschiedene Punkte
 
@@ -144,6 +154,20 @@ Entscheidung vom 28.12.2026. Die Fragen stehen in `meetings/termin-3/ergebnis.md
 | F-22 | Kürzen von Mobility/Yoga? | A-59 |
 | – | Kataloge für Schwimmen und Yoga/Yin? | Ja, jetzt, nach dem Verfahren aus A-41 |
 | – | Wochenwerte für Schwimmen und Yoga? | in A-53 enthalten |
+
+### Termin 4
+
+Entscheidung vom 28.12.2026. Die Fragen stehen in `meetings/termin-4/ergebnis.md`.
+
+| Frage | Inhalt | Entscheidung |
+|---|---|---|
+| 1 | Läufe nach Strecke oder Zeit? | A-66 |
+| 2 | Wann Ist-Werte eintragen? | A-67 |
+| 3 | Zählt Abgebrochenes, an welchem Tag? | A-68 |
+| 4 | Über wie viele Wochen vergleichen? | A-69 |
+| 5 | Was ist der Hauptteil beim Kürzen? | A-70 |
+| 6 | Wie zählt eine Koppeleinheit? | A-71 |
+| 7 | Wann Warnsätze entwerfen und freigeben? | Später, vor der Entwicklung (O-11) |
 
 ### Kickoff-Vorschläge
 
