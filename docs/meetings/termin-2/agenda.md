@@ -20,7 +20,7 @@ Wir prüfen, wo die Anforderungen noch Lücken, Widersprüche oder unklare Begri
 
 ## Regeln
 
-- A-01 bis A-33 und R-01 bis R-04 werden nicht neu verhandelt.
+- A-01 bis A-40 und R-01 bis R-04 werden nicht neu verhandelt.
 - Keine Technik, keine Umsetzung (R-01).
 - Die App nutzt nur der Auftraggeber (A-11). Ihr liefert Fachwissen und Testfälle, aus eurem eigenen Alltag folgt noch kein Bedarf. Das gilt auch für mich.
 - Jeder Beitrag beantwortet: Welches Problem löst das? Woran erkenne ich, dass es fertig ist?
@@ -146,15 +146,9 @@ Wir prüfen, wo die Anforderungen noch Lücken, Widersprüche oder unklare Begri
 | `radprofi` | | x | x | | | | |
 | `yoga-lehrerin` | x | | | | | x | x |
 
-## Vorab nur vom Auftraggeber zu beantworten
+## Vorab vom Auftraggeber beantwortet
 
-1. Welche Sportarten trainierst du tatsächlich, und wie oft? (A-05, A-11)
-2. Was muss im Katalog mindestens vorhanden sein, damit er für dich vollständig genug ist? (A-04)
-3. Kennst du dein 1RM, und für welche Übungen? (A-33)
-4. Soll es Streaks überhaupt geben? (A-22)
-5. Läuft deine Trainingswoche von Montag bis Sonntag, oder zählen für dich die letzten sieben Tage? (A-30, A-31)
-6. Welche Darstellungen findest du gelungen „grafisch“, welche nicht? (A-10)
-7. Willst du eine Gesundheitsabfrage oder einen Hinweis auf ärztliche Abklärung? (V-07, bisher nicht gesondert gefragt)
+Alle sieben Vorab-Fragen sind beantwortet und stehen als A-34 bis A-40 in `docs/anforderungen.md`. Diese Anforderungen werden im Termin nicht neu verhandelt. Damit erledigt sich die Leitfrage zu Streaks in TOP 5.
 
 ## Geparkt
 

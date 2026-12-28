@@ -63,6 +63,13 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-31 | Bei zu schneller Steigerung warnt die App. Es bleibt bei der Warnung, sie blockiert nichts. |
 | A-32 | Jede Einheit hat ein Feld für ihr Ziel in einem Satz. |
 | A-33 | Das Gewicht eines Satzes lässt sich in Kilo oder in Prozent des 1RM (Einer-Maximum) vorgeben. Ändert sich das 1RM, passen sich die Kiloangaben an. |
+| A-34 | Trainiert werden Krafttraining, Laufen, Rennrad sowie Mobility und Dehnen. Die Häufigkeit ist nicht angegeben. |
+| A-35 | Der Katalog deckt zuerst die Sportarten aus A-34 gründlich ab. Die übrigen Bereiche aus A-04 und A-05 folgen später. |
+| A-36 | Das 1RM schätzt die App aus Gewicht und Wiederholungen eines Satzes. Der Nutzer kennt seine Werte nicht. |
+| A-37 | Die App hat keine Serien-Zähler (Streaks), auch nicht für Trainings. |
+| A-38 | Wochenlast und Steigerungswarnung zählen die letzten 7 Tage, nicht die Kalenderwoche. |
+| A-39 | „Sehr grafisch“ (A-10) heißt: Zeitleiste und Blöcke statt Listen, Körperansicht der belasteten Muskeln, Verlaufsdiagramme und Übungen immer mit Bild. |
+| A-40 | Die App hat keinen Gesundheitshinweis und keine Gesundheitsabfrage. Die Warnhinweise an den Übungen (A-28) bleiben. |
 
 ### Rahmenbedingungen
 
