@@ -109,6 +109,15 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-77 | Beim Ändern oder Löschen eines Serientermins wählt der Nutzer „nur dieser“, „dieser und folgende“ oder „alle“. Präzisiert A-16. |
 | A-78 | Eine unterbrochene Einheit bleibt fortsetzbar bis zum nächsten Termin derselben Sportart; ohne Folgetermin bleibt sie offen, bis der Nutzer sie beendet. Präzisiert A-47. |
 | A-79 | An der Uhr kann der Nutzer anzeigen, abhaken, unterbrechen und fortsetzen; Werte ändert er dort nicht. Präzisiert A-15. |
+| A-80 | RPE (gefühlte Anstrengung je Satz) ist ein freiwilliges Feld beim Planen, Trainieren und Vergleichen, an PC und Handy. |
+| A-81 | Im Training kann der Nutzer eine Übung überspringen, ohne die Einheit abzubrechen. |
+| A-82 | Im Training kann der Nutzer das Gewicht für alle verbleibenden Sätze einer Übung auf einmal ändern. |
+| A-83 | Varianten einer Übung sind als leichter, ähnlich oder schwerer gekennzeichnet. Präzisiert A-26. |
+| A-84 | Zeit- und Distanzschritte (Ausdauer, Halten) schalten automatisch weiter; Kraftsätze bestätigt der Nutzer mit „Fertig“. |
+| A-85 | Die Trainingsansicht am Handy zeigt wenige große Angaben; weitere (Fehlerbild, letzter Wert) sind antippbar. |
+| A-86 | Der Designer kennt zusätzlich markierte Aufwärmsätze, Dropsatz, Rest-Pause, Myo-Reps, EMOM und AMRAP. Präzisiert A-08. |
+| A-87 | Jede Einheit hat ein freiwilliges Notizfeld. |
+| A-88 | Vor dem Start zeigt die Einheit, welche Geräte gebraucht werden („Du brauchst“). |
 
 ### Rahmenbedingungen
 
@@ -193,6 +202,22 @@ Entscheidung vom 28.12.2026. Die Fragen stehen in `meetings/refinement-1/protoko
 | 7 | Wie lange fortsetzbar? | A-78 |
 | 8 | Was kann die Uhr? | A-79 |
 
+### Review 1
+
+Entscheidung vom 28.12.2026. Die Punkte stehen in `backlog/prototyp.md`, Abschnitt „Aus Review 1“.
+
+| Inhalt | Entscheidung |
+|---|---|
+| RPE am Handy? | A-80 |
+| Überspringen und Restgewicht im Training? | A-81, A-82 |
+| Varianten kennzeichnen? | A-83 |
+| Automatisch weiterschalten? | A-84 |
+| Mehr Angaben oder größer? | A-85 |
+| Weitere Trainingsmethoden? | A-86 |
+| Schwimm-Abgangszeit, Atemzüge, Anspannungsphasen? | Später, nicht im Prototyp |
+| Notizfeld, „Du brauchst“? | A-87, A-88 |
+| Wiederholung nach Schicht, Schlafnähe, „belastet“, Filter „leise“? | Nicht übernommen |
+
 ### Kickoff-Vorschläge
 
 Entscheidung vom 28.12.2026. Die V-IDs stehen in `meetings/kickoff/ergebnis.md`.
@@ -200,6 +225,6 @@ Entscheidung vom 28.12.2026. Die V-IDs stehen in `meetings/kickoff/ergebnis.md`.
 | Vorschlag | Ergebnis |
 |---|---|
 | V-03, V-10, V-24, V-09, V-26, V-06, V-08, V-11, V-16, V-28 | Übernommen als A-23 bis A-32 (in dieser Reihenfolge) |
-| V-17 | Verworfen, soweit es 1RM betrifft (A-33 gestrichen). RPE bleibt Vorschlag. |
+| V-17 | Verworfen, soweit es 1RM betrifft (A-33 gestrichen). RPE bleibt Vorschlag (später mit A-80 übernommen). |
 | V-29, V-31, V-35, V-39 | Gefragt, nicht übernommen. Bleiben Vorschläge. |
 | alle übrigen | Nicht gesondert gefragt. Teile davon können in A-11 bis A-22 aufgegangen sein. |

@@ -613,22 +613,69 @@ Anforderungen: A-27 · Bildschirme: S08 · Priorität: Muss
 Ergänzt: US-16 · Kritik: Gym-Anfängerin, Mobility-Trainer
 Schätzung: S · Bereit: ja
 
+### US-48 RPE erfassen
+Als Nutzer möchte ich je Satz angeben, wie anstrengend er war, damit ich Plan und Gefühl vergleichen kann.
+- RPE ist in S05, S12 und S14 an PC und Handy angebbar und darf leer bleiben.
+- RPE ist im Glossar erklärt.
+
+Anforderungen: A-80, A-29 · Bildschirme: S05, S12, S14 · Priorität: Soll
+Ergänzt: US-07, US-24 · Kritik: Entscheidung Review 1
+Schätzung: S · Bereit: ja
+
+### US-49 Im Training überspringen und Gewicht anpassen
+Als Nutzer möchte ich eine Übung auslassen oder das Restgewicht ändern, damit ich die Einheit passend zu Ende bringe.
+- S12 bietet „Überspringen“; die Übung erscheint in S14 als nicht gemacht.
+- Ein geändertes Gewicht kann auf alle verbleibenden Sätze angewendet werden; erfasste Sätze bleiben.
+
+Anforderungen: A-81, A-82 · Bildschirme: S12, S14 · Priorität: Muss
+Ergänzt: US-21, US-37 · Kritik: Entscheidung Review 1
+Schätzung: S · Bereit: ja
+
+### US-50 Varianten einordnen
+Als Nutzer möchte ich sehen, ob eine Variante leichter oder schwerer ist, damit ich passend tausche.
+- Jede Variante in S09 und beim Tauschen trägt „leichter“, „ähnlich“ oder „schwerer“ als Wort.
+
+Anforderungen: A-83 · Bildschirme: S09, S12 · Priorität: Soll
+Ergänzt: US-18 · Kritik: Entscheidung Review 1
+Schätzung: S · Bereit: offen (Einstufung je Übung fehlt im Katalog)
+
+### US-51 Automatisch weiterschalten
+Als Nutzer möchte ich bei Zeit- und Distanzschritten nichts antippen müssen, damit ich im Rhythmus bleibe.
+- Zeit- und Distanzschritte wechseln am Ende selbst, an Handy und Uhr.
+- Kraftsätze wechseln erst mit „Fertig“.
+
+Anforderungen: A-84 · Bildschirme: S12, S13 · Priorität: Muss
+Ergänzt: US-34 · Kritik: Entscheidung Review 1
+Schätzung: S · Bereit: ja
+
+### US-52 Weitere Trainingsmethoden
+Als Nutzer möchte ich Aufwärmsätze, Dropsätze und Zeitformate planen, damit mein Training so abgebildet ist, wie ich es mache.
+- Sätze sind als Aufwärmsatz markierbar.
+- Dropsatz, Rest-Pause, Myo-Reps, EMOM und AMRAP sind in S05 wählbar und im Glossar erklärt.
+- S12 führt durch die gewählte Methode.
+
+Anforderungen: A-86, A-29 · Bildschirme: S05, S12 · Priorität: Soll
+Ergänzt: US-07 · Kritik: Entscheidung Review 1
+Schätzung: L · Bereit: offen (Zählung in der Wochenlast ungeklärt)
+
+### US-53 Notiz und Geräteliste
+Als Nutzer möchte ich Notizen festhalten und vorher sehen, was ich brauche, damit ich vorbereitet bin.
+- S18 zeigt „Du brauchst“ mit den Geräten der Einheit.
+- Jede Einheit hat ein Notizfeld, das leer bleiben darf.
+
+Anforderungen: A-87, A-88 · Bildschirme: S14, S18 · Priorität: Soll
+Ergänzt: US-30 · Kritik: Entscheidung Review 1
+Schätzung: S · Bereit: ja
+
 ### Nicht übernommen oder zu entscheiden
 
 | Was | Wer | Warum |
 |---|---|---|
-| RPE am Handy beim Planen, Trainieren und Vergleichen | Powerlifterin, Kraft-Coach | RPE ist nur ein Vorschlag (V-17), laut Review am PC aber schon im Plan. Auftraggeber entscheiden. |
-| Übung im Training überspringen, Gewicht für alle Restsätze senken | Bandscheiben-Patient, Hausfrau | Keine A-ID nennt das ausdrücklich. Auftraggeber entscheiden. |
-| Varianten als leichter, ähnlich oder schwerer kennzeichnen | Bandscheiben-Patient, Physiotherapeut | A-26 verlangt nur Tauschen und Ausschließen. Auftraggeber entscheiden. |
-| Abschnitte automatisch weiterschalten oder per „Fertig“ | Radprofi, Marathonläuferin | Gegensätzliche Wünsche, nicht festgelegt. Auftraggeber entscheiden. |
-| Mehr Angaben im Training oder größer und weniger je Seite | IG-Metall-Vater, andere | Zielkonflikt, betrifft US-34 und US-44. Auftraggeber entscheiden. |
-| EMOM, AMRAP, Dropsatz, Rest-Pause, Myo-Reps, markierter Aufwärmsatz | Kraft-Coach, Bodybuilder | Nicht ausdrücklich gefordert, A-08 ist offen formuliert. Auftraggeber entscheiden. |
-| Abgangszeit und weitere Schwimmfelder, Haltedauer in Atemzügen, Anspannungsphasen | Ironman-Weltmeister, Yoga-Lehrerin, Mobility-Trainer | Reichweite von A-52 unklar. Auftraggeber entscheiden. |
+| Abgangszeit und weitere Schwimmfelder, Haltedauer in Atemzügen, Anspannungsphasen | Ironman-Weltmeister, Yoga-Lehrerin, Mobility-Trainer | Auftraggeber: später, nicht im Prototyp. |
 | Deutsche Begriffe vorneweg | IG-Metall-Vater | Keine A-ID; A-29 verlangt nur die Erklärung. |
 | Pilates als Sportart | Pilates-Mutti | Bei F-20 nicht gewählt. |
 | Filter „leise“ und Bewegungsmuster | Hausfrau, Kraft-Coach | A-27 nennt diese Filter nicht. |
-| Wiederholung nach Schichtfolge, Hinweis bei Nähe zum Schlaf, Zeile „belastet“ | IG-Metall-Vater, Longevity-Freak, Physiotherapeut | Keine A-ID. |
-| Notizfeld je Einheit, Zeile „Du brauchst“ | Rad-Coach, Hausfrau | Keine A-ID. |
+| Wiederholung nach Schichtfolge, Hinweis bei Nähe zum Schlaf, Zeile „belastet“ | IG-Metall-Vater, Longevity-Freak, Physiotherapeut | Auftraggeber: nicht übernommen. |
 | Tagesraster mit Beginn und Ende als Höhe | Longevity-Freak | Keine neue Story wegen der Obergrenze; US-01 und das Zeitraster in S02 am Mockup prüfen (A-02). |
 
 ## Nicht im Prototyp
