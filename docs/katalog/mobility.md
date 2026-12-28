@@ -1,6 +1,8 @@
 # Katalog: mobility
 
-> Entwurf von `mobility-trainer` (Sonnet mit Websuche). Noch nicht vom Auftraggeber bestätigt (A-41), Quellen nicht einzeln geprüft.
+> **Vom Auftraggeber bestätigt am 28.12.2026** (A-41). Entschieden: Kraft- und Aktivierungsübungen bleiben, Lauf-ABC bleibt auch hier, Yoga/Yin, Faszienrolle/Ball, PNF/Nervengleiten, Flows und Tiergänge bleiben. Nichts gestrichen.
+> Die Notizen am Ende stammen aus der Recherche und beschreiben den Stand vor der Bestätigung.
+> Entwurf von `mobility-trainer` (Sonnet mit Websuche). Quellen nicht einzeln geprüft.
 
 # Übungskatalog Mobility (A-41)
 

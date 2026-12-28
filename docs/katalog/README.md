@@ -11,8 +11,8 @@ Recherche der Fach-Agents mit Websuche (A-41), danach um Dubletten bereinigt. **
 | [Laufeinheiten und Lauf-ABC](laufen.md) | 205 | 226 | ja, 28.12.2026 |
 | [Rennrad-Einheiten](rennrad-einheiten.md) | 189 | 193 | ja, 28.12.2026 |
 | [Rennrad-Technik und Spezialeinheiten](rennrad-technik.md) | 94 | 187 | ja, 28.12.2026 |
-| [Mobility](mobility.md) | 248 | 390 | offen |
-| [Dehnen](dehnen.md) | 338 | 338 | offen |
+| [Mobility](mobility.md) | 248 | 390 | ja, 28.12.2026 |
+| [Dehnen](dehnen.md) | 338 | 338 | ja, 28.12.2026 |
 
 Zusammen 2251 Einträge (vorher 2936). Was entfernt wurde, steht in [bereinigung.md](bereinigung.md).
 
