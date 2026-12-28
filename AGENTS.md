@@ -87,5 +87,6 @@ Kurze Zwischenfragen dürfen ohne dieses Format beantwortet werden.
 | `senior-entwickler` | Miriam Osei | Sonderfälle, Prüfbarkeit, versteckter Aufwand |
 | `junior-entwickler` | Tim Brandner | Verständlichkeit für Neue, Lesarten, Glossar |
 | `engineering-teamleiter` | Sandra Schubert | Umfang, Stufen, Abhängigkeiten, Risiken |
+| `ui-ux-entwickler` | Markus Feld | Bildschirmaufbau, Mockups, Kalenderbedienung, Vergleich mit Fitness-Apps |
 
 Alle Figuren sind erfunden.
