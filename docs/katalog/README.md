@@ -1,6 +1,6 @@
-# Übungskatalog
+# Übungskatalog (bestätigt)
 
-Recherche der Fach-Agents mit Websuche (A-41), danach um Dubletten bereinigt. **Neun Listen sind vom Auftraggeber bestätigt; Schwimmen und Yoga/Yin sind noch offen.** Quellen und Einträge sind nicht einzeln geprüft.
+Recherche der Fach-Agents mit Websuche (A-41), danach um Dubletten bereinigt. **Alle elf Listen sind vom Auftraggeber bestätigt.** Quellen und Einträge sind nicht einzeln geprüft.
 
 | Liste | Einträge | vorher | Bestätigt |
 |---|---:|---:|---|
@@ -13,8 +13,8 @@ Recherche der Fach-Agents mit Websuche (A-41), danach um Dubletten bereinigt. **
 | [Rennrad-Technik und Spezialeinheiten](rennrad-technik.md) | 94 | 187 | ja, 28.12.2026 |
 | [Mobility](mobility.md) | 248 | 390 | ja, 28.12.2026 |
 | [Dehnen](dehnen.md) | 338 | 338 | ja, 28.12.2026 |
-| [Schwimmen](schwimmen.md) | 225 | 225 | offen |
-| [Yoga und Yin](yoga.md) | 368 | 385 | offen |
+| [Schwimmen](schwimmen.md) | 225 | 225 | ja, 28.12.2026 |
+| [Yoga und Yin](yoga.md) | 368 | 385 | ja, 28.12.2026 |
 
 Zusammen 2844 Einträge (vorher 3546). Was entfernt wurde, steht in [bereinigung.md](bereinigung.md).
 

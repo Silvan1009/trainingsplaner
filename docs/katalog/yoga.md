@@ -1,6 +1,7 @@
 # Katalog: yoga
 
-> Entwurf von `yoga-lehrerin` (Sonnet mit Websuche). Noch nicht vom Auftraggeber bestätigt (A-41), Quellen nicht einzeln geprüft.
+> **Vom Auftraggeber bestätigt am 28.12.2026** (A-41), wie vorgelegt. Die Notizen am Ende stammen aus der Recherche und beschreiben den Stand vor der Bestätigung.
+> Entwurf von `yoga-lehrerin` (Sonnet mit Websuche). Quellen nicht einzeln geprüft.
 
 # Übungskatalog Yoga und Yin (Entwurf nach A-41, Einheitsart nach A-61)
 
