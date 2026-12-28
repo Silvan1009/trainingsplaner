@@ -275,7 +275,6 @@
 |---|---|---|---|---|
 | Prellsprünge | Pogo Hops, Ankle Bounces | Waden, Achillessehne, Sprunggelenk | – | – |
 | Prellhopser | Prellhopser | Aktiver Fußaufsatz | – | Hopserlauf |
-| Hopserhüpfen | Hopserhüpfen | Abdruck, Rhythmus | – | Hopserlauf |
 | Hopserlauf in die Höhe | Power Skips for Height | Sprungkraft, Waden, Gesäß | – | Hopserlauf |
 | Hopserlauf in die Weite | Power Skips for Distance | Horizontaler Abdruck | – | Hopserlauf |
 | Einbeinsprünge | Single-Leg Hops | Fuß, Sprunggelenk, Kniestabilität | – | Prellsprünge |

@@ -16,7 +16,6 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Nacken-CARs | Neck CARs | Halswirbelsäule, alle Richtungen | ohne | – |
-| Halbe Nackenkreise | Neck Half Circles | Halswirbelsäule | ohne | Nacken-CARs |
 | Kopfacht | Neck Figure Eight | Halswirbelsäule, Koordination | ohne | Nacken-CARs |
 | Nicken (Beugen/Strecken) | Neck Flexion/Extension | Halswirbelsäule | ohne | – |
 | Kopfdrehen | Neck Rotation | Halswirbelsäule, Rotation | ohne | – |
@@ -26,11 +25,6 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Kinn einziehen in Rückenlage | Supine Chin Tuck | tiefe Halsbeuger | ohne | Kinn einziehen |
 | Kinn vor und zurück | Protraction/Retraction | obere Halswirbelsäule | ohne | Kinn einziehen |
 | Kopfnicken in Rückenlage | Deep Neck Flexor Nod | tiefe Halsbeuger | ohne | Kinn einziehen |
-| Trapezdehnung seitlich | Upper Trapezius Stretch | oberer Trapezius | ohne | – |
-| Schulterblattheber-Dehnung | Levator Scapulae Stretch | Levator scapulae | ohne | – |
-| Skalenus-Dehnung | Scalene Stretch | Skalenusmuskeln | ohne | – |
-| Kopfwender-Dehnung | SCM Stretch | Sternocleidomastoideus | ohne | – |
-| Nackenstrecker-Dehnung | Neck Flexion Stretch | hintere Nackenmuskulatur | ohne | – |
 | Isometrie nach hinten | Isometric Neck Extension | Nackenstrecker | Hand oder Wand | – |
 | Isometrie nach vorne | Isometric Neck Flexion | Halsbeuger | Hand | – |
 | Isometrie seitlich | Isometric Lateral Flexion | seitliche Halsmuskulatur | Hand | – |
@@ -40,24 +34,17 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Schulter-CARs | Shoulder CARs | Schultergelenk, voller Umfang | ohne | – |
 | Schulterblatt-CARs | Scapular CARs | Schulterblatt | ohne | – |
-| Schulterkreisen | Shoulder Rolls | Schultergürtel | ohne | Schulterblatt-CARs |
-| Armkreisen | Arm Circles | Schultergelenk | ohne | – |
-| Armschwingen über Kreuz | Arm Swings / Hugs | Brust, hintere Schulter | ohne | – |
 | Schulterheben und -senken | Scapular Elevation/Depression | Trapezius | ohne | Schulterblatt-CARs |
 | Scapula-Liegestütz | Scapula Push-Up | Serratus, Schulterblatt | ohne | – |
 | Liegestütz plus | Push-Up Plus | Serratus | ohne | Scapula-Liegestütz |
 | Scapula-Klimmzug | Scapular Pull-Up | unterer Trapezius, Schulterblatt | Stange | – |
-| Passives Hängen | Dead Hang | Schulterflexion, Latissimus | Stange | – |
 | Aktives Hängen | Active Hang | Schulterblattkontrolle | Stange | Passives Hängen |
 | German Hang | Skin the Cat (Endposition) | Schulterextension, Brust, Bizeps | Ringe | – |
-| Schulter-Durchziehen mit Stab | Pass-Through / Dislocates | Schultergelenk, Brust | Stab | – |
-| Teil-Durchziehen über Kopf | Partial Pass-Through | Schulterflexion | Stab | Schulter-Durchziehen mit Stab |
-| Schulter-Durchziehen mit Band | Band Dislocates | Schultergelenk, Brust | Band | Schulter-Durchziehen mit Stab |
-| Seitliches Durchziehen | Lateral Pass-Through | Schulter, seitlicher Rumpf | Stab | Schulter-Durchziehen mit Stab |
-| Einarmiges Durchziehen | One-Arm Dislocate | Schultergelenk | Band | Schulter-Durchziehen mit Stab |
-| Wandengel | Wall Angels / Wall Slides | Schulterblatt, Außenrotatoren | Wand | – |
+| Teil-Durchziehen über Kopf | Partial Pass-Through | Schulterflexion | Stab | Schulterkreisen mit Stab |
+| Schulter-Durchziehen mit Band | Band Dislocates | Schultergelenk, Brust | Band | Schulterkreisen mit Stab |
+| Seitliches Durchziehen | Lateral Pass-Through | Schulter, seitlicher Rumpf | Stab | Schulterkreisen mit Stab |
+| Einarmiges Durchziehen | One-Arm Dislocate | Schultergelenk | Band | Schulterkreisen mit Stab |
 | Bodenengel | Floor Angels | Schultergürtel, Brust | ohne | Wandengel |
 | Schneeengel in Bauchlage | Prone Snow Angels | hintere Schulter, unterer Trapezius | ohne | Wandengel |
 | Unterarm-Wandrutschen | Forearm Wall Slide | Serratus, Schulterflexion | Wand | Wandengel |
@@ -70,23 +57,10 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Cuban Rotation | Cuban Press / Cuban Rotation | Außenrotatoren | Stab, leichte Hanteln | 90/90-Schulterrotation |
 | Diagonalmuster mit Band | Band PNF D2 | Schultergelenk, Diagonale | Band | – |
 | Face Pull mit Außenrotation | Face Pull | hintere Schulter, Außenrotatoren | Band | – |
-| Sleeper Stretch | Sleeper Stretch | Innenrotation, hintere Kapsel | ohne | – |
-| Arm vor der Brust | Cross-Body Shoulder Stretch | hintere Schulter | ohne | – |
-| Überkopf-Trizepsdehnung | Overhead Triceps Stretch | Trizeps, Latissimus | ohne | – |
-| Handtuchdehnung hinter dem Rücken | Towel Stretch behind Back | Innen- und Außenrotation | Handtuch | – |
-| Kuhgesicht-Arme | Cow Face Arms (Gomukhasana) | Trizeps, Rotatorenmanschette | ohne, Gurt | Handtuchdehnung hinter dem Rücken |
-| Adlerarme | Eagle Arms | hintere Schulter | ohne | Arm vor der Brust |
-| Türrahmendehnung | Doorway Pec Stretch | großer Brustmuskel, vordere Schulter | Türrahmen | – |
-| Brustdehnung an der Wand | Single-Arm Wall Pec Stretch | Brust, Bizeps | Wand | Türrahmendehnung |
-| Hände hinter dem Rücken verschränken | Clasped-Hands Chest Opener | vordere Schulter, Brust | ohne | – |
 | Schulterextension im Sitz | Seated German Hang Stretch | vordere Schulter, Bizeps | ohne | – |
-| Latissimusdehnung an der Bank | Bench Lat Stretch / Prayer Stretch | Latissimus, Schulterflexion | Bank, Stab | – |
-| Latissimusdehnung an der Stange | Rack Lat Stretch | Latissimus | Pfosten | Latissimusdehnung an der Bank |
-| Welpenhaltung | Puppy Pose | Schulterflexion, BWS | ohne | – |
 | Gestützte Schulterflexion in Bauchlage | Prone Shoulder Flexion Lift-Off | aktive Schulterflexion | Stab | – |
 | Schulter-PAILs/RAILs | Shoulder PAILs/RAILs | Endbereich Rotation oder Flexion | Block, Wand | – |
 | Schulterdistraktion mit Band | Banded Shoulder Distraction | Schultergelenk | Band | – |
-| Stabdehnung Außenrotation | Wand External Rotation Stretch | Außenrotation | Stab | – |
 | Front-Rack-Dehnung | PVC Front Rack Stretch | Latissimus, Trizeps, Handgelenk | Stab | – |
 | Kettlebell Halo | Halo | Schultergürtel | Kettlebell | – |
 | Kettlebell Armbar | Arm Bar | Schulterstabilität, BWS-Rotation | Kettlebell | – |
@@ -96,24 +70,15 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Open Book | Open Book / Side-Lying Rotation | BWS-Rotation, Brust | ohne | – |
-| Liegende Windmühle | Side-Lying Windmill | BWS-Rotation, Schulter | ohne | Open Book |
-| Faden durch die Nadel | Thread the Needle | BWS-Rotation | ohne | – |
-| Vierfüßler-Rotation mit Hand am Kopf | Quadruped T-Spine Rotation | BWS-Rotation | ohne | – |
-| Vierfüßler-Rotation mit Fersensitz | Quadruped Rock-Back Rotation | BWS-Rotation, LWS fixiert | ohne | Vierfüßler-Rotation mit Hand am Kopf |
-| Kniende Rotation an der Wand | Half-Kneeling Wall Rotation | BWS-Rotation | Wand | Open Book |
-| Ellbogen-Rotation auf der Bank | Bench T-Spine Rotation | BWS-Rotation | Bank | Vierfüßler-Rotation mit Hand am Kopf |
+| Liegende Windmühle | Side-Lying Windmill | BWS-Rotation, Schulter | ohne | Offenes Buch |
+| Vierfüßler-Rotation mit Fersensitz | Quadruped Rock-Back Rotation | BWS-Rotation, LWS fixiert | ohne | Vierfüßler-Rotation |
+| Kniende Rotation an der Wand | Half-Kneeling Wall Rotation | BWS-Rotation | Wand | Offenes Buch |
+| Ellbogen-Rotation auf der Bank | Bench T-Spine Rotation | BWS-Rotation | Bank | Vierfüßler-Rotation |
 | Sitzende Rumpfrotation | Seated T-Spine Rotation | BWS-Rotation | ohne, Stab | – |
-| Stehende Rotation vorgebeugt | Bent-Over Reach-Through | BWS-Rotation | ohne | Faden durch die Nadel |
+| Stehende Rotation vorgebeugt | Bent-Over Reach-Through | BWS-Rotation | ohne | Nadelöhr |
 | BWS-CARs | Thoracic CARs / Segmental Circles | BWS, alle Richtungen | ohne | – |
 | Brustbein heben und senken | Seated Thoracic Flexion/Extension | BWS-Beugung und -Streckung | Stuhl | – |
-| BWS-Streckung über die Rolle | Foam Roller Thoracic Extension | BWS-Streckung | Faszienrolle | – |
-| BWS-Streckung an der Bank | Bench Thoracic Extension | BWS-Streckung, Latissimus | Bank | – |
-| BWS-Streckung an der Stuhllehne | Chair Thoracic Extension | BWS-Streckung | Stuhl | BWS-Streckung an der Bank |
-| Sphinx | Sphinx Pose | BWS- und LWS-Streckung | ohne | – |
-| Sitzende Seitneigung | Seated Side Bend | seitlicher Rumpf, Zwischenrippenmuskeln | ohne | – |
-| Stehende Seitneigung | Standing Side Bend | seitlicher Rumpf, Latissimus | ohne, Stab | Sitzende Seitneigung |
-| Banane | Banana Stretch | seitliche Rumpfkette | ohne | Sitzende Seitneigung |
+| BWS-Streckung an der Stuhllehne | Chair Thoracic Extension | BWS-Streckung | Stuhl | BWS-Streckung an Stuhl oder Bank |
 
 ## 4. Ellbogen, Unterarm, Handgelenk, Hand
 
@@ -124,32 +89,19 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Unterarmdrehen | Pronation/Supination | Pronatoren, Supinatoren | ohne | – |
 | Unterarmdrehen mit Hebel | Hammer/Club Pronation-Supination | Pronatoren, Supinatoren | Hammer, Keule | Unterarmdrehen |
 | Handgelenk-CARs | Wrist CARs | Handgelenk, voller Umfang | ohne | – |
-| Handgelenkkreise | Wrist Circles | Handgelenk | ohne | Handgelenk-CARs |
 | Faustkreise im Stütz | Loaded Wrist Circles | Handgelenk unter Last | ohne | Handgelenk-CARs |
 | Handballen heben | Palm Pulses / Heel Lifts | Handgelenkbeuger, Finger | ohne | – |
-| Handflächenwippen | Wrist Rocks vor/zurück und seitlich | Handgelenkstreckung | ohne | – |
-| Handrückenwippen | Back-of-Hand Rocks | Handgelenkbeugung | ohne | Handflächenwippen |
-| Finger-nach-hinten-Stütz | Reverse Wrist Stretch | Unterarmbeuger | ohne | Handflächenwippen |
+| Handrückenwippen | Back-of-Hand Rocks | Handgelenkbeugung | ohne | Handgelenk-Wippen im Vierfüßler |
+| Finger-nach-hinten-Stütz | Reverse Wrist Stretch | Unterarmbeuger | ohne | Handgelenk-Wippen im Vierfüßler |
 | Handgelenk-Liegestütz | Wrist Push-Up | Handgelenkstabilität | ohne | – |
 | Faust-Stütz | Knuckle Push-Up Hold | Handgelenk neutral | ohne | Handgelenk-Liegestütz |
-| Beuger-Dehnung | Wrist Flexor Stretch | Unterarmbeuger | ohne | – |
-| Strecker-Dehnung | Wrist Extensor Stretch | Unterarmstrecker | ohne | – |
-| Gebetshaltung | Prayer Stretch (Hände) | Unterarmbeuger | ohne | Beuger-Dehnung |
-| Umgekehrte Gebetshaltung | Reverse Prayer | Unterarmstrecker | ohne | Strecker-Dehnung |
-| Handgelenk seitlich kippen | Radial/Ulnar Deviation | Handgelenk seitlich | ohne, Hammer | – |
 | Fingerspreizen mit Gummi | Finger Extensions with Band | Fingerstrecker | Gummiring | – |
-| Sehnengleiten | Tendon Glides | Fingersehnen | ohne | – |
 | Daumenkreise | Thumb CARs | Daumensattelgelenk | ohne | – |
-| Bizepsdehnung an der Wand | Wall Biceps Stretch | Bizeps, Ellbogenbeuger | Wand | – |
-| Medianusgleiten | Median Nerve Glide | N. medianus | ohne | – |
-| Ulnarisgleiten | Ulnar Nerve Glide | N. ulnaris | ohne | – |
-| Radialisgleiten | Radial Nerve Glide | N. radialis | ohne | – |
 
 ## 5. Lendenwirbelsäule und unterer Rücken
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Katze-Kuh | Cat-Cow | gesamte Wirbelsäule, Beugung/Streckung | ohne | – |
 | Segmentierte Katze-Kuh | Segmented Cat-Cow | Wirbel für Wirbel | ohne | Katze-Kuh |
 | Sitzende Katze-Kuh | Seated Cat-Cow | Wirbelsäule | Stuhl | Katze-Kuh |
 | Wirbelsäulen-CARs | Spinal CARs (Quadruped) | gesamte Wirbelsäule, Kreis | ohne | – |
@@ -157,19 +109,7 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Beckenuhr | Pelvic Clock | LWS, Beckenkontrolle | ohne | Beckenkippen |
 | Beckenkreisen im Stand | Hip Circles (Standing) | LWS, Becken | ohne | Beckenkippen |
 | Knie pendeln in Rückenlage | Knee Rolls | LWS-Rotation | ohne | – |
-| Scheibenwischer | Windshield Wipers | LWS, Hüftrotation | ohne | Knie pendeln in Rückenlage |
-| Liegende Drehdehnung | Supine Spinal Twist | unterer Rücken, Gesäß, Brust | ohne | – |
-| Drehsitz | Seated Spinal Twist | Rumpfrotatoren | ohne | – |
-| Ein Knie zur Brust | Single Knee to Chest | unterer Rücken, Gesäß | ohne | – |
-| Beide Knie zur Brust | Double Knee to Chest | unterer Rücken | ohne | Ein Knie zur Brust |
-| Kindhaltung | Child's Pose | unterer Rücken, Latissimus | ohne | – |
-| Kindhaltung seitlich | Side Child's Pose | Latissimus, Quadratus lumborum | ohne | Kindhaltung |
-| Kobra | Cobra | Bauch, LWS-Streckung | ohne | – |
-| Press-up | Prone Press-Up | LWS-Streckung | ohne | Kobra |
-| Heraufschauender Hund | Upward Dog | Bauch, Hüftbeuger | ohne | Kobra |
 | Brücke mit Wirbel-Abrollen | Segmental Bridge | LWS, Gesäß | ohne | – |
-| Volle Brücke | Wheel / Full Bridge | Wirbelsäulenstreckung, Schulter, Hüfte | ohne | Brücke mit Wirbel-Abrollen |
-| Jefferson Curl | Jefferson Curl | belastete Wirbelsäulenbeugung, hintere Kette | Kettlebell, Box | – |
 | Rollen auf dem Rücken | Spinal Rolls | Wirbelsäule | ohne | – |
 | QL-Dehnung im Stand | Standing QL Stretch | Quadratus lumborum | Pfosten | – |
 
@@ -179,13 +119,10 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Hüft-CARs im Stand | Standing Hip CARs | Hüftgelenk, voller Umfang | Wand | – |
-| Hüft-CARs im Vierfüßler | Quadruped Hip CARs | Hüftgelenk | ohne | Hüft-CARs im Stand |
+| Hüft-CARs im Vierfüßler | Quadruped Hip CARs | Hüftgelenk | ohne | Kontrolliertes Hüftkreisen (CARs) |
 | Fire Hydrant | Quadruped Hip Abduction | Glutaeus medius | ohne, Band | Hüft-CARs im Vierfüßler |
 | Hüftflugzeug | Hip Airplane | Hüftrotation einbeinig, Gesäß | Wand | – |
 | 90/90-Sitz | 90/90 Hip Stretch | Innen- und Außenrotation | ohne | – |
-| 90/90-Wechsel | 90/90 Switches | Hüftrotation dynamisch | ohne | 90/90-Sitz |
-| 90/90 mit Vorbeugen | 90/90 Forward Fold | Außenrotation, Gesäß | ohne | 90/90-Sitz |
 | 90/90-PAILs/RAILs | 90/90 PAILs/RAILs | Endbereich Rotation | ohne | 90/90-Sitz |
 | 90/90-Lift-offs | 90/90 Lift-Offs | aktive Innen-/Außenrotation | ohne | 90/90-Sitz |
 | 90/90-Hovers | 90/90 Hovers | Endbereichskontrolle | Block | 90/90-Sitz |
@@ -193,84 +130,38 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Innenrotation in Bauchlage | Prone Hip Internal Rotation | Innenrotatoren | ohne | – |
 | Clamshell | Clamshell | Außenrotatoren | Band | – |
 | Seitliches Beinheben | Side-Lying Hip Abduction | Glutaeus medius | ohne, Band | – |
-| Beinkreise in Rückenlage | Supine Leg Circles | Hüftgelenk | ohne | Hüft-CARs im Stand |
+| Beinkreise in Rückenlage | Supine Leg Circles | Hüftgelenk | ohne | Kontrolliertes Hüftkreisen (CARs) |
 | Hüftdistraktion mit Band | Banded Hip Distraction | Hüftkapsel | Band | – |
 
 ### 6b. Hüftbeuger und Vorderseite
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Hüftbeugerdehnung kniend | Half-Kneeling Hip Flexor Stretch | Iliopsoas | ohne | – |
-| Hüftbeugerdehnung mit Armreichen | Hip Flexor Stretch with Reach | Iliopsoas, seitliche Kette | ohne | Hüftbeugerdehnung kniend |
-| Couch Stretch | Couch Stretch | Rectus femoris, Iliopsoas | Wand, Sofa | Hüftbeugerdehnung kniend |
-| Tiefer Ausfallschritt | Low Lunge | Hüftbeuger | ohne | Hüftbeugerdehnung kniend |
+| Hüftbeugerdehnung mit Armreichen | Hip Flexor Stretch with Reach | Iliopsoas, seitliche Kette | ohne | Kniender Hüftbeugerstretch |
 | Psoas March | Banded Psoas March | aktive Hüftbeugung | Band | – |
 | Beinheben im Langsitz | Seated Leg Lift / Pike Compression | Hüftbeuger in Verkürzung | ohne | – |
-
-### 6c. Gesäß und Außenrotation
-
-| Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
-|---|---|---|---|---|
-| Taube | Pigeon Pose | Gesäß, Hüftbeuger der Gegenseite | ohne, Block | – |
-| Liegende Taube (Figur 4) | Figure-4 Stretch | Gesäß, Piriformis | ohne | Taube |
-| Figur 4 im Sitzen | Seated Figure-4 | Gesäß | Stuhl | Taube |
-| Taube auf der Bank | Elevated Pigeon | Gesäß | Bank | Taube |
-| Feuerholz | Fire Log / Double Pigeon | Außenrotatoren | ohne | Taube |
-| Knie zur Gegenschulter | Cross-Body Glute Stretch | Gesäß, Piriformis | ohne | – |
 
 ### 6d. Adduktoren, Hocke, Spagat
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Froschdehnung | Frog Stretch | Adduktoren | ohne, Matte | – |
-| Frosch-Wippen | Frog Rock Backs | Adduktoren dynamisch | ohne | Froschdehnung |
-| Adduktoren-Wippen mit gestrecktem Bein | Adductor Rock Back | lange Adduktoren | ohne | Froschdehnung |
-| Schmetterling | Butterfly Stretch | kurze Adduktoren | ohne | – |
-| Liegender Schmetterling | Reclined Butterfly | Adduktoren | ohne, Block | Schmetterling |
-| Tiefe Hocke | Deep Squat Hold / Malasana | Hüfte, Sprunggelenk, Knie | ohne | – |
 | Tiefe Hocke am Pfosten | Assisted Deep Squat | Hocktiefe | Pfosten, Band | Tiefe Hocke |
-| Hocke mit Rotation | Squat to Thoracic Rotation | Hüfte, BWS | ohne | Tiefe Hocke |
 | Goblet-Hocke halten | Goblet Squat Pry | Hocktiefe, Adduktoren | Kettlebell | Tiefe Hocke |
-| Hocke-zu-Vorbeuge | Squat to Stand | Hamstrings, Adduktoren | ohne | Tiefe Hocke |
-| Cossack Squat | Cossack Squat | Adduktoren, Sprunggelenk | ohne, Kettlebell | – |
 | Seitlicher Ausfallschritt | Lateral Lunge | Adduktoren | ohne | Cossack Squat |
-| Pferdestand | Horse Stance | Adduktoren unter Spannung | ohne | – |
-| Grätschsitz mit Vorbeuge | Pancake | Adduktoren, Hamstrings | ohne, Stab | – |
-| Grätsche an der Wand | Wall Straddle | Adduktoren | Wand | Grätschsitz mit Vorbeuge |
-| Breite Vorbeuge im Stand | Wide-Legged Forward Fold | Adduktoren, Hamstrings | ohne | Grätschsitz mit Vorbeuge |
-| Seitspagat (Progression) | Middle Split | Adduktoren | Blöcke | – |
-| Frontspagat (Progression) | Front Split | Hamstrings, Hüftbeuger | Blöcke | – |
-| Halber Spagat | Half Split | Hamstrings | ohne, Block | Frontspagat (Progression) |
 | Copenhagen Plank | Copenhagen Adduction | Adduktorenkraft | Bank | – |
-| Eidechse | Lizard Pose | Adduktoren, Hüftbeuger | ohne | – |
-| Happy Baby | Happy Baby | Adduktoren, unterer Rücken | ohne | – |
 
 ### 6e. Hintere Kette
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Vorbeuge im Stand | Standing Forward Fold | Hamstrings, unterer Rücken | ohne | – |
-| Vorbeuge im Langsitz | Seated Forward Fold | Hamstrings | ohne, Gurt | Vorbeuge im Stand |
-| Einbeinige Vorbeuge im Sitz | Head-to-Knee | Hamstrings | ohne | Vorbeuge im Stand |
-| Beinheben mit Gurt | Supine Hamstring Stretch | Hamstrings | Gurt, Band | – |
-| Aktives Beinheben | Active Straight Leg Raise | Hüftbeugung aktiv | ohne | Beinheben mit Gurt |
-| Ferse auf der Bank | Elevated Hamstring Stretch | Hamstrings | Bank | Vorbeuge im Stand |
-| Herabschauender Hund | Downward Dog | Hamstrings, Waden, Schultern | ohne | – |
+| Aktives Beinheben | Active Straight Leg Raise | Hüftbeugung aktiv | ohne | Liegende Hamstringdehnung mit Gurt |
 | Hüftbeuge mit Stab | Hip Hinge Drill | Hüftbeugung | Stab | – |
 | Good Morning ohne Last | Bodyweight Good Morning | Hamstrings dynamisch | ohne, Stab | Hüftbeuge mit Stab |
-| Ischiasgleiten | Sciatic Nerve Glide | N. ischiadicus | ohne | – |
 
 ### 6f. Dynamisches Warm-up (A-25)
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Beinpendel vor/zurück | Front Leg Swings | Hüftbeuger, Hamstrings | Wand | – |
-| Beinpendel seitlich | Side Leg Swings | Adduktoren, Abduktoren | Wand | Beinpendel vor/zurück |
-| Knie zur Brust im Gehen | Walking Knee Hugs | Gesäß | ohne | – |
-| Fersen zum Gesäß im Gehen | Walking Quad Pull | Quadrizeps | ohne | – |
-| Frankenstein-Gang | Frankenstein Walk / Toy Soldier | Hamstrings dynamisch | ohne | – |
-| Wiege im Gehen | Walking Leg Cradle | Gesäß, Außenrotation | ohne | Knie zur Brust im Gehen |
-| Tor öffnen/schließen | Open/Close the Gate | Hüftrotation | ohne | – |
 | A-Skip | A-Skip | Hüftbeugung, Fußarbeit | ohne | – |
 | Seitliches Gehen mit Band | Lateral Band Walk | Glutaeus medius | Miniband | – |
 | Gesäßbrücke | Glute Bridge | Hüftstrecker | ohne | – |
@@ -280,18 +171,13 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Knie-CARs / Unterschenkeldrehen | Knee CARs / Tibial Rotations | Kniegelenk, Schienbeinrotation | ohne | – |
-| Kniekreisen im Stand | Knee Circles | Knie, Sprunggelenk | ohne | – |
 | Fersenrutschen | Heel Slides | Kniebeugung | Handtuch | – |
 | Endgradige Kniestreckung | Terminal Knee Extension | Quadrizeps | Band | – |
 | Quadrizeps anspannen | Quad Set | Quadrizeps | Handtuch | – |
 | Kurzbogen-Streckung | Short Arc Quad | Quadrizeps | Rolle | Endgradige Kniestreckung |
 | Kniestreckung im Sitzen | Seated Knee Extension | Quadrizeps | Stuhl | Endgradige Kniestreckung |
 | Fersensitz | Heel Sit | Kniebeugung, Quadrizeps | ohne, Kissen | – |
-| Fersensitz mit Rücklage | Reclined Hero Pose | Quadrizeps, Sprunggelenk | ohne, Block | Fersensitz |
 | Fersensitz-Wippen | Quadruped Sit Back | Kniebeugung | ohne | Fersensitz |
-| Quadrizepsdehnung im Stand | Standing Quad Stretch | Quadrizeps | Wand | – |
-| Quadrizepsdehnung in Seitlage | Side-Lying Quad Stretch | Quadrizeps | ohne | Quadrizepsdehnung im Stand |
-| Quadrizepsdehnung in Bauchlage | Prone Quad Stretch | Quadrizeps | Gurt | Quadrizepsdehnung im Stand |
 | Reverse Nordic | Reverse Nordic Curl | Quadrizeps in Länge | Kniepolster | – |
 | Spanish Squat | Spanish Squat | Quadrizeps isometrisch | Band | – |
 | ATG Split Squat | ATG Split Squat | Knie voll gebeugt, Hüftbeuger | ohne, Erhöhung | – |
@@ -304,23 +190,16 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Sprunggelenk-CARs | Ankle CARs | Sprunggelenk, voller Umfang | ohne | – |
-| Fußkreisen | Ankle Circles | Sprunggelenk | ohne | Sprunggelenk-CARs |
 | Fuß-Alphabet | Ankle Alphabet | Sprunggelenk | ohne | Sprunggelenk-CARs |
 | Fuß anziehen und strecken | Ankle Pumps | Dorsal-/Plantarflexion | ohne | – |
-| Knie zur Wand | Knee-to-Wall / Weight-Bearing Lunge | Dorsalflexion, Soleus | Wand | – |
-| Knie zur Wand mit Kettlebell | Loaded Ankle Rock | Dorsalflexion | Kettlebell | Knie zur Wand |
-| Sprunggelenk-Distraktion mit Band | Banded Ankle Mobilization | Talusgleiten, Dorsalflexion | Band | Knie zur Wand |
-| Wadendehnung gestreckt | Gastrocnemius Wall Stretch | Gastrocnemius | Wand | – |
-| Wadendehnung gebeugt | Soleus Stretch | Soleus, Achillessehne | Wand | Wadendehnung gestreckt |
-| Wadendehnung an der Stufe | Step Heel Drop | Wade, Achillessehne | Stufe | Wadendehnung gestreckt |
+| Knie zur Wand mit Kettlebell | Loaded Ankle Rock | Dorsalflexion | Kettlebell | Knie-zur-Wand-Wippen |
+| Sprunggelenk-Distraktion mit Band | Banded Ankle Mobilization | Talusgleiten, Dorsalflexion | Band | Knie-zur-Wand-Wippen |
 | Exzentrisches Fersensenken | Eccentric Heel Drop | Wade, Achillessehne | Stufe | Wadenheben |
 | Wadenheben | Calf Raise | Gastrocnemius, Soleus | ohne, Stufe | – |
 | Schienbeinheben | Tibialis Raise | Tibialis anterior | Wand | – |
 | Schienbeinheben mit Band | Banded Dorsiflexion | Tibialis anterior | Band | Schienbeinheben |
 | Einwärtsdrehen mit Band | Banded Inversion | Tibialis posterior | Band | – |
 | Auswärtsdrehen mit Band | Banded Eversion | Peronaeusmuskeln | Band | – |
-| Kniesitz auf dem Fußrücken | Shin Stretch / Toes-Untucked Kneeling | Fußrücken, Schienbeinmuskeln | ohne | – |
-| Zehensitz | Toe Squat Stretch | Fußsohle, Zehenbeuger | ohne | – |
 | Großzehendehnung | Big Toe Extension Stretch | Großzehengrundgelenk | ohne | – |
 | Zehen-CARs | Toe CARs | Zehengelenke | ohne | – |
 | Zehenyoga | Toe Yoga | Fußmuskelkontrolle | ohne | – |
@@ -328,7 +207,6 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Zehenspreizen | Toe Splay | kurze Fußmuskeln | ohne | Zehenyoga |
 | Handtuchkrallen | Towel Curls | Zehenbeuger | Handtuch | – |
 | Murmeln greifen | Marble Pick-Ups | Zehenbeuger | Murmeln | Handtuchkrallen |
-| Zehengang und Fersengang | Toe Walks / Heel Walks | Wade, Schienbein | ohne | – |
 | Einbeinstand | Single-Leg Balance | Sprunggelenkstabilität | ohne, Balancekissen | – |
 
 ## 9. Ganzkörper-Flows und Mehrgelenkübungen
@@ -337,12 +215,8 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Weltgrößter Dehnschritt | World's Greatest Stretch | Hüfte, BWS, Hamstrings | ohne | – |
-| Inchworm | Inchworm / Handwalk | Hamstrings, Schultern, Rumpf | ohne | – |
 | Dreibeiniger Hund | Three-Legged Dog | Hüfte, Schultern | ohne | Herabschauender Hund |
 | Hund im Wechsel mit Kobra | Down Dog to Up Dog | Wirbelsäule, Schultern | ohne | Herabschauender Hund |
-| Skorpion in Bauchlage | Scorpion Stretch | Hüftbeuger, Brust, Rotation | ohne | – |
-| Eisernes Kreuz | Iron Cross Stretch | Rotation, Hamstrings, Gesäß | ohne | – |
 | Bärengang | Bear Crawl | Schultern, Rumpf, Hüfte | ohne | – |
 | Krabbengang | Crab Walk | Schulterextension, Hüftstrecker | ohne | – |
 | Affengang | Ape Walk / Traveling Ape | Hüfte, Hocke | ohne | – |
@@ -352,7 +226,7 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Beast Reach | Beast Reach | Schulter, BWS | ohne | Beast |
 | Ape Reach | Ape Reach | Hocke, BWS-Rotation | ohne | Affengang |
 | Crab Reach | Crab Reach | Hüftstreckung, Schulter, BWS | ohne | Krabbengang |
-| Scorpion Reach | Scorpion Reach | Hüftbeuger, Rumpfrotation | ohne | Skorpion in Bauchlage |
+| Scorpion Reach | Scorpion Reach | Hüftbeuger, Rumpfrotation | ohne | Skorpion |
 | Underswitch | Underswitch | Rumpf, Hüftrotation | ohne | Beast |
 | Side Kickthrough | Side Kickthrough | Rotation, Schultern, Hüfte | ohne | Beast |
 | Front Kickthrough | Front Kickthrough | Hüfte, Schultern | ohne | Krabbengang |
@@ -365,11 +239,9 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Sonnengruß A | Sun Salutation A | Ganzkörper | ohne | – |
-| Sonnengruß B | Sun Salutation B | Ganzkörper, Hüfte | ohne | Sonnengruß A |
 | Ganzkörper-CARs-Routine | Morning CARs Routine | alle Gelenke nacheinander | ohne | – |
 | Form Specific Stretch Flow | Animal Flow Stretch Flow | Ganzkörper | ohne | – |
-| Inchworm-Flow mit Dehnschritt | Inchworm to World's Greatest Stretch | Ganzkörper | ohne | Weltgrößter Dehnschritt |
+| Inchworm-Flow mit Dehnschritt | Inchworm to World's Greatest Stretch | Ganzkörper | ohne | World's Greatest Stretch |
 
 ## 10. Faszienrolle und Ball
 
@@ -527,19 +399,12 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Schulterflexion mit Stab in Rückenlage | Supine Wand Flexion | Schulterflexion | Stab | – |
 | Schulterabduktion mit Stab | Wand Abduction | Schulterabduktion | Stab | Schulterflexion mit Stab in Rückenlage |
 | Stab hinter dem Rücken anheben | Standing Wand Extension | Schulterextension | Stab | – |
-| Schulterblätter zusammen und auseinander | Scapular Retraction/Protraction | Rhomboiden, Serratus | ohne | Schulterblatt-CARs |
 | Wandrutschen mit Abheben | Wall Slide with Lift-Off | Serratus, unterer Trapezius | Wand | Unterarm-Wandrutschen |
 | Scapula-Dips | Scapular Dips | Schulterblattsenker | Barren | – |
 | Einarmiges Hängen | One-Arm Hang | Schulter, Latissimus, Griff | Stange | Passives Hängen |
 | Broken Wing | Broken Wing Stretch | vordere Schulter, Brust | ohne | – |
 
 ## 3. Brustwirbelsäule
-
-| Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
-|---|---|---|---|---|
-| Brettzel | Brettzel Stretch | BWS-Rotation, Hüftbeuger, Quadrizeps | ohne | Open Book |
-| Robbe | Seal Pose | BWS- und LWS-Streckung | ohne | Sphinx |
-| Fisch | Fish Pose (Matsyasana) | BWS-Streckung, Brust | ohne, Block | – |
 
 ## 4. Handgelenk und Hand
 
@@ -549,7 +414,6 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Handgelenk-Distraktion mit Band | Banded Wrist Distraction | Handgelenk | Band | – |
 | Faust öffnen und schließen | Fist Open/Close | Fingerbeuger und -strecker | ohne | – |
 | Daumen-Finger-Tippen | Thumb Opposition | Daumen, Handmuskeln | ohne | – |
-| Daumendehnung | Thumb Stretch | Daumenballen | ohne | – |
 | Fingerheben im Stütz | Finger Lifts | Fingerstrecker | ohne | – |
 
 ## 5. Lendenwirbelsäule, Rumpf, Atmung
@@ -558,12 +422,9 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 |---|---|---|---|---|
 | Bird Dog | Bird Dog | Rumpfkontrolle, Gesäß | ohne | – |
 | Dead Bug | Dead Bug | tiefe Bauchmuskeln, LWS-Kontrolle | ohne | – |
-| Rückbeuge im Stand | Standing Back Extension | LWS-Streckung | ohne | Press-up |
 | Seitgleiten an der Wand | Side Glide | LWS seitlich | Wand | – |
 | 90/90-Atmung | 90/90 Breathing | Zwerchfell, Beckenposition | Bank, Stuhl | – |
 | Krokodilatmung | Crocodile Breathing | Zwerchfell, unterer Rücken | ohne | – |
-| Pflug | Plow Pose (Halasana) / Snail | Wirbelsäulenbeugung, hintere Kette | ohne | – |
-| Kamel | Camel Pose (Ustrasana) | Wirbelsäulenstreckung, Hüftbeuger | ohne, Block | – |
 
 ## 6. Hüfte
 
@@ -575,8 +436,6 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 | Donkey Kick | Quadruped Hip Extension | Glutaeus maximus | ohne, Band | – |
 | Einbeinige Gesäßbrücke | Single-Leg Glute Bridge | Hüftstrecker | ohne | Gesäßbrücke |
 | Monster Walk | Monster Walk | Abduktoren, Außenrotatoren | Miniband | Seitliches Gehen mit Band |
-| Schnürsenkel | Shoelace Pose | Gesäß, Außenrotatoren | ohne | – |
-| Figur 4 im Stand | Standing Figure-4 | Gesäß, Standbeinkontrolle | ohne, Pfosten | Taube |
 | Sitzender Good Morning | Seated Good Morning | Adduktoren, Hüftbeugung | Bank, Stab | – |
 | Grätsch-Lift-offs | Straddle Compression Lifts | Hüftbeuger in Verkürzung | ohne | Beinheben im Langsitz |
 
@@ -584,23 +443,16 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Pyramide | Pyramid Pose | Hamstrings | ohne, Block | Vorbeuge im Stand |
-| Hamstring Scoops | Walking Hamstring Scoops | Hamstrings dynamisch | ohne | – |
 | Standwaage im Gehen | Inverted Hamstring Stretch | Hamstrings, Gesäß, Balance | ohne | Hüftbeuge mit Stab |
 
 ### 6c. Dynamisches Warm-up (A-25)
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Spiderman-Ausfallschritt | Spiderman Lunge | Hüftbeuger, Adduktoren | ohne | Tiefer Ausfallschritt |
 | Samson-Ausfallschritt im Gehen | Samson Stretch | Hüftbeuger, seitliche Kette | ohne | Hüftbeugerdehnung mit Armreichen |
-| Ausfallschritt mit Rumpfdrehung im Gehen | Walking Lunge with Twist | Hüfte, BWS | ohne | – |
-| Kniehebelauf | High Knees | Hüftbeuger | ohne | A-Skip |
-| Anfersen | Butt Kicks | Hamstrings, Kniebeugung | ohne | – |
 | B-Skip | B-Skip | Hüfte, Hamstrings | ohne | A-Skip |
 | Fußgelenksarbeit | Ankling | Sprunggelenk, Fußarbeit | ohne | – |
 | Seitgalopp | Lateral Shuffle | Abduktoren, Adduktoren | ohne | – |
-| Überkreuzlauf | Carioca | Hüftrotation, Koordination | ohne | – |
 | Hampelmann | Jumping Jack | Ganzkörper, Aufwärmen | ohne | – |
 
 ## 7. Knie
@@ -616,10 +468,9 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Wadendehnung auf der Schräge | Slant Board Calf Stretch | Wade, Dorsalflexion | Keil, Slant Board | Wadendehnung gestreckt |
 | Wadenheben im Sitzen | Seated Calf Raise | Soleus | Stuhl, Kettlebell | Wadenheben |
 | Fußstrecken mit Band | Banded Plantarflexion | Wade, Sprunggelenk | Band | – |
-| Gehen auf den Fußkanten | Inversion/Eversion Walks | Sprunggelenk seitlich | ohne | Zehengang und Fersengang |
+| Gehen auf den Fußkanten | Inversion/Eversion Walks | Sprunggelenk seitlich | ohne | Fersengang und Zehengang |
 | Fußgelenksprünge | Pogo Hops | Sprunggelenksteifigkeit, Wade | ohne | – |
 
 ## 9. Ganzkörper-Flows
@@ -643,7 +494,6 @@ Entwurf von `mobility-trainer` zur Bestätigung durch den Auftraggeber (A-41, A-
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Mondgruß | Moon Salutation | Ganzkörper, seitliche Kette | ohne | – |
 | Die Fünf Tibeter | Five Tibetan Rites | Ganzkörper | ohne | – |
 | Acht Brokate | Baduanjin | Ganzkörper, sanfte Mobilisation | ohne | – |
 

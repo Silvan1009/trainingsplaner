@@ -16,40 +16,40 @@ Zur Freigabe durch den Auftraggeber (A-42). Jede Übung steht einmal, in der Gru
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Kniebeuge (Nackenkniebeuge) | Back Squat | Quadrizeps, Gesäß; K, H | LH, Rack | – |
-| High-Bar-Kniebeuge | High-Bar Squat | Quadrizeps | LH | Kniebeuge |
-| Low-Bar-Kniebeuge | Low-Bar Squat | Gesäß, Quadrizeps | LH | Kniebeuge |
-| Frontkniebeuge | Front Squat | Quadrizeps | LH | Kniebeuge |
+| High-Bar-Kniebeuge | High-Bar Squat | Quadrizeps | LH | Kniebeuge (Nackenkniebeuge) |
+| Low-Bar-Kniebeuge | Low-Bar Squat | Gesäß, Quadrizeps | LH | Kniebeuge (Nackenkniebeuge) |
+| Frontkniebeuge | Front Squat | Quadrizeps | LH | Kniebeuge (Nackenkniebeuge) |
 | Frontkniebeuge mit Kreuzgriff | Cross-Arm Front Squat | Quadrizeps | LH | Frontkniebeuge |
-| Pausenkniebeuge | Pause Squat | Quadrizeps, Gesäß | LH | Kniebeuge |
-| Tempokniebeuge | Tempo Squat | Quadrizeps | LH | Kniebeuge |
-| 1¼-Kniebeuge | 1¼ Squat | Quadrizeps | LH | Kniebeuge |
-| Box-Kniebeuge | Box Squat | Gesäß, Quadrizeps | LH, Box | Kniebeuge |
-| Pin-Kniebeuge | Pin Squat | Quadrizeps, Gesäß | LH, Rack | Kniebeuge |
+| Pausenkniebeuge | Pause Squat | Quadrizeps, Gesäß | LH | Kniebeuge (Nackenkniebeuge) |
+| Tempokniebeuge | Tempo Squat | Quadrizeps | LH | Kniebeuge (Nackenkniebeuge) |
+| 1¼-Kniebeuge | 1¼ Squat | Quadrizeps | LH | Kniebeuge (Nackenkniebeuge) |
+| Box-Kniebeuge | Box Squat | Gesäß, Quadrizeps | LH, Box | Kniebeuge (Nackenkniebeuge) |
+| Pin-Kniebeuge | Pin Squat | Quadrizeps, Gesäß | LH, Rack | Kniebeuge (Nackenkniebeuge) |
 | Anderson-Kniebeuge | Anderson Squat | Start aus der Tiefe; Quadrizeps | LH, Rack | Pin-Kniebeuge |
-| Zercher-Kniebeuge | Zercher Squat | Quadrizeps, Gesäß | LH | Kniebeuge |
-| Überkopfkniebeuge | Overhead Squat | Quadrizeps, Gesäß, Rumpf | LH | Kniebeuge |
-| Fersenerhöhte Kniebeuge | Heel-Elevated Squat | Quadrizeps | LH, Keil/Scheiben | Kniebeuge |
+| Zercher-Kniebeuge | Zercher Squat | Quadrizeps, Gesäß | LH | Kniebeuge (Nackenkniebeuge) |
+| Überkopfkniebeuge | Overhead Squat | Quadrizeps, Gesäß, Rumpf | LH | Kniebeuge (Nackenkniebeuge) |
+| Fersenerhöhte Kniebeuge | Heel-Elevated Squat | Quadrizeps | LH, Keil/Scheiben | Kniebeuge (Nackenkniebeuge) |
 | Cyclist Squat | Cyclist Squat | Quadrizeps, enger Stand | LH/KH, Keil | Fersenerhöhte Kniebeuge |
-| Safety-Bar-Kniebeuge | Safety Squat Bar (SSB) Squat | Quadrizeps | SSB | Kniebeuge |
+| Safety-Bar-Kniebeuge | Safety Squat Bar (SSB) Squat | Quadrizeps | SSB | Kniebeuge (Nackenkniebeuge) |
 | Hatfield-Kniebeuge | Hatfield Squat | Quadrizeps, mit Handabstützung | SSB, Rack | Safety-Bar-Kniebeuge |
 | SSB-Box-Kniebeuge | SSB Box Squat | Gesäß, Quadrizeps | SSB, Box | Safety-Bar-Kniebeuge |
-| Kniebeuge mit Ketten | Chain Squat | Quadrizeps, Gesäß | LH, Ketten | Kniebeuge |
-| Kniebeuge mit Bändern | Banded Barbell Squat | Quadrizeps, Gesäß | LH, Band | Kniebeuge |
-| LH-Hackenschmidt | Barbell Hack Squat | Quadrizeps; Stange hinter den Beinen | LH | Kniebeuge |
-| Landmine-Kniebeuge | Landmine Squat | Quadrizeps | Landmine | Kniebeuge |
+| Kniebeuge mit Ketten | Chain Squat | Quadrizeps, Gesäß | LH, Ketten | Kniebeuge (Nackenkniebeuge) |
+| Kniebeuge mit Bändern | Banded Barbell Squat | Quadrizeps, Gesäß | LH, Band | Kniebeuge (Nackenkniebeuge) |
+| LH-Hackenschmidt | Barbell Hack Squat | Quadrizeps; Stange hinter den Beinen | LH | Kniebeuge (Nackenkniebeuge) |
+| Landmine-Kniebeuge | Landmine Squat | Quadrizeps | Landmine | Kniebeuge (Nackenkniebeuge) |
 | Trap-Bar-Kniebeuge (tiefes Trap-Bar-Heben) | Trap Bar Squat | Quadrizeps, Gesäß | Trap Bar | Trap-Bar-Kreuzheben |
 
 ### 1.2 Kniebeugen mit KH, KB und ohne Zusatzgewicht
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Goblet-Kniebeuge (KB) | KB Goblet Squat | Quadrizeps, Gesäß | KB | Kniebeuge |
+| Goblet-Kniebeuge (KB) | KB Goblet Squat | Quadrizeps, Gesäß | KB | Kniebeuge (Nackenkniebeuge) |
 | Goblet-Kniebeuge (KH) | DB Goblet Squat | Quadrizeps, Gesäß | KH | Goblet-Kniebeuge (KB) |
-| KH-Kniebeuge | Dumbbell Squat | Quadrizeps | KH | Kniebeuge |
+| KH-Kniebeuge | Dumbbell Squat | Quadrizeps | KH | Kniebeuge (Nackenkniebeuge) |
 | KH-Frontkniebeuge | DB Front Squat | Quadrizeps | KH | Frontkniebeuge |
 | KB-Frontkniebeuge | KB Front Rack Squat | Quadrizeps | 1–2 KB | Frontkniebeuge |
 | KB-Überkopfkniebeuge | KB Overhead Squat | Quadrizeps, Rumpf | KB | Überkopfkniebeuge |
-| Luftkniebeuge | Air Squat / Bodyweight Squat | Quadrizeps, Gesäß | KG | Kniebeuge |
+| Luftkniebeuge | Air Squat / Bodyweight Squat | Quadrizeps, Gesäß | KG | Kniebeuge (Nackenkniebeuge) |
 | Kniebeuge zur Box | Box Squat (Bodyweight) | Quadrizeps, Gesäß | KG, Box | Luftkniebeuge |
 | Sprungkniebeuge | Jump Squat | Quadrizeps, Schnellkraft | KG, KH, LH | Luftkniebeuge |
 | Wandsitzen | Wall Sit | Quadrizeps, isometrisch; K | KG, Wand | – |
@@ -79,12 +79,12 @@ Zur Freigabe durch den Auftraggeber (A-42). Jede Übung steht einmal, in der Gru
 | Reverse Hack Squat | Reverse Hack Squat | Gesäß, Quadrizeps | Hackenschmidt | Hackenschmidt-Kniebeuge |
 | Pendelkniebeuge | Pendulum Squat | Quadrizeps | Pendulum-Maschine | Hackenschmidt-Kniebeuge |
 | V-Squat | V-Squat | Quadrizeps, Gesäß | V-Squat-Maschine | Hackenschmidt-Kniebeuge |
-| Gürtelkniebeuge | Belt Squat | Quadrizeps, Gesäß | Belt-Squat-Maschine | Kniebeuge |
+| Gürtelkniebeuge | Belt Squat | Quadrizeps, Gesäß | Belt-Squat-Maschine | Kniebeuge (Nackenkniebeuge) |
 | Gürtelmärsche | Belt Squat March | Quadrizeps, Gesäß, Hüftstabilität | Belt-Squat-Maschine | Gürtelkniebeuge |
-| Multipresse-Kniebeuge | Smith Machine Squat | Quadrizeps | Multipresse | Kniebeuge |
+| Multipresse-Kniebeuge | Smith Machine Squat | Quadrizeps | Multipresse | Kniebeuge (Nackenkniebeuge) |
 | Multipresse-Frontkniebeuge | Smith Front Squat | Quadrizeps | Multipresse | Frontkniebeuge |
 | Multipresse-Hackenschmidt | Smith Hack Squat | Quadrizeps | Multipresse | LH-Hackenschmidt |
-| Kabel-Kniebeuge | Cable Squat | Quadrizeps, Gesäß | Kabelzug | Kniebeuge |
+| Kabel-Kniebeuge | Cable Squat | Quadrizeps, Gesäß | Kabelzug | Kniebeuge (Nackenkniebeuge) |
 | Kabel-Frontkniebeuge | Cable Front Squat | Quadrizeps | Kabelzug | Frontkniebeuge |
 | Beinstrecker | Leg Extension | Quadrizeps isoliert; K | Maschine | – |
 | Einbeiniger Beinstrecker | Single-Leg Extension | Quadrizeps; K | Maschine | Beinstrecker |
@@ -174,8 +174,6 @@ Zur Freigabe durch den Auftraggeber (A-42). Jede Übung steht einmal, in der Gru
 | B-Stance-RDL | B-Stance / Kickstand RDL | Beinbeuger, vorderes Bein | LH, KH | Rumänisches Kreuzheben |
 | Split-Stance-RDL | Staggered / Split-Stance RDL | Beinbeuger, vorderes Bein | KH | Rumänisches Kreuzheben |
 | Gestrecktes Kreuzheben | Stiff-Leg Deadlift | Beinbeuger, unterer Rücken | LH, KH | Rumänisches Kreuzheben |
-| Good Morning | Good Morning | Beinbeuger, Gesäß, Rückenstrecker | LH | – |
-| Sitzendes Good Morning | Seated Good Morning | Rückenstrecker, Adduktoren, Gesäß | LH, Bank | Good Morning |
 | SSB-Good-Morning | SSB Good Morning | Beinbeuger, Gesäß | SSB | Good Morning |
 | Band-Good-Morning | Banded Good Morning | Beinbeuger, Gesäß | Band | Good Morning |
 | Multipresse-Good-Morning | Smith Good Morning | Beinbeuger, Gesäß | Multipresse | Good Morning |
@@ -210,25 +208,22 @@ Zur Freigabe durch den Auftraggeber (A-42). Jede Übung steht einmal, in der Gru
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
 | Kreuzheben (konventionell) | Conventional Deadlift | Gesäß, Beinbeuger, Rücken | LH | – |
-| Sumo-Kreuzheben | Sumo Deadlift | Gesäß, Adduktoren | LH | Kreuzheben |
-| Trap-Bar-Kreuzheben | Trap/Hex Bar Deadlift | Gesäß, Quadrizeps | Trap Bar | Kreuzheben |
-| Defizit-Kreuzheben | Deficit Deadlift | Gesäß, Beinbeuger | LH, Plattform | Kreuzheben |
-| Pausen-Kreuzheben | Pause Deadlift | Gesäß, Rücken | LH | Kreuzheben |
-| Block-Kreuzheben / Rack Pull | Block Pull / Rack Pull | Gesäß, Rücken | LH, Blöcke/Rack | Kreuzheben |
-| Reißgriff-Kreuzheben | Snatch-Grip Deadlift | Gesäß, oberer Rücken | LH | Kreuzheben |
-| Jefferson-Kreuzheben | Jefferson Deadlift | Gesäß, Adduktoren, Quadrizeps | LH | Kreuzheben |
-| KH-Kreuzheben | Dumbbell Deadlift | Gesäß, Beinbeuger | KH | Kreuzheben |
-| KB-Kreuzheben | KB Deadlift | Gesäß, Beinbeuger | KB | Kreuzheben |
+| Sumo-Kreuzheben | Sumo Deadlift | Gesäß, Adduktoren | LH | Kreuzheben (konventionell) |
+| Trap-Bar-Kreuzheben | Trap/Hex Bar Deadlift | Gesäß, Quadrizeps | Trap Bar | Kreuzheben (konventionell) |
+| Defizit-Kreuzheben | Deficit Deadlift | Gesäß, Beinbeuger | LH, Plattform | Kreuzheben (konventionell) |
+| Pausen-Kreuzheben | Pause Deadlift | Gesäß, Rücken | LH | Kreuzheben (konventionell) |
+| Block-Kreuzheben / Rack Pull | Block Pull / Rack Pull | Gesäß, Rücken | LH, Blöcke/Rack | Kreuzheben (konventionell) |
+| Reißgriff-Kreuzheben | Snatch-Grip Deadlift | Gesäß, oberer Rücken | LH | Kreuzheben (konventionell) |
+| Jefferson-Kreuzheben | Jefferson Deadlift | Gesäß, Adduktoren, Quadrizeps | LH | Kreuzheben (konventionell) |
+| KH-Kreuzheben | Dumbbell Deadlift | Gesäß, Beinbeuger | KH | Kreuzheben (konventionell) |
+| KB-Kreuzheben | KB Deadlift | Gesäß, Beinbeuger | KB | Kreuzheben (konventionell) |
 | KB-Suitcase-Kreuzheben | Suitcase Deadlift | Gesäß, seitlicher Rumpf | KB, KH | KB-Kreuzheben |
 | KB-Swing | Russian Kettlebell Swing | Gesäß, Beinbeuger; H, Schnellkraft | KB | – |
 | Amerikanischer Swing | American Swing | Gesäß, Schulter, Rumpf | KB | KB-Swing |
 | Einarmiger KB-Swing | One-Arm Swing | Gesäß, Rumpf | KB | KB-Swing |
 | Kabel-Pull-Through | Cable Pull-Through | Gesäß, Beinbeuger | Kabelzug, Seil | – |
 | Band-Pull-Through | Band Pull-Through | Gesäß | Band | Kabel-Pull-Through |
-| Hyperextension 45° | 45° Back/Hip Extension | Gesäß, Beinbeuger, Rückenstrecker | Hyperextensionsbank | – |
-| Hyperextension horizontal | Roman Chair / GHD Hip Extension | Gesäß, Beinbeuger, Rückenstrecker | GHD | Hyperextension 45° |
-| Einbeinige Hyperextension | Single-Leg 45° Extension | Gesäß; einbeinig | Bank | Hyperextension 45° |
-| Reverse Hyperextension | Reverse Hyper | Gesäß, Beinbeuger | Maschine, Bank | – |
+| Einbeinige Hyperextension | Single-Leg 45° Extension | Gesäß; einbeinig | Bank | Hyperextension |
 | Schlitten schieben | Sled Push | Gesäß, Quadrizeps, Waden | Schlitten | – |
 | Schlitten vorwärts ziehen | Forward Sled Drag | Gesäß, Beinbeuger | Schlitten | – |
 
@@ -236,7 +231,6 @@ Zur Freigabe durch den Auftraggeber (A-42). Jede Übung steht einmal, in der Gru
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Kabel-Kickback | Cable Glute Kickback | Gluteus maximus | Kabelzug | – |
 | Kickback an der Maschine | Glute Kickback Machine | Gluteus maximus | Maschine | Kabel-Kickback |
 | Pendel-Kickback | Pendulum Kickback | Gluteus maximus | Maschine | Kickback an der Maschine |
 | Multipresse-Kickback | Smith Kickback | Gluteus maximus | Multipresse | Kabel-Kickback |
@@ -259,7 +253,7 @@ Zur Freigabe durch den Auftraggeber (A-42). Jede Übung steht einmal, in der Gru
 | SZ-Copenhagen | Suspension Copenhagen | Adduktoren | SZ | Copenhagen Plank (langer Hebel) |
 | Ballpressen | Adductor Ball Squeeze | Adduktoren, isometrisch | Ball | – |
 | SZ-/Slider-Adduktion kniend oder stehend | Sliding Adduction | Adduktoren, exzentrisch | SZ, Slider | – |
-| Sumo-Kniebeuge (LH) | Sumo / Wide-Stance Squat | Adduktoren, Gesäß | LH | Kniebeuge |
+| Sumo-Kniebeuge (LH) | Sumo / Wide-Stance Squat | Adduktoren, Gesäß | LH | Kniebeuge (Nackenkniebeuge) |
 | Sumo-Kniebeuge (KH/KB) | DB/KB Sumo Squat (Plié) | Adduktoren, Gesäß | KH, KB | Goblet-Kniebeuge (KB) |
 | Landmine-Sumo-Kniebeuge | Landmine Sumo Squat | Adduktoren | Landmine | Landmine-Kniebeuge |
 | Beinpresse mit weitem Stand | Wide-Stance Leg Press | Adduktoren, Gesäß | Beinpresse | Beinpresse 45° |
@@ -429,9 +423,9 @@ Nur Einträge, die in der bisherigen Liste fehlen. Zur Freigabe durch den Auftra
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Hebel-Kniebeugemaschine | Lever / Leverage Squat | Quadrizeps, Gesäß; K, H | Hebelmaschine | Kniebeuge |
+| Hebel-Kniebeugemaschine | Lever / Leverage Squat | Quadrizeps, Gesäß; K, H | Hebelmaschine | Kniebeuge (Nackenkniebeuge) |
 | Multipresse-Beinpresse liegend | Smith Machine Leg Press | Quadrizeps, Gesäß | Multipresse | Beinpresse 45° |
-| Sandsack-Kniebeuge | Sandbag Bear Hug Squat | Quadrizeps, Gesäß, Rumpf | Sandsack | Kniebeuge |
+| Sandsack-Kniebeuge | Sandbag Bear Hug Squat | Quadrizeps, Gesäß, Rumpf | Sandsack | Kniebeuge (Nackenkniebeuge) |
 | Hindu-Kniebeuge | Hindu Squat | Quadrizeps; K, auf den Fußballen | KG | Luftkniebeuge |
 | Entengang | Duck Walk | Quadrizeps, Gesäß; tiefe Hocke | KG, KB | – |
 | Isometrische Split-Kniebeuge | Split Squat Iso Hold | Quadrizeps, isometrisch; K | KG, KH | Split-Kniebeuge |
@@ -448,8 +442,7 @@ Nur Einträge, die in der bisherigen Liste fehlen. Zur Freigabe durch den Auftra
 | Hamstring Walkout | Hamstring Walkout | Beinbeuger; K, H | KG | Glute Bridge |
 | Brücke mit langem Hebel | Long-Lever Hamstring Bridge | Beinbeuger; H, Knie fast gestreckt | KG, Box | Glute Bridge |
 | Nordic Hip Hinge | Nordic Hip Hinge / Harop Curl | Beinbeuger; H und K | KG, Fixierung | Nordic Curl |
-| Zercher-Kreuzheben | Zercher Deadlift | Beinbeuger, Gesäß, Rumpf | LH | Kreuzheben |
-| Jefferson Curl | Jefferson Curl | Beinbeuger, Rückenstrecker; Beweglichkeit unter Last | KH, KB, LH, Box | – |
+| Zercher-Kreuzheben | Zercher Deadlift | Beinbeuger, Gesäß, Rumpf | LH | Kreuzheben (konventionell) |
 
 ## 3. Gesäß
 
@@ -524,7 +517,6 @@ Ganzkörperübungen. Vor der Aufnahme mit den Katalogen Oberkörper, Rücken und
 
 | Name | Englischer/gebräuchlicher Name | Zielmuskel bzw. Schwerpunkt/Gelenk | Gerät | Variante von |
 |---|---|---|---|---|
-| Farmers Walk | Farmer's Walk / Carry | Ganzkörper, Griff, Gesäß | KH, KB, Farmer-Griffe | – |
 | Yoke Walk | Yoke Walk | Beine, Gesäß, Rumpf | Yoke | – |
 | Sandsack-Tragen | Sandbag Carry | Beine, Rumpf | Sandsack | – |
 | Zercher-Tragen | Zercher Carry | Rumpf, Quadrizeps | LH, Sandsack | Sandsack-Tragen |
