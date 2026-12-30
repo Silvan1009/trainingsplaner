@@ -680,6 +680,74 @@ Schätzung: S · Bereit: ja
 | Wiederholung nach Schichtfolge, Hinweis bei Nähe zum Schlaf, Zeile „belastet“ | IG-Metall-Vater, Longevity-Freak, Physiotherapeut | Auftraggeber: nicht übernommen. |
 | Tagesraster mit Beginn und Ende als Höhe | Longevity-Freak | Keine neue Story wegen der Obergrenze; US-01 und das Zeitraster in S02 am Mockup prüfen (A-02). |
 
+## Aus Review Klickdummy Designer
+Aus dem simulierten [Review des Designer-Klickdummys](../meetings/review-klickdummy-2/ergebnis.md). Vorschläge, keine Anforderungen; die Priorität ist mein Vorschlag. Änderbare Werte, die Farbe Grau nur für Pausen und die Reihenfolge der 200-m-Serie sind im Klickdummy bereits umgesetzt.
+
+### US-54 Kurzfassung im Designer
+Als Nutzer möchte ich eine Einheit schon beim Bearbeiten kürzen, damit ich sehe, was bei wenig Zeit bleibt.
+- Der Designer bietet „Kurzfassung“ an und zeigt die neue Dauer vor dem Übernehmen.
+- Hauptteil und markierte Blöcke bleiben erhalten.
+
+Anforderungen: A-24, A-70 · Bildschirme: S05, S06, S07 · Priorität: Soll
+Ergänzt: US-15a · Kritik: Nr. 4
+Schätzung: S · Bereit: offen (Bedienweg beim Kürzen)
+
+### US-55 Tauschen sichtbar machen
+Als Nutzer möchte ich an jeder Übung erkennen, dass ich sie tauschen kann, damit ich die Varianten finde.
+- Jede Übung im Designer hat einen beschrifteten Knopf „Tauschen“, nicht nur das antippbare Bild.
+- Der Tausch zeigt die Varianten mit Bild.
+
+Anforderungen: A-26, A-83 · Bildschirme: S05, S07 · Priorität: Muss
+Ergänzt: US-18 · Kritik: Nr. 5
+Schätzung: S · Bereit: ja
+
+### US-56 Zeitleiste lesbar machen
+Als Nutzer möchte ich Sätze, Runden und Werte in der Zeitleiste erkennen, damit ich den Ablauf auf einen Blick verstehe.
+- Blöcke und Runden sind in der Zeitleiste beschriftet; „L“ und „R“ bleiben auch bei schmalen Flächen getrennt lesbar.
+- Antippen eines Abschnitts springt zur zugehörigen Übung.
+
+Anforderungen: A-10, A-39 · Bildschirme: S05, S06, S07 · Priorität: Soll
+Ergänzt: US-09 · Kritik: Nr. 6
+Schätzung: M · Bereit: ja
+
+### US-57 Reihenfolge am PC
+Als Nutzer möchte ich am PC die Blöcke in Ablaufreihenfolge lesen, damit ich nichts überspringe.
+- Die Blöcke stehen am PC in einer Spalte oder sind sichtbar nummeriert.
+
+Anforderungen: A-10 · Bildschirme: S05, S06, S07 · Priorität: Soll
+Ergänzt: US-07, US-10 · Kritik: Nr. 8
+Schätzung: S · Bereit: ja
+
+### US-58 Warnhinweis an der Übung
+Als Nutzer möchte ich den Warnsatz an der Übung sehen, damit ich ihn nicht erst suchen muss.
+- Übungen mit Warnsatz tragen ihn oder seinen Platzhalter kurz direkt an der Übung.
+
+Anforderungen: A-28 · Bildschirme: S05, S07 · Priorität: Soll
+Ergänzt: US-38 · Kritik: Nr. 9
+Schätzung: S · Bereit: offen (Warnsätze fehlen, O-11)
+
+### US-59 Ziel je Schwimmserie
+Als Nutzer möchte ich je Serie ein Ziel angeben, damit ich weiß, wie schnell ich schwimmen will.
+- Jede Schwimmserie hat ein Zielfeld, das leer bleiben darf.
+
+Anforderungen: A-17 · Bildschirme: S06 · Priorität: Soll
+Ergänzt: US-11 · Kritik: Einzelstimme Ironman-Weltmeister
+Schätzung: S · Bereit: ja
+
+### US-60 Aufbau bei Mobility und Yin
+Als Nutzer möchte ich Ankommen, Hauptteil und Ausklang erkennen, damit die Einheit einen Bogen hat.
+- Mobility und Yin lassen sich in benannte Blöcke gliedern.
+
+Anforderungen: A-07, A-25 · Bildschirme: S07 · Priorität: Kann
+Ergänzt: US-12 · Kritik: Einzelstimme Yoga-Lehrerin
+Schätzung: S · Bereit: ja
+
+Ohne neue Story:
+- Zielsatz bei Kraft und Ausdauer: US-45.
+- Verschachtelte Wiederholungen selbst bauen: US-41.
+- Verpflegung im Abschnitt statt am Ende: US-14.
+- Kürzel und Fachbegriffe an der Spalte erklären: US-39.
+
 ## Nicht im Prototyp
 
 | ID | Grund |
