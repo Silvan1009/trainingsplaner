@@ -1,0 +1,55 @@
+# Start: cp .env.example .env, Werte setzen, dann: docker compose up -d --build
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: training
+      POSTGRES_USER: training
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?DB_PASSWORD fehlt in .env}
+    volumes: [db:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD, pg_isready, -U, training]
+      interval: 5s
+      retries: 12
+
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://training:${DB_PASSWORD}@db:5432/training
+      APP_TOKEN: ${APP_TOKEN:?APP_TOKEN fehlt in .env}
+    depends_on:
+      db: { condition: service_healthy }
+
+  # HTTPS mit automatischem Zertifikat. Ohne HTTPS geht am Handy weder "ohne Netz" noch die Installation.
+  web:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    command: caddy reverse-proxy --from ${DOMAIN:-localhost} --to app:3000
+    ports: ["80:80", "443:443"]
+    volumes: [caddy:/data]
+    depends_on: [app]
+
+  # Tägliche Sicherung nach ./backups. Alte Dateien bleiben liegen.
+  backup:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      PGPASSWORD: ${DB_PASSWORD}
+    volumes: [./backups:/backups]
+    depends_on:
+      db: { condition: service_healthy }
+    command:
+      - sh
+      - -c
+      - |
+        while true; do
+          f=/backups/training-$$(date +%F).sql
+          pg_dump -h db -U training --clean --if-exists training > $$f.tmp && mv $$f.tmp $$f || echo "SICHERUNG FEHLGESCHLAGEN"
+          sleep 86400
+        done
+
+volumes:
+  db:
+  caddy:

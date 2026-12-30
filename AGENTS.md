@@ -9,6 +9,7 @@ Hier entsteht die Planung einer App, mit der sich ein Nutzer seinen Trainingspla
 | Pfad | Inhalt |
 |---|---|
 | `docs/anforderungen.md` | Einzige gültige Quelle für Anforderungen und offene Punkte. Vor jeder Arbeit lesen. |
+| `app/` | Code der Betaversion. Start, Tests und Grenzen: `app/README.md`. |
 | `docs/meetings/` | Protokolle der Meetings, zum Beispiel `kickoff/`. Meinungen und Vorschläge, keine Anforderungen. |
 | `docs/backlog/` | User-Stories und Mockup-Links für den Prototyp. Vorschläge, keine Anforderungen. |
 | `docs/katalog/` | Entwürfe der Übungslisten je Sportart. Gültig erst nach Bestätigung durch den Auftraggeber. |
