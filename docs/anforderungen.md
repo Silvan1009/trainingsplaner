@@ -1,6 +1,6 @@
 # Anforderungen: Trainingsplan-App
 
-Stand: 28.12.2026, nach Termin 4 (Anforderungen und Software). Phase: Planung. Es wird noch nichts implementiert und noch nicht über die Entwicklung nachgedacht.
+Stand: 28.12.2026, nach Termin 4 (Anforderungen und Software). Phase seit 30.12.2026: Entwicklung der ersten Betaversion (A-89).
 
 Diese Datei ist die einzige gültige Quelle für die Anforderungen. Abschnitt 1 ist der Originalwortlaut des Auftraggebers und wird nicht verändert. Abschnitt 2 ordnet ihn und vergibt IDs (A-01 bis A-10) und ergänzt spätere Entscheidungen des Auftraggebers (ab A-11). Abschnitt 3 sammelt offene Punkte, Abschnitt 4 die entschiedenen.
 
@@ -118,12 +118,13 @@ Der Auftrag, die Sub-Agents anzulegen, ist in `agents/` umgesetzt; Übersicht in
 | A-86 | Der Designer kennt zusätzlich markierte Aufwärmsätze, Dropsatz, Rest-Pause, Myo-Reps, EMOM und AMRAP. Präzisiert A-08. |
 | A-87 | Jede Einheit hat ein freiwilliges Notizfeld. |
 | A-88 | Vor dem Start zeigt die Einheit, welche Geräte gebraucht werden („Du brauchst“). |
+| A-89 | Nach dem letzten Refinement wird die erste Betaversion implementiert. Ihr Umfang steht in `meetings/refinement-2/ergebnis.md`. Hebt R-01 auf und erfüllt die Bedingung in R-04. |
 
 ### Rahmenbedingungen
 
 | ID | Rahmenbedingung |
 |---|---|
-| R-01 | In der aktuellen Phase wird nichts implementiert. |
+| R-01 | *Aufgehoben durch A-89.* In der Planungsphase wurde nichts implementiert. |
 | R-02 | Mehrere KI-Tools arbeiten am Projekt und müssen auf denselben Stand zugreifen. |
 | R-03 | Sämtliche Planungsarbeit wird so detailliert wie möglich festgehalten. |
 | R-04 | Technologien darf die KI selbst wählen. Das geschieht erst, wenn der Auftraggeber die Entwicklungsphase startet. |

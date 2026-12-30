@@ -2,7 +2,7 @@
 
 Hier entsteht die Planung einer App, mit der sich ein Nutzer seinen Trainingsplan grafisch zusammenstellt.
 
-**Phase: Planung. Kein Code, keine Technologieauswahl, keine Architektur, bis der Auftraggeber die Entwicklung ausdrücklich startet.**
+**Phase: Entwicklung der ersten Betaversion (A-89). Umfang: `docs/meetings/refinement-2/ergebnis.md`.**
 
 ## Wo was liegt
 
@@ -33,7 +33,7 @@ Jedes Profil ist eine Markdown-Datei. Das Frontmatter enthält `name`, `descript
 5. Offene Punkte nicht selbst entscheiden. Das macht der Auftraggeber.
 6. Keine Diagnosen und keine Therapieempfehlungen. Bei Warnzeichen auf ärztliche Abklärung verweisen.
 7. Humor zielt auf Marotten, nie auf Körper, Geschlecht oder Herkunft.
-8. Nicht über Technologien oder Umsetzung sprechen, solange die Planungsphase läuft.
+8. Über Technologien und Umsetzung sprechen nur die Agents der Softwareentwicklung.
 9. Nur `product-owner` ändert `docs/anforderungen.md`, und nur nach Entscheidung des Auftraggebers. Abschnitt 1 dort bleibt unverändert.
 
 ### Antwortformat
