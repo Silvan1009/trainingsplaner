@@ -58,6 +58,8 @@ Figma-Datei: [Trainingsplaner – Prototyp Mockups](https://www.figma.com/design
 
 Klickbare Entwürfe mit Beispielwerten. Figuren und Warnsätze sind Platzhalter. Sie folgen den Entscheidungen A-72 bis A-79.
 
+Designer-Screens nach Review 1 als Klickdummy: [Trainingsplaner Klickdummy: Designer](https://claude.ai/artifact/1pLjNhdGezLAKvpwUVUKgS) (privat, nur Workout-Designer). Die Figma-Datei hat noch den Stand davor.
+
 | Nr. | Name | PC | Handy |
 |---|---|---|---|
 | S01 | Kalender | [1:2](https://www.figma.com/design/bhAFBAPt6CrFwzV0iO4UAE?node-id=1-2) | – |
